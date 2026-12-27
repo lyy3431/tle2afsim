@@ -1,0 +1,396 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 28 颗卫星
+# TLE 历元范围: 2026-12-24T10:55:24 ~ 2026-12-26T20:17:00 (UTC)
+
+# O3B FM5  (NORAD 39188, epoch 2026-12-26T17:37:32)
+platform SAT_39188_O3B_FM5 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM5
+1 39188U 13031A   26360.73440303 -.00000018  00000+0  00000+0 0  9996
+2 39188   0.0398 285.5200 0002214 346.0521  88.4010  5.00115713246672
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM4  (NORAD 39189, epoch 2026-12-26T15:41:39)
+platform SAT_39189_O3B_FM4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM4
+1 39189U 13031B   26360.65393324 -.00000018  00000+0  00000+0 0  9998
+2 39189   0.0448   8.0805 0003231 222.3860 129.5035  5.00115707246677
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM2  (NORAD 39190, epoch 2026-12-26T17:15:46)
+platform SAT_39190_O3B_FM2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM2
+1 39190U 13031C   26360.71928394 -.00000018  00000+0  00000+0 0  9998
+2 39190   0.0458  15.6170 0002610 258.4116  85.9401  5.00116087246745
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B PFM  (NORAD 39191, epoch 2026-12-26T17:36:05)
+platform SAT_39191_O3B_PFM TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B PFM
+1 39191U 13031D   26360.73339923 -.00000018  00000+0  00000+0 0  9995
+2 39191   0.0406 333.2682 0003815 256.7404 129.9565  5.00116125246300
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM3  (NORAD 40079, epoch 2026-12-26T14:24:27)
+platform SAT_40079_O3B_FM3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM3
+1 40079U 14038A   26360.60031342 -.00000018  00000+0  00000+0 0  9990
+2 40079   0.0467 358.0653 0004713 300.0486  61.8370  5.00115766222670
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM7  (NORAD 40080, epoch 2026-12-26T13:06:54)
+platform SAT_40080_O3B_FM7 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM7
+1 40080U 14038B   26360.54646846 -.00000018  00000+0  00000+0 0  9996
+2 40080   0.0407   3.9307 0001584 227.6731 128.3806  5.00115724227502
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM6  (NORAD 40081, epoch 2026-12-26T13:45:42)
+platform SAT_40081_O3B_FM6 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM6
+1 40081U 14038C   26360.57341077 -.00000018  00000+0  00000+0 0  9998
+2 40081   0.0446   0.5475 0002680 276.1678  83.2527  5.00115741227454
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM8  (NORAD 40082, epoch 2026-12-26T19:50:02)
+platform SAT_40082_O3B_FM8 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM8
+1 40082U 14038D   26360.82641458 -.00000018  00000+0  00000+0 0  9993
+2 40082   0.0438   1.3792 0002836 272.9771  85.6098  5.00116137227570
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM10  (NORAD 40348, epoch 2026-12-24T10:55:24)
+platform SAT_40348_O3B_FM10 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM10
+1 40348U 14083A   26358.45514418 -.00000014  00000+0  00000+0 0  9995
+2 40348   0.0585   9.5012 0002671 261.5674  88.9010  5.00115575219415
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM11  (NORAD 40349, epoch 2026-12-26T15:59:58)
+platform SAT_40349_O3B_FM11 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM11
+1 40349U 14083B   26360.66664684 -.00000018  00000+0  00000+0 0  9997
+2 40349   0.0448 349.0141 0001972 285.0048  85.9571  5.00115414219543
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM12  (NORAD 40350, epoch 2026-12-26T11:50:45)
+platform SAT_40350_O3B_FM12 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM12
+1 40350U 14083C   26360.49358024 -.00000018  00000+0  00000+0 0  9998
+2 40350   0.0451 350.1524 0002567 287.0767  82.7403  5.00115992219537
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM9  (NORAD 40351, epoch 2026-12-26T12:29:20)
+platform SAT_40351_O3B_FM9 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM9
+1 40351U 14083D   26360.52037293 -.00000018  00000+0  00000+0 0  9995
+2 40351   0.0439 348.0901 0002647 286.3226  85.5556  5.00116084219690
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEO 1 (LEO VANTAGE 1)  (NORAD 43113, epoch 2026-12-26T19:44:54)
+platform SAT_43113_LEO_1_LEO_VANTAGE_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEO 1 (LEO VANTAGE 1)
+1 43113U 18004C   26360.82285447  .00000820  00000+0  62578-4 0  9993
+2 43113  99.2575 304.5146 0345777 207.5452 150.7050 14.68867991465756
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM15  (NORAD 43231, epoch 2026-12-26T18:53:29)
+platform SAT_43231_O3B_FM15 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM15
+1 43231U 18024A   26360.78715238 -.00000018  00000+0  00000+0 0  9994
+2 43231   0.0525 351.8336 0002777 288.1798  79.9538  5.00115957160665
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM16  (NORAD 43232, epoch 2026-12-26T15:21:05)
+platform SAT_43232_O3B_FM16 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM16
+1 43232U 18024B   26360.63965069 -.00000018  00000+0  00000+0 0  9998
+2 43232   0.0567 351.6760 0002735 287.3340  80.9576  5.00114572160564
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM14  (NORAD 43233, epoch 2026-12-26T11:31:56)
+platform SAT_43233_O3B_FM14 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM14
+1 43233U 18024C   26360.48051572 -.00000018  00000+0  00000+0 0  9997
+2 43233   0.0576 353.0280 0002882 280.8874  86.0504  5.00115933160572
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM13  (NORAD 43234, epoch 2026-12-26T17:54:45)
+platform SAT_43234_O3B_FM13 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM13
+1 43234U 18024D   26360.74635947 -.00000018  00000+0  00000+0 0  9991
+2 43234   0.0555  11.0691 0001132 327.5411  21.3836  5.00115706160691
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM20  (NORAD 44112, epoch 2026-12-26T16:57:23)
+platform SAT_44112_O3B_FM20 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM20
+1 44112U 19020A   26360.70652655 -.00000018  00000+0  00000+0 0  9995
+2 44112   0.0492 351.8375 0002480 291.8778  76.2557  5.00115700141194
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM19  (NORAD 44113, epoch 2026-12-26T17:36:06)
+platform SAT_44113_O3B_FM19 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM19
+1 44113U 19020B   26360.73340688 -.00000018  00000+0  00000+0 0  9999
+2 44113   0.0522 346.5694 0002609 273.6738  99.7259  5.00116059141075
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM17  (NORAD 44114, epoch 2026-12-26T19:31:44)
+platform SAT_44114_O3B_FM17 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM17
+1 44114U 19020C   26360.81371523 -.00000018  00000+0  00000+0 0  9991
+2 44114   0.0613   7.9685 0002795 272.7183  79.2802  5.00115677141167
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B FM18  (NORAD 44115, epoch 2026-12-26T18:14:36)
+platform SAT_44115_O3B_FM18 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B FM18
+1 44115U 19020D   26360.76013954 -.00000018  00000+0  00000+0 0  9997
+2 44115   0.0490 351.4252 0002898 284.7878  83.7525  5.00115454141273
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SALSAT  (NORAD 46495, epoch 2026-12-26T19:43:04)
+platform SAT_46495_SALSAT TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SALSAT
+1 46495U 20068K   26360.82158562  .00003744  00000+0  12331-3 0  9998
+2 46495  97.8826  15.9756 0009045 356.0081   4.1086 15.32155980344834
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B MPOWER F1  (NORAD 54755, epoch 2026-12-26T20:17:00)
+platform SAT_54755_O3B_MPOWER_F1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B MPOWER F1
+1 54755U 22174A   26360.84514557 -.00000018  00000+0  00000+0 0  9996
+2 54755   0.0355   0.5895 0007154 270.2248 101.6105  5.00116830 74997
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B MPOWER F2  (NORAD 54756, epoch 2026-12-26T14:30:45)
+platform SAT_54756_O3B_MPOWER_F2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B MPOWER F2
+1 54756U 22174B   26360.60468975 -.00000018  00000+0  00000+0 0  9993
+2 54756   0.0377   5.9743 0005339 264.8727  89.0904  5.00115085 75063
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B MPOWER F4  (NORAD 56367, epoch 2026-12-26T16:03:14)
+platform SAT_56367_O3B_MPOWER_F4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B MPOWER F4
+1 56367U 23059A   26360.66891632 -.00000018  00000+0  00000+0 0  9992
+2 56367   0.0438 338.6056 0007306 284.1951  97.1148  5.00115146 68233
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B MPOWER F3  (NORAD 56368, epoch 2026-12-26T16:51:07)
+platform SAT_56368_O3B_MPOWER_F3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B MPOWER F3
+1 56368U 23059B   26360.70217260 -.00000018  00000+0  00000+0 0  9997
+2 56368   0.0431 337.4660 0005998 288.1747  94.2893  5.00115453 64352
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B MPOWER F9  (NORAD 64866, epoch 2026-12-26T11:17:40)
+platform SAT_64866_O3B_MPOWER_F9 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B MPOWER F9
+1 64866U 25153A   26360.47060408 -.00000018  00000+0  00000+0 0  9990
+2 64866   0.0599 344.2917 0007950 290.6093  85.0069  5.00114836 29181
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# O3B MPOWER F10  (NORAD 64867, epoch 2026-12-26T20:04:41)
+platform SAT_64867_O3B_MPOWER_F10 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 O3B MPOWER F10
+1 64867U 25153B   26360.83658593 -.00000018  00000+0  00000+0 0  9999
+2 64867   0.0557 346.1390 0008614 347.4290  26.3865  5.00116397 31662
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

@@ -1,0 +1,7 @@
+2026-12-27 13:30:15 version wsf 2.9.0
+2026-12-27 13:30:15 file mission.txt
+2026-12-27 13:30:15 file platforms/sat_tle_base.txt
+2026-12-27 13:30:15 file platforms/sats.txt
+2026-12-27 13:30:15 file verify.txt
+2026-12-27 13:30:17 start 1
+2026-12-27 13:30:22 complete 3600.001 5.027 5.016

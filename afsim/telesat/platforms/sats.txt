@@ -1,0 +1,242 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 17 颗卫星
+# TLE 历元范围: 2026-12-25T04:02:17 ~ 2026-12-26T21:37:39 (UTC)
+
+# NIMIQ 2  (NORAD 27632, epoch 2026-12-26T21:04:19)
+platform SAT_27632_NIMIQ_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 NIMIQ 2
+1 27632U 02062A   26360.87800909 -.00000072  00000+0  00000+0 0  9996
+2 27632   9.8884  54.8315 0005988 223.9580  23.4528  1.00270093 46112
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ANIK F2  (NORAD 28378, epoch 2026-12-26T21:37:38)
+platform SAT_28378_ANIK_F2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ANIK F2
+1 28378U 04027A   26360.90113961 -.00000049  00000+0  00000+0 0  9990
+2 28378   3.7764  76.9108 0003418 186.2564  45.5257  1.00270389 43191
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ANIK F1R  (NORAD 28868, epoch 2026-12-26T21:37:39)
+platform SAT_28868_ANIK_F1R TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ANIK F1R
+1 28868U 05036A   26360.90114789 -.00000075  00000+0  00000+0 0  9993
+2 28868   4.8023  74.1479 0001523 229.2104   9.1577  1.00270940 48389
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ANIK F3  (NORAD 31102, epoch 2026-12-26T20:51:14)
+platform SAT_31102_ANIK_F3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ANIK F3
+1 31102U 07009A   26360.86891596  .00000000  00000+0  00000+0 0  9990
+2 31102   1.6924  81.3771 0003207 200.5899   7.5180  1.00272327 48493
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# NIMIQ 4  (NORAD 33373, epoch 2026-12-26T19:56:17)
+platform SAT_33373_NIMIQ_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 NIMIQ 4
+1 33373U 08044A   26360.83075881 -.00000218  00000+0  00000+0 0  9992
+2 33373   0.2830  84.6366 0002322 186.2713  41.4837  1.00273109 66916
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TELSTAR 11N  (NORAD 34111, epoch 2026-12-26T21:37:38)
+platform SAT_34111_TELSTAR_11N TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TELSTAR 11N
+1 34111U 09009A   26360.90114102 -.00000248  00000+0  00000+0 0  9996
+2 34111   0.0173 332.6444 0002873 305.7181 103.8948  1.00271173 48179
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TERRESTAR-1  (NORAD 35496, epoch 2026-12-26T21:37:39)
+platform SAT_35496_TERRESTAR_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TERRESTAR-1
+1 35496U 09035A   26360.90114789 -.00000056  00000+0  00000+0 0  9990
+2 35496   5.3185  48.5524 0002905 237.3959  22.8632  1.00271785 64063
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# NIMIQ 5  (NORAD 35873, epoch 2026-12-26T19:58:54)
+platform SAT_35873_NIMIQ_5 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 NIMIQ 5
+1 35873U 09050A   26360.83257882 -.00000254  00000+0  00000+0 0  9990
+2 35873   0.0171 330.1574 0002926 297.3266  54.8666  1.00271307 63278
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SKYTERRA 1  (NORAD 37218, epoch 2026-12-26T14:42:57)
+platform SAT_37218_SKYTERRA_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SKYTERRA 1
+1 37218U 10061A   26360.61316612 -.00000118  00000+0  00000+0 0  9991
+2 37218   5.5378  50.3734 0002764 215.9583 308.1895  1.00270996 59120
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# NIMIQ 6  (NORAD 38342, epoch 2026-12-26T14:45:34)
+platform SAT_38342_NIMIQ_6 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 NIMIQ 6
+1 38342U 12026A   26360.61498613 -.00000171  00000+0  00000+0 0  9994
+2 38342   0.0110 326.5462 0002841 305.3641 313.5001  1.00270786 52358
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ANIK G1  (NORAD 39127, epoch 2026-12-26T21:02:01)
+platform SAT_39127_ANIK_G1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ANIK G1
+1 39127U 13014A   26360.87640454 -.00000071  00000+0  00000+0 0  9993
+2 39127   0.0154 302.6033 0003533 327.2263  33.7438  1.00270846 50180
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TELSTAR 12V  (NORAD 41036, epoch 2026-12-26T21:33:51)
+platform SAT_41036_TELSTAR_12V TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TELSTAR 12V
+1 41036U 15068A   26360.89850873  .00000000  00000+0  00000+0 0  9997
+2 41036   0.0216  21.1434 0002567 262.1990 120.5159  1.00268704 40554
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# VIASAT-2  (NORAD 42740, epoch 2026-12-25T23:52:19)
+platform SAT_42740_VIASAT_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 VIASAT-2
+1 42740U 17029A   26359.99467149 -.00000261  00000+0  00000+0 0  9998
+2 42740   0.0173 303.9657 0000404 246.3069 192.4241  1.00270346 35117
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEO 1 (LEO VANTAGE 1)  (NORAD 43113, epoch 2026-12-26T19:44:54)
+platform SAT_43113_LEO_1_LEO_VANTAGE_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEO 1 (LEO VANTAGE 1)
+1 43113U 18004C   26360.82285447  .00000820  00000+0  62578-4 0  9993
+2 43113  99.2575 304.5146 0345777 207.5452 150.7050 14.68867991465756
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TELSTAR 19V  (NORAD 43562, epoch 2026-12-25T04:02:17)
+platform SAT_43562_TELSTAR_19V TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TELSTAR 19V
+1 43562U 18059A   26359.16826090 -.00000272  00000+0  00000+0 0  9990
+2 43562   0.0015  32.6223 0002732 243.9518 174.6786  1.00269041 31064
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TELSTAR 18V  (NORAD 43611, epoch 2026-12-26T16:37:02)
+platform SAT_43611_TELSTAR_18V TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TELSTAR 18V
+1 43611U 18069A   26360.69239436 -.00000291  00000+0  00000+0 0  9999
+2 43611   0.0081  31.8479 0002319 251.0845 199.5025  1.00268812 30572
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# AMOS-17  (NORAD 44479, epoch 2026-12-26T19:04:07)
+platform SAT_44479_AMOS_17 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 AMOS-17
+1 44479U 19050A   26360.79453381  .00000112  00000+0  00000+0 0  9992
+2 44479   0.0157   1.6648 0001687 265.2729 131.4008  1.00273821 27115
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

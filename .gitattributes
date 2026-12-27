@@ -1,0 +1,11 @@
+# AFSIM 场景与 TLE 文件必须保持 LF：TLE 是严格 69 列的定长格式，
+# 行尾被转成 CRLF 会多出 \r，导致 WSF_NORAD_SPACE_MOVER 解析失败。
+*.tle   text eol=lf
+*.txt   text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.log   text eol=lf
+*.csv   text eol=lf
+*.gitignore     text eol=lf
+*.gitattributes text eol=lf

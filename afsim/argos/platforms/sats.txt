@@ -1,0 +1,424 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 30 颗卫星
+# TLE 历元范围: 2026-12-25T12:41:50 ~ 2026-12-27T00:14:08 (UTC)
+
+# METOP-B  (NORAD 38771, epoch 2026-12-26T20:19:29)
+platform SAT_38771_METOP_B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 METOP-B
+1 38771U 12049A   26360.84687045  .00000035  00000+0  35893-4 0  9990
+2 38771  98.6251  48.2411 0003024 133.3945 226.7485 14.21494124740632
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SARAL  (NORAD 39086, epoch 2026-12-26T20:04:53)
+platform SAT_39086_SARAL TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SARAL
+1 39086U 13009A   26360.83672987  .00000022  00000+0  24090-4 0  9998
+2 39086  98.5518 184.9988 0002923  83.9937 276.1580 14.32927247723198
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# METOP-C  (NORAD 43689, epoch 2026-12-26T20:40:33)
+platform SAT_43689_METOP_C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 METOP-C
+1 43689U 18087A   26360.86149694  .00000036  00000+0  36424-4 0  9999
+2 43689  98.7185  57.6218 0001476  71.7404 288.3934 14.21483163422200
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# OTB-3-GAZELLE  (NORAD 54023, epoch 2026-12-26T17:26:53)
+platform SAT_54023_OTB_3_GAZELLE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 OTB-3-GAZELLE
+1 54023U 22127A   26360.72700733  .00000026  00000+0  21008-4 0  9996
+2 54023  98.4107 349.6720 0012590 332.8839  27.1692 14.42725687222121
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# EOS-6 (OCEANSAT-3)  (NORAD 54361, epoch 2026-12-26T22:48:58)
+platform SAT_54361_EOS_6_OCEANSAT_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 EOS-6 (OCEANSAT-3)
+1 54361U 22158A   26360.95067753  .00000099  00000+0  39105-4 0  9995
+2 54361  98.3553  96.6071 0002342 110.0526 250.0919 14.46989921215714
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-1B  (NORAD 60079, epoch 2026-12-26T23:25:23)
+platform SAT_60079_KINEIS_1B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-1B
+1 60079U 24114A   26360.97597216  .00000209  00000+0  33865-4 0  9996
+2 60079  97.9696  24.1357 0002579 161.2823 198.8484 14.80888782135935
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-1C  (NORAD 60081, epoch 2026-12-27T00:14:08)
+platform SAT_60081_KINEIS_1C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-1C
+1 60081U 24114C   26361.00982145  .00000224  00000+0  35798-4 0  9997
+2 60081  97.9714  24.0613 0000382  68.4625 291.6628 14.80889576135913
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-1D  (NORAD 60082, epoch 2026-12-26T23:47:18)
+platform SAT_60082_KINEIS_1D TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-1D
+1 60082U 24114D   26360.99119171  .00000204  00000+0  36490-4 0  9994
+2 60082  97.9785  18.9558 0000509   6.0095 354.1121 14.76516862135577
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-1E  (NORAD 60083, epoch 2026-12-26T23:00:05)
+platform SAT_60083_KINEIS_1E TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-1E
+1 60083U 24114E   26360.95839625  .00000189  00000+0  31185-4 0  9992
+2 60083  97.8829  21.2616 0001604 330.1943  29.9178 14.80875170135910
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-1A  (NORAD 60084, epoch 2026-12-26T23:50:51)
+platform SAT_60084_KINEIS_1A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-1A
+1 60084U 24114F   26360.99365277  .00000284  00000+0  43425-4 0  9990
+2 60084  97.8802  21.3332 0003104 219.9859 140.1125 14.80887746135926
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-3C  (NORAD 61220, epoch 2026-12-26T12:39:07)
+platform SAT_61220_KINEIS_3C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-3C
+1 61220U 24172A   26360.52717326  .00000685  00000+0  11538-3 0  9996
+2 61220  98.0376  88.3543 0000562 195.7275 164.3915 14.72637510121375
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-3D  (NORAD 61221, epoch 2026-12-26T17:19:59)
+platform SAT_61221_KINEIS_3D TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-3D
+1 61221U 24172B   26360.72222089  .00000713  00000+0  11955-3 0  9991
+2 61221  98.0375  88.5614 0000601 177.0940 183.0271 14.72695511121684
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-3E  (NORAD 61222, epoch 2026-12-26T13:38:35)
+platform SAT_61222_KINEIS_3E TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-3E
+1 61222U 24172C   26360.56846169  .00000795  00000+0  13257-3 0  9992
+2 61222  98.0370  88.3808 0000903 124.4690 235.6603 14.72661531121662
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-3A  (NORAD 61223, epoch 2026-12-26T16:30:53)
+platform SAT_61223_KINEIS_3A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-3A
+1 61223U 24172D   26360.68811523  .00000764  00000+0  12761-3 0  9997
+2 61223  98.0368  88.5915 0002198 163.4658 196.6622 14.72690530121103
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-3B  (NORAD 61224, epoch 2026-12-26T11:12:53)
+platform SAT_61224_KINEIS_3B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-3B
+1 61224U 24172E   26360.46729097  .00000761  00000+0  12715-3 0  9994
+2 61224  98.0362  88.3830 0002486 147.3919 212.7442 14.72689681121647
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-5C  (NORAD 62081, epoch 2026-12-26T22:24:50)
+platform SAT_62081_KINEIS_5C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-5C
+1 62081U 24219A   26360.93391764  .00000157  00000+0  32521-4 0  9993
+2 62081  97.9219 154.7068 0004640  40.2434 319.9116 14.72299311112113
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-5D  (NORAD 62082, epoch 2026-12-26T22:14:17)
+platform SAT_62082_KINEIS_5D TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-5D
+1 62082U 24219B   26360.92659656  .00000503  00000+0  86445-4 0  9999
+2 62082  97.9327 155.0735 0005345  29.8712 330.2800 14.72765464112128
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-5E  (NORAD 62083, epoch 2026-12-26T21:50:16)
+platform SAT_62083_KINEIS_5E TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-5E
+1 62083U 24219C   26360.90991625  .00000131  00000+0  28386-4 0  9990
+2 62083  97.9155 154.6868 0006409  22.0926 338.0557 14.72359145112124
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-5A  (NORAD 62084, epoch 2026-12-25T12:41:50)
+platform SAT_62084_KINEIS_5A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-5A
+1 62084U 24219D   26359.52906190 -.00000091  00000+0 -68121-5 0  9999
+2 62084  97.9109 153.5084 0005296  63.9552 296.2200 14.72228933111921
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-5B  (NORAD 62085, epoch 2026-12-26T22:14:20)
+platform SAT_62085_KINEIS_5B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-5B
+1 62085U 24219E   26360.92662260  .00000518  00000+0  77767-4 0  9990
+2 62085  98.0212 163.9380 0002236  40.1661 319.9715 14.78690249112487
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-2C  (NORAD 62929, epoch 2026-12-26T21:27:05)
+platform SAT_62929_KINEIS_2C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-2C
+1 62929U 25028B   26360.89381648  .00000567  00000+0  94616-4 0  9996
+2 62929  98.1010  55.2930 0004021  32.0672 328.0780 14.73770735100991
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-2D  (NORAD 62930, epoch 2026-12-26T20:41:26)
+platform SAT_62930_KINEIS_2D TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-2D
+1 62930U 25028C   26360.86211204  .00000567  00000+0  89332-4 0  9994
+2 62930  97.9051  49.3925 0002084 321.7948  38.3114 14.76136205101134
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-2E  (NORAD 62931, epoch 2026-12-26T20:46:38)
+platform SAT_62931_KINEIS_2E TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-2E
+1 62931U 25028D   26360.86571876  .00000465  00000+0  72430-4 0  9997
+2 62931  97.8721  48.1847 0000765 101.5174 258.6123 14.77401481101226
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-2A  (NORAD 62932, epoch 2026-12-26T20:54:16)
+platform SAT_62932_KINEIS_2A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-2A
+1 62932U 25028E   26360.87102236  .00000500  00000+0  84307-4 0  9995
+2 62932  98.1070  56.3952 0003336 270.0227  90.0598 14.73758367100984
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-2B  (NORAD 62934, epoch 2026-12-26T08:57:28)
+platform SAT_62934_KINEIS_2B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-2B
+1 62934U 25028G   26360.37325113  .00000518  00000+0  86732-4 0  9996
+2 62934  97.9435  49.5359 0002333 244.2890 115.8078 14.73764464100960
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-4E  (NORAD 63300, epoch 2026-12-26T22:03:32)
+platform SAT_63300_KINEIS_4E TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-4E
+1 63300U 25056A   26360.91912066  .00000606  00000+0  10354-3 0  9998
+2 63300  97.9185 119.7233 0000449 238.9337 121.1827 14.72277133 95486
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-4C  (NORAD 63301, epoch 2026-12-26T22:22:43)
+platform SAT_63301_KINEIS_4C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-4C
+1 63301U 25056B   26360.93245341  .00000688  00000+0  11641-3 0  9996
+2 63301  97.9276 120.0963 0004596  75.3082 284.8635 14.72352402 95498
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-4D  (NORAD 63302, epoch 2026-12-26T22:28:44)
+platform SAT_63302_KINEIS_4D TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-4D
+1 63302U 25056C   26360.93663146  .00000787  00000+0  13241-3 0  9992
+2 63302  97.9158 119.9009 0003521  83.3633 276.7975 14.72236350 95494
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-4A  (NORAD 63303, epoch 2026-12-26T21:40:15)
+platform SAT_63303_KINEIS_4A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-4A
+1 63303U 25056D   26360.90296073  .00000777  00000+0  13067-3 0  9996
+2 63303  97.9296 120.0223 0002318  59.4195 300.7241 14.72273546 95480
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KINEIS-4B  (NORAD 63304, epoch 2026-12-26T22:51:48)
+platform SAT_63304_KINEIS_4B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KINEIS-4B
+1 63304U 25056E   26360.95264451  .00000642  00000+0  10925-3 0  9998
+2 63304  97.9267 120.1410 0006149  48.6713 311.5023 14.72292460 95484
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

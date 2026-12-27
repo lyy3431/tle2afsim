@@ -1,0 +1,10 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# TLE 卫星平台类型骨架
+
+platform_type TLE_SAT WSF_PLATFORM
+   icon satellite
+   spatial_domain space
+   side blue
+   category satellite
+   category tle
+end_platform_type

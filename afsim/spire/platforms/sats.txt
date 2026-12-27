@@ -1,0 +1,1012 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 72 颗卫星
+# TLE 历元范围: 2026-12-25T23:06:25 ~ 2026-12-26T23:01:03 (UTC)
+
+# LEMUR-1  (NORAD 40044, epoch 2026-12-26T15:57:09)
+platform SAT_40044_LEMUR_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-1
+1 40044U 14033AL  26360.66468808  .00000880  00000+0  10535-3 0  9998
+2 40044  97.8102 146.6079 0048112 165.0296 195.2357 14.85841048674045
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-GREENBERG  (NORAD 42837, epoch 2026-12-26T18:09:47)
+platform SAT_42837_LEMUR_2_GREENBERG TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-GREENBERG
+1 42837U 17042N   26360.75679875  .00009690  00000+0  26796-3 0  9995
+2 42837  97.3835 181.4318 0008433  40.0296 320.1568 15.37197825517912
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-ANDIS  (NORAD 42838, epoch 2026-12-25T23:06:25)
+platform SAT_42838_LEMUR_2_ANDIS TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-ANDIS
+1 42838U 17042P   26359.96279628  .00016236  00000+0  37043-3 0  9990
+2 42838  97.3638 181.7060 0007519  37.0270 323.1495 15.42942542517948
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-MONSON  (NORAD 42839, epoch 2026-12-26T18:28:56)
+platform SAT_42839_LEMUR_2_MONSON TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-MONSON
+1 42839U 17042Q   26360.77009688  .00009401  00000+0  29682-3 0  9995
+2 42839  97.4092 181.0193 0006692  37.0076 323.1626 15.33037482517628
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-FURIAUS  (NORAD 42840, epoch 2026-12-26T11:18:02)
+platform SAT_42840_LEMUR_2_FURIAUS TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-FURIAUS
+1 42840U 17042R   26360.47086354  .00011671  00000+0  32828-3 0  9997
+2 42840  97.3768 178.6911 0006903  95.8117 264.3915 15.36624880517671
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-PETERG  (NORAD 42841, epoch 2026-12-26T19:51:08)
+platform SAT_42841_LEMUR_2_PETERG TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-PETERG
+1 42841U 17042S   26360.82718276  .00011709  00000+0  27564-3 0  9995
+2 42841  97.3951 187.3715 0003873  22.0921 338.0492 15.42104063518047
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-DEMBITZ  (NORAD 42842, epoch 2026-12-26T18:31:37)
+platform SAT_42842_LEMUR_2_DEMBITZ TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-DEMBITZ
+1 42842U 17042T   26360.77196080  .00010135  00000+0  28943-3 0  9997
+2 42842  97.3798 182.0765 0006311  52.9973 307.1848 15.36193507517857
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-ZACHARY  (NORAD 42845, epoch 2026-12-26T19:59:31)
+platform SAT_42845_LEMUR_2_ZACHARY TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-ZACHARY
+1 42845U 17042W   26360.83299954  .00081492  00000+0  51689-3 0  9998
+2 42845  97.3403 199.5313 0003475  20.8242 339.3165 15.76276578519255
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-AMANDA-SVANTE  (NORAD 48269, epoch 2026-12-26T16:13:52)
+platform SAT_48269_LEMUR_2_AMANDA_SVANTE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-AMANDA-SVANTE
+1 48269U 21034B   26360.67630578  .00027628  00000+0  52219-3 0  9994
+2 48269  97.5614  85.7229 0000895 244.5848 115.5310 15.48394655310698
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-EMBRIONOVIS  (NORAD 56970, epoch 2026-12-26T16:11:38)
+platform SAT_56970_LEMUR_2_EMBRIONOVIS TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-EMBRIONOVIS
+1 56970U 23084AQ  26360.67474838  .00008190  00000+0  19155-3 0  9999
+2 56970  97.6473 153.2840 0007267 353.5531   6.5621 15.42408738197307
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-DEVERILL-M-T  (NORAD 57391, epoch 2026-12-26T05:40:34)
+platform SAT_57391_LEMUR_2_DEVERILL_M_T TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-DEVERILL-M-T
+1 57391U 23100F   26360.23651563  .00024365  00000+0  42663-3 0  9992
+2 57391  99.4293  96.0004 0004861 100.4739 259.7054 15.50623438190891
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-BASS  (NORAD 58259, epoch 2026-12-26T13:21:04)
+platform SAT_58259_LEMUR_2_BASS TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-BASS
+1 58259U 23174D   26360.55629888  .00010902  00000+0  20046-3 0  9990
+2 58259  97.3754  88.7132 0005971 178.2518 181.8755 15.49372081175085
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-JK0903EM1407  (NORAD 58336, epoch 2026-12-26T12:38:22)
+platform SAT_58336_LEMUR_2_JK0903EM1407 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-JK0903EM1407
+1 58336U 23174CJ  26360.52664724  .00021149  00000+0  23675-3 0  9997
+2 58336  97.3882  97.8504 0003946 127.2598 232.9021 15.62730278175657
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-MJR092620  (NORAD 58340, epoch 2026-12-26T11:57:17)
+platform SAT_58340_LEMUR_2_MJR092620 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-MJR092620
+1 58340U 23174CN  26360.49811933  .00013045  00000+0  21881-3 0  9997
+2 58340  97.3907  94.9868 0005624 132.5161 227.6567 15.51933801175405
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-NIMBUS2000  (NORAD 58899, epoch 2026-12-26T19:55:52)
+platform SAT_58899_LEMUR_2_NIMBUS2000 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-NIMBUS2000
+1 58899U 24022A   26360.83047250  .00015282  00000+0  29069-3 0  9991
+2 58899  97.3844 214.1100 0007625 128.8524 231.3408 15.48300526161996
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-VALHALLA  (NORAD 58900, epoch 2026-12-26T01:10:54)
+platform SAT_58900_LEMUR_2_VALHALLA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-VALHALLA
+1 58900U 24022B   26360.04924207  .00010679  00000+0  22693-3 0  9994
+2 58900  97.3847 212.8491 0008728 130.6905 229.5104 15.45151731161844
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-CAEL  (NORAD 58903, epoch 2026-12-26T20:10:08)
+platform SAT_58903_LEMUR_2_CAEL TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-CAEL
+1 58903U 24022E   26360.84037089  .00009544  00000+0  19129-3 0  9997
+2 58903  97.3822 214.9828 0007714 109.6495 250.5588 15.46907759162066
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-JOHNNYTRUONG  (NORAD 59146, epoch 2026-12-26T09:47:27)
+platform SAT_59146_LEMUR_2_JOHNNYTRUONG TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-JOHNNYTRUONG
+1 59146U 24043BA  26360.40795665  .00063040  00000+0  31439-3 0  9992
+2 59146  97.5411 166.8517 0002406 199.3482 160.7695 15.81703744158183
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-TOMATOKECHUP  (NORAD 60471, epoch 2026-12-26T12:14:45)
+platform SAT_60471_LEMUR_2_TOMATOKECHUP TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-TOMATOKECHUP
+1 60471U 24149D   26360.51025079  .00006251  00000+0  16008-3 0  9995
+2 60471  97.3681  83.4176 0000422 201.8965 158.2263 15.39757298131729
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-STELLA  (NORAD 60533, epoch 2026-12-26T17:11:08)
+platform SAT_60533_LEMUR_2_STELLA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-STELLA
+1 60533U 24149BT  26360.71607130  .00005952  00000+0  31744-3 0  9991
+2 60533  97.6631  84.4168 0001516  98.9496 261.1907 15.15547786129625
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-MARHISYAM  (NORAD 60536, epoch 2026-12-26T15:51:51)
+platform SAT_60536_LEMUR_2_MARHISYAM TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-MARHISYAM
+1 60536U 24149BW  26360.66100849  .00005535  00000+0  30401-3 0  9999
+2 60536  97.6775  84.9466 0002185 149.0505 211.0856 15.14537718129580
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-AHMED-ASRAR  (NORAD 60576, epoch 2026-12-26T16:16:05)
+platform SAT_60576_LEMUR_2_AHMED_ASRAR TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-AHMED-ASRAR
+1 60576U 24149DN  26360.67784256  .00005566  00000+0  28962-3 0  9997
+2 60576  97.6921  87.9026 0002773  72.7422 287.4114 15.16454332129705
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-LLOYD  (NORAD 60577, epoch 2026-12-26T16:53:14)
+platform SAT_60577_LEMUR_2_LLOYD TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-LLOYD
+1 60577U 24149DP  26360.70364009  .00005022  00000+0  29271-3 0  9993
+2 60577  97.6629  82.2515 0003213 190.5800 169.5364 15.12446789129464
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-SQUIRRELCOMM  (NORAD 60578, epoch 2026-12-26T11:21:33)
+platform SAT_60578_LEMUR_2_SQUIRRELCOMM TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-SQUIRRELCOMM
+1 60578U 24149DQ  26360.47330602  .00002305  00000+0  14986-3 0  9998
+2 60578  97.6584  80.8901 0006511 111.7037 248.4885 15.09003442129386
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-SIERRINI  (NORAD 60579, epoch 2026-12-26T20:02:40)
+platform SAT_60579_LEMUR_2_SIERRINI TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-SIERRINI
+1 60579U 24149DR  26360.83518991  .00005354  00000+0  29401-3 0  9993
+2 60579  97.6736  84.6696 0003870 222.7981 137.2949 15.14555883129580
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-WILSON  (NORAD 62694, epoch 2026-12-26T10:58:55)
+platform SAT_62694_LEMUR_2_WILSON TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-WILSON
+1 62694U 25009CP  26360.45759232  .00000378  00000+0  38949-4 0  9991
+2 62694  97.6876  75.4579 0004447 108.2135 251.9570 14.95817983106098
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-STAR-FOX  (NORAD 62696, epoch 2026-12-26T13:03:19)
+platform SAT_62696_LEMUR_2_STAR_FOX TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-STAR-FOX
+1 62696U 25009CR  26360.54397388  .00002898  00000+0  20966-3 0  9991
+2 62696  97.6813  80.9042 0002757 138.1097 222.0341 15.04807486106462
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-ARIANNA  (NORAD 62699, epoch 2026-12-26T21:00:01)
+platform SAT_62699_LEMUR_2_ARIANNA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-ARIANNA
+1 62699U 25009CU  26360.87502124  .00002809  00000+0  20338-3 0  9991
+2 62699  97.6748  80.8569 0002727 149.8212 210.3172 15.04802941106519
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-ALISIA  (NORAD 62706, epoch 2026-12-26T04:59:51)
+platform SAT_62706_LEMUR_2_ALISIA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-ALISIA
+1 62706U 25009DB  26360.20823074  .00003101  00000+0  22156-3 0  9993
+2 62706  97.6838  81.2959 0001340 324.9868  35.1270 15.05233574129023
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-ROUNDTRIPPER  (NORAD 62711, epoch 2026-12-26T11:43:46)
+platform SAT_62711_LEMUR_2_ROUNDTRIPPER TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-ROUNDTRIPPER
+1 62711U 25009DG  26360.48873528  .00003997  00000+0  27512-3 0  9992
+2 62711  97.7135  83.1333 0003190 185.5414 174.5778 15.06462861106558
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-MYNAMEISJEFF  (NORAD 62712, epoch 2026-12-26T05:18:44)
+platform SAT_62712_LEMUR_2_MYNAMEISJEFF TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-MYNAMEISJEFF
+1 62712U 25009DH  26360.22135308  .00003781  00000+0  26058-3 0  9997
+2 62712  97.7189  83.3712 0001345 216.8784 143.2351 15.06451529106514
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-LEIA-PHILIP  (NORAD 63246, epoch 2026-12-26T11:39:38)
+platform SAT_63246_LEMUR_2_LEIA_PHILIP TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-LEIA-PHILIP
+1 63246U 25052AN  26360.48586299  .00001369  00000+0  12018-3 0  9996
+2 63246  97.6619 249.0160 0003386 317.2979  42.7980 14.98208674 97455
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-LIA-MARTIN  (NORAD 63248, epoch 2026-12-26T04:27:57)
+platform SAT_63248_LEMUR_2_LIA_MARTIN TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-LIA-MARTIN
+1 63248U 25052AQ  26360.18608697  .00002767  00000+0  23185-3 0  9992
+2 63248  97.6697 249.5680 0000227 292.4394  67.6805 14.99226550 97435
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-DELOITTE-1  (NORAD 63259, epoch 2026-12-26T11:16:40)
+platform SAT_63259_LEMUR_2_DELOITTE_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-DELOITTE-1
+1 63259U 25052BB  26360.46990753  .00001276  00000+0  11070-3 0  9996
+2 63259  97.6736 250.1692 0001719  98.7646 261.3771 14.98804744 97482
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-EMERSONROSE  (NORAD 63261, epoch 2026-12-26T12:29:10)
+platform SAT_63261_LEMUR_2_EMERSONROSE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-EMERSONROSE
+1 63261U 25052BD  26360.52026313  .00002414  00000+0  19737-3 0  9991
+2 63261  97.6724 251.1567 0008114  54.1367 306.0609 15.00277377 97562
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-MARACHE-FRAN  (NORAD 63262, epoch 2026-12-26T03:30:53)
+platform SAT_63262_LEMUR_2_MARACHE_FRAN TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-MARACHE-FRAN
+1 63262U 25052BE  26360.14645349  .00001857  00000+0  14756-3 0  9992
+2 63262  97.6519 251.2489 0008300  87.9269 272.2906 15.01649606 97553
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-THEFALCONER  (NORAD 63264, epoch 2026-12-26T09:55:49)
+platform SAT_63264_LEMUR_2_THEFALCONER TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-THEFALCONER
+1 63264U 25052BG  26360.41377080  .00000242  00000+0  25309-4 0  9992
+2 63264  97.6659 249.4721 0003101  70.5471 289.6087 14.98053615 97461
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-UNTITLED-SC  (NORAD 63351, epoch 2026-12-26T20:54:31)
+platform SAT_63351_LEMUR_2_UNTITLED_SC TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-UNTITLED-SC
+1 63351U 25061A   26360.87120111  .00001706  00000+0  95696-4 0  9992
+2 63351  97.5874 335.2598 0017505 325.2113  34.7973 15.14638659 96747
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-ESPERANZA  (NORAD 63352, epoch 2026-12-26T08:56:45)
+platform SAT_63352_LEMUR_2_ESPERANZA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-ESPERANZA
+1 63352U 25061B   26360.37274921  .00001693  00000+0  94716-4 0  9994
+2 63352  97.5881 334.9039 0017154 326.3061  33.7078 15.14744741 96673
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-KREMPEL-BRO2  (NORAD 63353, epoch 2026-12-26T20:55:38)
+platform SAT_63353_LEMUR_2_KREMPEL_BRO2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-KREMPEL-BRO2
+1 63353U 25061C   26360.87197302  .00001731  00000+0  95536-4 0  9991
+2 63353  97.5925 336.1809 0017767 315.9746  44.0070 15.15198233 96774
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-THERMORAPTOR  (NORAD 63354, epoch 2026-12-26T17:04:17)
+platform SAT_63354_LEMUR_2_THERMORAPTOR TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-THERMORAPTOR
+1 63354U 25061D   26360.71131043  .00001752  00000+0  96424-4 0  9995
+2 63354  97.5929 336.1332 0017470 315.4431  44.5395 15.15286194 96754
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-NEUROSPICY  (NORAD 63355, epoch 2026-12-26T04:56:21)
+platform SAT_63355_LEMUR_2_NEUROSPICY TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-NEUROSPICY
+1 63355U 25061E   26360.20580018  .00001736  00000+0  95335-4 0  9992
+2 63355  97.5858 335.1083 0015522 321.5350  38.4775 15.15405221 96682
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-TILLINFINITY  (NORAD 63356, epoch 2026-12-26T16:37:27)
+platform SAT_63356_LEMUR_2_TILLINFINITY TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-TILLINFINITY
+1 63356U 25061F   26360.69268413  .00001765  00000+0  95131-4 0  9994
+2 63356  97.5843 336.0237 0016364 305.9990  53.9725 15.16026382 96796
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-KREMPEL-BRO1  (NORAD 63357, epoch 2026-12-26T19:45:48)
+platform SAT_63357_LEMUR_2_KREMPEL_BRO1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-KREMPEL-BRO1
+1 63357U 25061G   26360.82347519  .00001784  00000+0  96648-4 0  9990
+2 63357  97.5843 336.0155 0016994 306.8393  53.1281 15.15839030 96804
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-LANGER2SPACE  (NORAD 63358, epoch 2026-12-26T21:22:07)
+platform SAT_63358_LEMUR_2_LANGER2SPACE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-LANGER2SPACE
+1 63358U 25061H   26360.89036322  .00001735  00000+0  95009-4 0  9991
+2 63358  97.5850 335.8148 0015299 317.0715  42.9322 15.15496885 96798
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-BALTO  (NORAD 63395, epoch 2026-12-26T03:16:59)
+platform SAT_63395_LEMUR_2_BALTO TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-BALTO
+1 63395U 25052BH  26360.13679588  .00002343  00000+0  18566-3 0  9994
+2 63395  97.6360 251.1582 0008348 137.3121 222.8753 15.01498737 97554
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-KRISH  (NORAD 64561, epoch 2026-12-26T13:58:44)
+platform SAT_64561_LEMUR_2_KRISH TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-KRISH
+1 64561U 25135AK  26360.58245652  .00001959  00000+0  17223-3 0  9993
+2 64561  97.7879 114.5377 0000809 114.3489 245.7817 14.97711430 82704
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-HUBBLE-4  (NORAD 64565, epoch 2026-12-26T14:23:51)
+platform SAT_64565_LEMUR_2_HUBBLE_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-HUBBLE-4
+1 64565U 25135AP  26360.59990594  .00000815  00000+0  82457-4 0  9992
+2 64565  97.7835 112.4828 0002893  38.5326 321.6100 14.93668574 82592
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-SEJONG-2  (NORAD 64586, epoch 2026-12-26T23:01:03)
+platform SAT_64586_LEMUR_2_SEJONG_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-SEJONG-2
+1 64586U 25135BL  26360.95906259  .00001483  00000+0  13038-3 0  9990
+2 64586  97.7849 115.0555 0005558  52.9068 307.2662 14.98069543 82791
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-HUBBLE-5  (NORAD 64840, epoch 2026-12-26T14:15:06)
+platform SAT_64840_LEMUR_2_HUBBLE_5 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-HUBBLE-5
+1 64840U 25135BT  26360.59382669  .00001410  00000+0  13501-3 0  9991
+2 64840  97.7858 113.3809 0006320  66.2011 293.9872 14.94758373 82641
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-KARENDARRELL  (NORAD 64841, epoch 2026-12-26T14:26:40)
+platform SAT_64841_LEMUR_2_KARENDARRELL TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-KARENDARRELL
+1 64841U 25135BU  26360.60185563  .00004060  00000+0  31026-3 0  9994
+2 64841  97.7922 117.2014 0007849 261.5560  98.4775 15.02497341 82882
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-LUCILLE-ROSE  (NORAD 65403, epoch 2026-12-26T07:15:26)
+platform SAT_65403_LEMUR_2_LUCILLE_ROSE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-LUCILLE-ROSE
+1 65403U 25135BV  26360.30238826  .00002619  00000+0  20064-3 0  9995
+2 65403  97.7652 116.5275 0015642   5.3602 354.7788 15.02663526 77469
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-AFFIE-WAUWIE  (NORAD 66295, epoch 2026-12-26T10:58:54)
+platform SAT_66295_LEMUR_2_AFFIE_WAUWIE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-AFFIE-WAUWIE
+1 66295U 25248C   26360.45757855  .00008630  00000+0  26391-3 0  9992
+2 66295  45.3893 147.7508 0001767 166.8572 193.2366 15.34327287 64057
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# OTTER SDM  (NORAD 66678, epoch 2026-12-26T12:13:44)
+platform SAT_66678_OTTER_SDM TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 OTTER SDM
+1 66678U 25276N   26360.50954668  .00003078  00000+0  13856-3 0  9998
+2 66678  97.4023  70.8540 0006568  55.6671 304.5186 15.21813893 59641
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-STAS-GORBUK  (NORAD 66686, epoch 2026-12-26T11:01:23)
+platform SAT_66686_LEMUR_2_STAS_GORBUK TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-STAS-GORBUK
+1 66686U 25276W   26360.45930306  .00002558  00000+0  11810-3 0  9994
+2 66686  97.4060  70.7933 0006105  55.3728 304.8083 15.21094376 59627
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-TEODOR  (NORAD 66768, epoch 2026-12-26T10:14:47)
+platform SAT_66768_LEMUR_2_TEODOR TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-TEODOR
+1 66768U 25276DG  26360.42694219  .00002658  00000+0  11673-3 0  9990
+2 66768  97.3967  71.2510 0001504 120.8882 239.2503 15.22792464 59685
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-LAILA  (NORAD 66776, epoch 2026-12-26T04:10:24)
+platform SAT_66776_LEMUR_2_LAILA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-LAILA
+1 66776U 25276DQ  26360.17388938  .00002677  00000+0  11667-3 0  9993
+2 66776  97.3992  71.2503 0001074 147.4923 212.6380 15.23043685 59657
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-CELIJO-SB-PK  (NORAD 66781, epoch 2026-12-26T10:25:24)
+platform SAT_66781_LEMUR_2_CELIJO_SB_PK TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-CELIJO-SB-PK
+1 66781U 25276DV  26360.43430686  .00002283  00000+0  17937-3 0  9995
+2 66781  97.5067  64.9276 0003616 229.7910 130.2999 15.01850744 51468
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-FINNIAN  (NORAD 66782, epoch 2026-12-26T10:59:00)
+platform SAT_66782_LEMUR_2_FINNIAN TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-FINNIAN
+1 66782U 25276DW  26360.45764526  .00002797  00000+0  21790-3 0  9993
+2 66782  97.5162  65.3813 0008263 139.0168 221.1680 15.01970751 48844
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-STARLIGHT  (NORAD 66783, epoch 2026-12-26T10:28:22)
+platform SAT_66783_LEMUR_2_STARLIGHT TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-STARLIGHT
+1 66783U 25276DX  26360.43637288  .00001885  00000+0  15310-3 0  9994
+2 66783  97.4968  64.4916 0020603 185.4986 174.6015 15.00621456 59016
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-TARTIFLETTE  (NORAD 66784, epoch 2026-12-26T10:26:20)
+platform SAT_66784_LEMUR_2_TARTIFLETTE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-TARTIFLETTE
+1 66784U 25276DY  26360.43495947  .00002019  00000+0  16389-3 0  9996
+2 66784  97.4978  64.5075 0019329 192.5564 167.5181 15.00595937 59018
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-VUKASIN  (NORAD 66785, epoch 2026-12-26T09:53:51)
+platform SAT_66785_LEMUR_2_VUKASIN TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-VUKASIN
+1 66785U 25276DZ  26360.41240635  .00003227  00000+0  25168-3 0  9994
+2 66785  97.4738  64.7611 0006789 152.1519 208.0071 15.01823088 58985
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-HOTSPUR-TOM  (NORAD 66786, epoch 2026-12-26T10:28:14)
+platform SAT_66786_LEMUR_2_HOTSPUR_TOM TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-HOTSPUR-TOM
+1 66786U 25276EA  26360.43627497  .00002195  00000+0  17763-3 0  9997
+2 66786  97.4962  64.4344 0019927 189.6799 170.4044 15.00600742 58945
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-MYRA  (NORAD 66787, epoch 2026-12-26T12:01:40)
+platform SAT_66787_LEMUR_2_MYRA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-MYRA
+1 66787U 25276EB  26360.50116224  .00001751  00000+0  13791-3 0  9991
+2 66787  97.5309  65.5190 0016660 221.2496 138.7471 15.01967965 59060
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2 FIKRETDENGIZ  (NORAD 67363, epoch 2026-12-26T19:21:56)
+platform SAT_67363_LEMUR_2_FIKRETDENGIZ TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2 FIKRETDENGIZ
+1 67363U 26004A   26360.80690343  .00001332  00000+0  14566-3 0  9990
+2 67363  97.8115 356.6863 0007363 219.2184 140.8500 14.89486819 51946
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# DCUBED-1 (ARAQYS-D1)  (NORAD 67364, epoch 2026-12-26T18:04:43)
+platform SAT_67364_DCUBED_1_ARAQYS_D1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 DCUBED-1 (ARAQYS-D1)
+1 67364U 26004B   26360.75327672  .00000622  00000+0  73322-4 0  9994
+2 67364  97.8159 356.4687 0007695 207.7220 152.3587 14.88230133 51924
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-MARIO-SOUSA  (NORAD 67365, epoch 2026-12-26T21:40:11)
+platform SAT_67365_LEMUR_2_MARIO_SOUSA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-MARIO-SOUSA
+1 67365U 26004C   26360.90291556  .00001720  00000+0  18606-3 0  9996
+2 67365  97.8080 356.7491 0007068 217.9607 142.1113 14.89570730 51978
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-SONNENBLUME  (NORAD 67367, epoch 2026-12-26T19:32:48)
+platform SAT_67367_LEMUR_2_SONNENBLUME TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-SONNENBLUME
+1 67367U 26004E   26360.81445254  .00001089  00000+0  12124-3 0  9991
+2 67367  97.8082 356.5379 0006720 221.2371 138.8339 14.89125222 51957
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-WOBLER  (NORAD 67368, epoch 2026-12-26T10:12:20)
+platform SAT_67368_LEMUR_2_WOBLER TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-WOBLER
+1 67368U 26004F   26360.42523967  .00001494  00000+0  16215-3 0  9992
+2 67368  97.8128 356.5062 0007020 210.6929 149.3878 14.89626313 51900
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-GRAM-E-SUE  (NORAD 67370, epoch 2026-12-26T21:40:45)
+platform SAT_67370_LEMUR_2_GRAM_E_SUE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-GRAM-E-SUE
+1 67370U 26004H   26360.90330520  .00000999  00000+0  11063-3 0  9994
+2 67370  97.8065 356.6716 0005756 222.6696 137.4075 14.89503455 51973
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-KATIE  (NORAD 67387, epoch 2026-12-26T19:10:04)
+platform SAT_67387_LEMUR_2_KATIE TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-KATIE
+1 67387U 26004AA  26360.79865806  .00001976  00000+0  20376-3 0  9992
+2 67387  97.8123 357.6892 0003115 146.5041 213.6375 14.91359763 52006
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LEMUR-2-HCS-BAZUS  (NORAD 67388, epoch 2026-12-26T17:31:21)
+platform SAT_67388_LEMUR_2_HCS_BAZUS TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LEMUR-2-HCS-BAZUS
+1 67388U 26004AB  26360.73010987  .00001871  00000+0  19322-3 0  9992
+2 67388  97.8107 357.5712 0002982 139.0539 221.0904 14.91359273 51993
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

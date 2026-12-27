@@ -1,0 +1,1684 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 120 颗卫星
+# TLE 历元范围: 2026-12-23T08:25:55 ~ 2026-12-27T00:30:51 (UTC)
+
+# COSMO-SKYMED 1  (NORAD 31598, epoch 2026-12-26T23:30:23)
+platform SAT_31598_COSMO_SKYMED_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 COSMO-SKYMED 1
+1 31598U 07023A   26360.97944340  .00000681  00000+0  63057-4 0  9994
+2 31598  97.8763 194.5111 0001611  74.2720 285.8679 14.97819516 58640
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TERRASAR-X  (NORAD 31698, epoch 2026-12-26T14:13:51)
+platform SAT_31698_TERRASAR_X TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TERRASAR-X
+1 31698U 07026A   26360.59295530  .00000226  00000+0  13942-4 0  9999
+2 31698  97.4459   5.5471 0001701  93.3537 266.7892 15.19153888 82434
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SAR-LUPE 2  (NORAD 31797, epoch 2026-12-26T23:22:39)
+platform SAT_31797_SAR_LUPE_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SAR-LUPE 2
+1 31797U 07030A   26360.97406329  .00021023  00000+0  19296-3 0  9991
+2 31797  98.1122 133.1728 0008530 216.4858 143.5820 15.67731473 87021
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# COSMO-SKYMED 2  (NORAD 32376, epoch 2026-12-26T23:18:39)
+platform SAT_32376_COSMO_SKYMED_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 COSMO-SKYMED 2
+1 32376U 07059A   26360.97129280  .00000129  00000+0  22788-4 0  9999
+2 32376  97.8885 181.8421 0001223  87.3197 272.8156 14.82150803 30563
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# RADARSAT-2  (NORAD 32382, epoch 2026-12-27T00:25:11)
+platform SAT_32382_RADARSAT_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 RADARSAT-2
+1 32382U 07061A   26361.01749897 -.00000236  00000+0 -74437-4 0  9996
+2 32382  98.5800   5.2150 0001151  85.5289 274.6025 14.29982130993510
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# COSMO-SKYMED 3  (NORAD 33412, epoch 2026-12-26T21:42:47)
+platform SAT_33412_COSMO_SKYMED_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 COSMO-SKYMED 3
+1 33412U 08054A   26360.90472135  .00002632  00000+0  17519-3 0  9996
+2 33412  97.8002 222.5156 0015093 337.4084  22.6477 15.07960400985979
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TANDEM-X  (NORAD 36605, epoch 2026-12-26T14:13:51)
+platform SAT_36605_TANDEM_X TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TANDEM-X
+1 36605U 10030A   26360.59295616  .00000062  00000+0  61666-5 0  9991
+2 36605  97.4448   5.5475 0001649  79.0985 281.0435 15.19153371915859
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# COSMO-SKYMED 4  (NORAD 37216, epoch 2026-12-26T23:36:53)
+platform SAT_37216_COSMO_SKYMED_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 COSMO-SKYMED 4
+1 37216U 10060A   26360.98395359  .00000037  00000+0  11164-4 0  9990
+2 37216  97.8872 181.8575 0001335  81.5026 278.6338 14.82147614873127
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ARIRANG-5 (KOMPSAT-5)  (NORAD 39227, epoch 2026-12-26T23:22:50)
+platform SAT_39227_ARIRANG_5_KOMPSAT_5 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ARIRANG-5 (KOMPSAT-5)
+1 39227U 13042A   26360.97419801  .00000907  00000+0  69117-4 0  9992
+2 39227  97.6166 184.9905 0002930 168.9907 191.1384 15.04514100732842
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SENTINEL-1A  (NORAD 39634, epoch 2026-12-27T00:22:33)
+platform SAT_39634_SENTINEL_1A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SENTINEL-1A
+1 39634U 14016A   26361.01566323  .00000536  00000+0  11499-3 0  9991
+2 39634  98.1572   5.5781 0001322  84.0470 276.0882 14.62523614678150
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ALOS-2  (NORAD 39766, epoch 2026-12-26T23:03:04)
+platform SAT_39766_ALOS_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ALOS-2
+1 39766U 14029A   26360.96046571  .00000664  00000+0  95730-4 0  9995
+2 39766  97.9229  95.3717 0001446  97.1762 262.9614 14.79473808680083
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# GAOFEN-3  (NORAD 41727, epoch 2026-12-26T22:54:24)
+platform SAT_41727_GAOFEN_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 GAOFEN-3
+1 41727U 16049A   26360.95445083 -.00000245  00000+0 -61165-4 0  9991
+2 41727  98.4026   5.8459 0000920  72.0775 288.0515 14.42221762546434
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# PAZ  (NORAD 43215, epoch 2026-12-26T23:15:47)
+platform SAT_43215_PAZ TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 PAZ
+1 43215U 18020A   26360.96930185  .00000679  00000+0  35537-4 0  9992
+2 43215  97.4445   5.5935 0001694  89.5136 270.6293 15.19155237490279
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# NOVASAR 1  (NORAD 43619, epoch 2026-12-26T21:56:04)
+platform SAT_43619_NOVASAR_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 NOVASAR 1
+1 43619U 18071B   26360.91393610  .00001017  00000+0  94563-4 0  9998
+2 43619  97.4769 225.0027 0002064  95.9401 264.2057 14.96392860451751
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SAOCOM 1A  (NORAD 43641, epoch 2026-12-26T22:42:29)
+platform SAT_43641_SAOCOM_1A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SAOCOM 1A
+1 43641U 18076A   26360.94617025  .00000736  00000+0  98982-4 0  9996
+2 43641  97.8839 184.9241 0001442  85.8643 274.2735 14.82154741444658
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X2  (NORAD 43800, epoch 2026-12-26T22:55:39)
+platform SAT_43800_ICEYE_X2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X2
+1 43800U 18099AU  26360.95531314  .00005053  00000+0  23298-3 0  9999
+2 43800  97.4104  51.4519 0009478 358.6782   1.4426 15.20665006442080
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# RISAT-2B  (NORAD 44233, epoch 2026-12-26T23:23:39)
+platform SAT_44233_RISAT_2B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 RISAT-2B
+1 44233U 19028A   26360.97476612  .00001234  00000+0  10014-3 0  9993
+2 44233  36.9977 291.4653 0006743 153.3434 206.7657 15.01357825416812
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# RCM-1  (NORAD 44322, epoch 2026-12-25T14:58:58)
+platform SAT_44322_RCM_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 RCM-1
+1 44322U 19033A   26359.62428729 -.00000002  00000+0  52068-5 0  9994
+2 44322  97.7597   4.3335 0001527  89.6525  49.9777 14.92593308410630
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# RCM-3  (NORAD 44323, epoch 2026-12-26T19:51:47)
+platform SAT_44323_RCM_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 RCM-3
+1 44323U 19033B   26360.82762788  .00000438  00000+0  47992-4 0  9996
+2 44323  97.7600   5.6137 0001515  90.6594 269.4799 14.92591338410831
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# RCM-2  (NORAD 44324, epoch 2026-12-26T23:36:49)
+platform SAT_44324_RCM_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 RCM-2
+1 44324U 19033C   26360.98391181  .00000264  00000+0  31071-4 0  9997
+2 44324  97.7597   5.7177 0001521  89.6581 270.4813 14.92591979410844
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X4  (NORAD 44390, epoch 2026-12-26T23:30:05)
+platform SAT_44390_ICEYE_X4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X4
+1 44390U 19038D   26360.97922580  .00005761  00000+0  18266-3 0  9994
+2 44390  97.8529  45.5427 0011806 353.3678   6.7405 15.33082187411309
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# RISAT-2BR1  (NORAD 44857, epoch 2026-12-26T20:11:42)
+platform SAT_44857_RISAT_2BR1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 RISAT-2BR1
+1 44857U 19089F   26360.84146316  .00001425  00000+0  11454-3 0  9994
+2 44857  36.9613  49.1873 0013067 304.7445  55.2066 15.01327588386162
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CSG-1  (NORAD 44873, epoch 2026-12-26T22:17:56)
+platform SAT_44873_CSG_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CSG-1
+1 44873U 19092A   26360.92912456  .00000109  00000+0  20213-4 0  9993
+2 44873  97.8888 181.8104 0001377  88.7203 271.4168 14.82149608380020
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SAOCOM 1B  (NORAD 46265, epoch 2026-12-26T23:27:27)
+platform SAT_46265_SAOCOM_1B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SAOCOM 1B
+1 46265U 20059A   26360.97740351 -.00000081  00000+0 -35986-5 0  9998
+2 46265  97.8837 184.0530 0001433  83.0685 277.0691 14.82149953342040
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X7  (NORAD 46496, epoch 2026-12-26T23:42:15)
+platform SAT_46496_ICEYE_X7 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X7
+1 46496U 20068L   26360.98767586  .00004865  00000+0  14622-3 0  9998
+2 46496  97.7728 337.0625 0007560  18.2758 341.8754 15.34906512344331
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X6  (NORAD 46497, epoch 2026-12-27T00:03:28)
+platform SAT_46497_ICEYE_X6 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X6
+1 46497U 20068M   26361.00241339  .00001379  00000+0  10038-3 0  9990
+2 46497  98.1058   4.1385 0007166 145.9913 214.1773 15.05587653342230
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# RISAT-2BR2  (NORAD 46905, epoch 2026-12-26T21:40:22)
+platform SAT_46905_RISAT_2BR2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 RISAT-2BR2
+1 46905U 20081A   26360.90304311  .00000786  00000+0  65769-4 0  9990
+2 46905  36.8966 160.5595 0016154 281.1875  78.7051 15.01371940336443
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# GAOFEN-3 02  (NORAD 49495, epoch 2026-12-26T23:44:27)
+platform SAT_49495_GAOFEN_3_02 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 GAOFEN-3 02
+1 49495U 21109A   26360.98920677 -.00000175  00000+0 -40001-4 0  9992
+2 49495  98.4099   6.3580 0003744 116.2185 243.9390 14.42216180268102
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LUDI TANCE 1-01A (L-SA*)  (NORAD 51284, epoch 2026-12-26T23:42:30)
+platform SAT_51284_LUDI_TANCE_1_01A_L_SA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LUDI TANCE 1-01A (L-SA*)
+1 51284U 22007A   26360.98785109  .00000187  00000+0  25990-4 0  9999
+2 51284  97.8089   5.6398 0001429  91.8088 268.3292 14.88420930267156
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CSG-2  (NORAD 51444, epoch 2026-12-26T23:06:30)
+platform SAT_51444_CSG_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CSG-2
+1 51444U 22008A   26360.96285473  .00000181  00000+0  29309-4 0  9997
+2 51444  97.8872 181.8321 0001422  82.3068 277.8306 14.82151672265149
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# EOS-4  (NORAD 51656, epoch 2026-12-26T23:39:32)
+platform SAT_51656_EOS_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 EOS-4
+1 51656U 22013A   26360.98579214  .00000429  00000+0  28127-4 0  9991
+2 51656  97.5129   4.7131 0001912  81.4419 278.7029 15.12723629268632
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LUDI TANCE 1-01B (L-SA*)  (NORAD 51822, epoch 2026-12-27T00:30:51)
+platform SAT_51822_LUDI_TANCE_1_01B_L_SA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LUDI TANCE 1-01B (L-SA*)
+1 51822U 22018A   26361.02143186  .00000204  00000+0  27847-4 0  9991
+2 51822  97.8089   5.6708 0001553  87.2093 272.9301 14.88404174262397
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# GAOFEN-3 03  (NORAD 52200, epoch 2026-12-26T23:04:47)
+platform SAT_52200_GAOFEN_3_03 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 GAOFEN-3 03
+1 52200U 22035A   26360.96165513 -.00000224  00000+0 -54884-4 0  9996
+2 52200  98.4068   6.7512 0001122  66.4954 293.6353 14.42215138248632
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-1  (NORAD 53815, epoch 2026-12-26T21:51:36)
+platform SAT_53815_STRIX_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-1
+1 53815U 22113A   26360.91084275  .00015744  00000+0  29276-3 0  9993
+2 53815  97.4244  67.3186 0002123 243.7712 116.3320 15.48976178237182
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X25  (NORAD 56963, epoch 2026-12-26T22:07:50)
+platform SAT_56963_ICEYE_X25 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X25
+1 56963U 23084AH  26360.92211024  .00028251  00000+0  20213-3 0  9992
+2 56963  97.5983 162.6909 0001974 308.0306  52.0779 15.73708492198156
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LUDI TANCE-4 01A  (NORAD 57624, epoch 2026-12-26T12:39:22)
+platform SAT_57624_LUDI_TANCE_4_01A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LUDI TANCE-4 01A
+1 57624U 23120A   26360.52733848 -.00000168  00000+0  00000+0 0  9993
+2 57624  14.9890 189.1787 0006420  85.5648  99.5636  1.00264566 12478
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-11 (ACADIA-1)  (NORAD 57693, epoch 2026-12-26T11:34:29)
+platform SAT_57693_CAPELLA_11_ACADIA_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-11 (ACADIA-1)
+1 57693U 23126A   26360.48228303  .00014152  00000+0  13609-2 0  9994
+2 57693  53.0117  64.4880 0000982 325.3255  34.7664 14.93239010180767
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X31  (NORAD 58288, epoch 2026-12-26T22:31:21)
+platform SAT_58288_ICEYE_X31 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X31
+1 58288U 23174AJ  26360.93844701  .00009995  00000+0  24884-3 0  9991
+2 58288  97.3614  77.2617 0001754  21.4019 338.7300 15.40455545174360
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# UMBRA-07  (NORAD 58297, epoch 2026-12-26T20:42:42)
+platform SAT_58297_UMBRA_07 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 UMBRA-07
+1 58297U 23174AT  26360.86298654  .00003909  00000+0  23094-3 0  9994
+2 58297  97.3563  49.4686 0004195 120.9580 239.2064 15.12047574172504
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X35  (NORAD 58302, epoch 2026-12-26T22:40:05)
+platform SAT_58302_ICEYE_X35 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X35
+1 58302U 23174AY  26360.94450383  .00242139  22967-4  88803-3 0  9999
+2 58302  97.3647  94.4060 0006740 250.0659 109.9887 15.88280941175497
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-5 (TSUKUYOMI-I)  (NORAD 58578, epoch 2026-12-26T23:17:21)
+platform SAT_58578_QPS_SAR_5_TSUKUYOMI_I TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-5 (TSUKUYOMI-I)
+1 58578U 23196A   26360.97038951  .00005966  00000+0  22977-3 0  9998
+2 58578  42.0037 354.5891 0027796 146.0947 214.1671 15.26599862167670
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X38  (NORAD 59100, epoch 2026-12-26T22:58:54)
+platform SAT_59100_ICEYE_X38 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X38
+1 59100U 24043C   26360.95757529  .00002451  00000+0  13760-3 0  9995
+2 59100  97.8610 150.5517 0003436 129.3260 230.8276 15.14345512140836
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X37  (NORAD 59102, epoch 2026-12-26T16:52:13)
+platform SAT_59102_ICEYE_X37 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X37
+1 59102U 24043E   26360.70293559  .00001572  00000+0  10804-3 0  9997
+2 59102  97.8531 141.2355 0016020  78.6552 281.6474 15.07376450154072
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X36  (NORAD 59103, epoch 2026-12-26T20:30:51)
+platform SAT_59103_ICEYE_X36 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X36
+1 59103U 24043F   26360.85476248  .00001819  00000+0  12158-3 0  9990
+2 59103  97.8590 142.8813 0006357  38.7669 321.4014 15.08291427154177
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-3  (NORAD 59224, epoch 2026-12-26T21:58:25)
+platform SAT_59224_STRIX_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-3
+1 59224U 24047A   26360.91557709  .00003217  00000+0  14487-3 0  9998
+2 59224  97.6836 340.0391 0013942 109.2789 250.9955 15.21753256154033
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-14 (ACADIA-4)  (NORAD 59444, epoch 2026-12-26T06:49:19)
+platform SAT_59444_CAPELLA_14_ACADIA_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-14 (ACADIA-4)
+1 59444U 24066C   26360.28425061  .00004996  00000+0  35533-3 0  9998
+2 59444  45.6045 330.5950 0000571 208.8632 151.2220 15.05848929141458
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-7 (TSUKUYOMI-II)  (NORAD 59447, epoch 2026-12-26T22:57:41)
+platform SAT_59447_QPS_SAR_7_TSUKUYOMI_II TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-7 (TSUKUYOMI-II)
+1 59447U 24066F   26360.95672964  .00003027  00000+0  19333-3 0  9995
+2 59447  45.6043 311.9736 0001580 321.0334  39.0438 15.11039926149360
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ALOS-4 (DAICHI-4)  (NORAD 60182, epoch 2026-12-26T23:30:53)
+platform SAT_60182_ALOS_4_DAICHI_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ALOS-4 (DAICHI-4)
+1 60182U 24123A   26360.97978759  .00000555  00000+0  81207-4 0  9993
+2 60182  97.9218  95.3899 0001424 100.8059 259.3313 14.79475354134386
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-4  (NORAD 60352, epoch 2026-12-27T00:29:14)
+platform SAT_60352_STRIX_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-4
+1 60352U 24137A   26361.02030150  .00010213  00000+0  26686-3 0  9999
+2 60352  43.0151 262.9639 0015815 147.1636 213.0205 15.38769795133669
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-13 (ACADIA-3)  (NORAD 60419, epoch 2026-12-26T02:36:26)
+platform SAT_60419_CAPELLA_13_ACADIA_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-13 (ACADIA-3)
+1 60419U 24142A   26360.10863449  .00001677  00000+0  20827-3 0  9997
+2 60419  53.0029 299.8297 0001675  83.3601 276.7570 14.87641526128972
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X43  (NORAD 60539, epoch 2026-12-26T16:17:22)
+platform SAT_60539_ICEYE_X43 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X43
+1 60539U 24149BZ  26360.67873606  .00001283  00000+0  10663-3 0  9995
+2 60539  97.6563  74.8939 0015618 101.8651 258.4326 15.00379834128971
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# UMBRA-09  (NORAD 60541, epoch 2026-12-26T17:10:08)
+platform SAT_60541_UMBRA_09 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 UMBRA-09
+1 60541U 24149CB  26360.71537488  .00003667  00000+0  26478-3 0  9997
+2 60541  97.6909  89.6179 0001758  99.8534 260.2891 15.04722150129835
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-8 (AMATERU-IV)  (NORAD 60542, epoch 2026-12-26T16:19:09)
+platform SAT_60542_QPS_SAR_8_AMATERU_IV TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-8 (AMATERU-IV)
+1 60542U 24149CC  26360.67997160  .00002052  00000+0  14615-3 0  9997
+2 60542  97.6528  78.2712 0003681 152.4494 207.6928 15.05724652129227
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-15 (ACADIA-5)  (NORAD 60544, epoch 2026-12-23T08:25:55)
+platform SAT_60544_CAPELLA_15_ACADIA_5 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-15 (ACADIA-5)
+1 60544U 24149CE  26357.35133454  .00001584  00000+0  18215-3 0  9997
+2 60544  97.6593  65.2707 0005427 154.5727 205.5757 14.87110261128065
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X39  (NORAD 60546, epoch 2026-12-26T15:28:50)
+platform SAT_60546_ICEYE_X39 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X39
+1 60546U 24149CG  26360.64503225  .00001192  00000+0  99615-4 0  9991
+2 60546  97.6730  75.0346 0012773 223.4214 136.6004 15.00355812128975
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# UMBRA-10  (NORAD 60547, epoch 2026-12-26T17:11:02)
+platform SAT_60547_UMBRA_10 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 UMBRA-10
+1 60547U 24149CH  26360.71600409  .00008229  00000+0  34486-3 0  9994
+2 60547  97.6910  91.9948 0001110  78.0655 282.0706 15.23792724129997
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X33  (NORAD 60548, epoch 2026-12-25T04:46:25)
+platform SAT_60548_ICEYE_X33 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X33
+1 60548U 24149CJ  26359.19890483  .00000764  00000+0  63391-4 0  9992
+2 60548  97.7415  77.7848 0002280 220.8117 139.2937 15.01734710128860
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X40  (NORAD 60549, epoch 2026-12-26T14:54:45)
+platform SAT_60549_ICEYE_X40 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X40
+1 60549U 24149CK  26360.62135481  .00001964  00000+0  16701-3 0  9998
+2 60549  97.6634  73.9671 0006322 138.9085 221.2615 14.98974296128897
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SENTINEL-1C  (NORAD 62261, epoch 2026-12-26T22:55:51)
+platform SAT_62261_SENTINEL_1C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SENTINEL-1C
+1 62261U 24235A   26360.95545738  .00000030  00000+0  16157-4 0  9992
+2 62261  98.1823   5.5033 0001248  89.9882 270.1460 14.59200137109524
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X49  (NORAD 62384, epoch 2026-12-26T09:57:27)
+platform SAT_62384_ICEYE_X49 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X49
+1 62384U 24247H   26360.41489842  .00003282  00000+0  19015-3 0  9992
+2 62384  44.9994  50.1288 0001435 313.8512  46.2247 15.14291641111309
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X47  (NORAD 62389, epoch 2026-12-26T10:10:07)
+platform SAT_62389_ICEYE_X47 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X47
+1 62389U 24247N   26360.42369344  .00002078  00000+0  12464-3 0  9995
+2 62389  44.9978  49.2321 0003072 281.0190  79.0342 15.14563921111314
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-2  (NORAD 62406, epoch 2026-12-26T22:24:16)
+platform SAT_62406_STRIX_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-2
+1 62406U 24248A   26360.93352633  .00002250  00000+0  13955-3 0  9993
+2 62406  97.6553 315.9718 0016371  39.4041 320.8375 15.10671595110671
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X42  (NORAD 62698, epoch 2026-12-25T23:12:14)
+platform SAT_62698_ICEYE_X42 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X42
+1 62698U 25009CT  26359.96683830  .00000933  00000+0  97979-4 0  9994
+2 62698  97.7409  74.8318 0001465  98.0215 262.1170 14.91796515105880
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X41  (NORAD 62700, epoch 2026-12-26T16:13:36)
+platform SAT_62700_ICEYE_X41 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X41
+1 62700U 25009CV  26360.67612089  .00001028  00000+0  92671-4 0  9996
+2 62700  97.6921  77.3694 0002463  97.9256 262.2246 14.97709214106218
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X45  (NORAD 62705, epoch 2026-12-26T15:48:07)
+platform SAT_62705_ICEYE_X45 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X45
+1 62705U 25009DA  26360.65842509  .00002651  00000+0  20993-3 0  9991
+2 62705  97.8800  89.4821 0002594  68.2589 291.8911 15.01483981106552
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X44  (NORAD 62707, epoch 2026-12-26T11:01:51)
+platform SAT_62707_ICEYE_X44 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X44
+1 62707U 25009DC  26360.45962119  .00000541  00000+0  52258-4 0  9997
+2 62707  97.6917  76.4918 0001377 144.3185 215.8130 14.96831002128692
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-9 (SUSANOO-I)  (NORAD 63205, epoch 2026-12-26T18:45:02)
+platform SAT_63205_QPS_SAR_9_SUSANOO_I TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-9 (SUSANOO-I)
+1 63205U 25050A   26360.78127808  .00002299  00000+0  17405-3 0  9997
+2 63205  42.0184 116.6943 0006862 321.9403  38.0939 15.04667257 97967
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X48  (NORAD 63253, epoch 2026-12-26T04:31:49)
+platform SAT_63253_ICEYE_X48 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X48
+1 63253U 25052AV  26360.18876923  .00002215  00000+0  17853-3 0  9990
+2 63253  97.6809 249.4431 0001796  62.1416 297.9990 15.00930287 97433
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X50  (NORAD 63255, epoch 2026-12-26T23:34:32)
+platform SAT_63255_ICEYE_X50 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X50
+1 63255U 25052AX  26360.98232023  .00001198  00000+0  11223-3 0  9991
+2 63255  97.6684 248.9540 0000694  17.9913 342.1333 14.95864464 97460
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X51  (NORAD 63257, epoch 2026-12-26T20:46:43)
+platform SAT_63257_ICEYE_X51 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X51
+1 63257U 25052AZ  26360.86577740  .00002418  00000+0  19490-3 0  9998
+2 63257  97.7987 256.0254 0001966  50.3720 309.7677 15.00864926 97708
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X46  (NORAD 63258, epoch 2026-12-26T04:12:59)
+platform SAT_63258_ICEYE_X46 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X46
+1 63258U 25052BA  26360.17569034  .00001222  00000+0  11473-3 0  9995
+2 63258  97.6683 248.1739 0001576  84.4976 275.6425 14.95764421 97343
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BIOMASS  (NORAD 63772, epoch 2026-12-26T19:02:02)
+platform SAT_63772_BIOMASS TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BIOMASS
+1 63772U 25090A   26360.79308041  .00000099  00000+0  25842-4 0  9992
+2 63772  98.0714 185.3484 0001356  78.3402 281.7955 14.67535923 88938
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-10 (WADATSUMI-I)  (NORAD 64055, epoch 2026-12-26T23:18:21)
+platform SAT_64055_QPS_SAR_10_WADATSUMI_I TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-10 (WADATSUMI-I)
+1 64055U 25104A   26360.97107867  .00001797  00000+0  14448-3 0  9991
+2 64055  42.0041 294.5250 0013785 162.0532 198.0784 15.03150137 88439
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-11 (YAMATSUMI-I)  (NORAD 64340, epoch 2026-12-26T20:37:10)
+platform SAT_64340_QPS_SAR_11_YAMATSUMI_I TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-11 (YAMATSUMI-I)
+1 64340U 25125A   26360.85915063  .00001432  00000+0  11837-3 0  9998
+2 64340  42.0071 208.2409 0011718 292.6991  67.2597 15.03016640 84604
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X54  (NORAD 64570, epoch 2026-12-26T22:10:40)
+platform SAT_64570_ICEYE_X54 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X54
+1 64570U 25135AU  26360.92407877  .00001338  00000+0  12646-3 0  9995
+2 64570  97.7860 113.7754 0003091  58.0701 302.0820 14.95381238 82697
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X52  (NORAD 64572, epoch 2026-12-26T21:50:32)
+platform SAT_64572_ICEYE_X52 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X52
+1 64572U 25135AW  26360.91010082  .00000545  00000+0  56280-4 0  9996
+2 64572  97.7887 113.3183 0002861  67.7637 292.3886 14.94141250 82655
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X56  (NORAD 64574, epoch 2026-12-26T22:05:15)
+platform SAT_64574_ICEYE_X56 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X56
+1 64574U 25135AY  26360.92031845  .00001207  00000+0  11125-3 0  9993
+2 64574  97.7887 114.6994 0002586  72.2357 287.9146 14.96554844 82743
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X57  (NORAD 64578, epoch 2026-12-26T22:39:55)
+platform SAT_64578_ICEYE_X57 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X57
+1 64578U 25135BC  26360.94439378  .00002137  00000+0  17300-3 0  9996
+2 64578  97.8466 118.6166 0001883  42.7859 317.3511 15.00836868 82934
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X55  (NORAD 64581, epoch 2026-12-26T23:18:21)
+platform SAT_64581_ICEYE_X55 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X55
+1 64581U 25135BF  26360.97108696  .00000773  00000+0  73860-4 0  9997
+2 64581  97.7885 114.4709 0004038  70.4311 289.7346 14.96144938 82735
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-17 (ACADIA-7)  (NORAD 64583, epoch 2026-12-26T18:36:12)
+platform SAT_64583_CAPELLA_17_ACADIA_7 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-17 (ACADIA-7)
+1 64583U 25135BH  26360.77514556  .00002749  00000+0  26768-3 0  9992
+2 64583  97.7806 111.9301 0005873  81.1722 279.0162 14.93324986 82573
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X53  (NORAD 64584, epoch 2026-12-26T23:05:52)
+platform SAT_64584_ICEYE_X53 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X53
+1 64584U 25135BJ  26360.96241441  .00001095  00000+0  90690-4 0  9993
+2 64584  97.7209 116.7233 0001578 144.9656 215.1671 15.00911792 82998
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# NISAR  (NORAD 65053, epoch 2026-12-26T20:36:29)
+platform SAT_65053_NISAR TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 NISAR
+1 65053U 25163A   26360.85866939  .00000073  00000+0  35233-4 0  9996
+2 65053  98.4059 185.7576 0001238  89.7505 270.3827 14.42503208 74169
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-12 (KUSHINADA-I)  (NORAD 65116, epoch 2026-12-26T19:21:03)
+platform SAT_65116_QPS_SAR_12_KUSHINADA_I TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-12 (KUSHINADA-I)
+1 65116U 25169A   26360.80628725  .00001658  00000+0  13769-3 0  9995
+2 65116  42.0132  34.0783 0008306  27.3928 332.7335 15.02225571 76375
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-16 (ACADIA-6)  (NORAD 65318, epoch 2026-12-26T19:44:22)
+platform SAT_65318_CAPELLA_16_ACADIA_6 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-16 (ACADIA-6)
+1 65318U 25188D   26360.82248078  .00003399  00000+0  31106-3 0  9990
+2 65318  97.7221  73.1356 0002877 329.7411  30.3643 14.95631949 72693
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-5  (NORAD 65971, epoch 2026-12-26T13:20:15)
+platform SAT_65971_STRIX_5 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-5
+1 65971U 25229A   26360.55573467  .00001781  00000+0  13298-3 0  9999
+2 65971  41.9295 299.6922 0035854 237.0859 122.6516 15.05639512 65964
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X65  (NORAD 66300, epoch 2026-12-26T15:09:24)
+platform SAT_66300_ICEYE_X65 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X65
+1 66300U 25248H   26360.63153131  .00000417  00000+0  41973-4 0  9995
+2 66300  45.4039 201.6749 0004234   1.1661 358.9230 15.08643884 64578
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X66  (NORAD 66301, epoch 2026-12-26T19:40:16)
+platform SAT_66301_ICEYE_X66 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X66
+1 66301U 25248J   26360.81963752  .00000473  00000+0  44058-4 0  9993
+2 66301  45.4010 197.9909 0003898 356.6701   3.4155 15.09962015 64615
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X67  (NORAD 66302, epoch 2026-12-26T20:21:17)
+platform SAT_66302_ICEYE_X67 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X67
+1 66302U 25248K   26360.84811823  .00000496  00000+0  45541-4 0  9991
+2 66302  45.4043 197.5215 0005325   2.5805 357.5104 15.09920987 64638
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SENTINEL-1D  (NORAD 66315, epoch 2026-12-26T18:49:12)
+platform SAT_66315_SENTINEL_1D TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SENTINEL-1D
+1 66315U 25251A   26360.78417780 -.00000023  00000+0  49312-5 0  9994
+2 66315  98.1820   5.3883 0001239  90.1134 270.0208 14.59199980 60810
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-14 (YACHIHOKO-I)  (NORAD 66316, epoch 2026-12-26T11:31:05)
+platform SAT_66316_QPS_SAR_14_YACHIHOKO_I TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-14 (YACHIHOKO-I)
+1 66316U 25252A   26360.47992691  .00001503  00000+0  13096-3 0  9992
+2 66316  42.0031 153.9352 0002872  33.6327 326.4681 15.00727479 62397
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# UMBRA-11  (NORAD 66748, epoch 2026-12-26T05:05:49)
+platform SAT_66748_UMBRA_11 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 UMBRA-11
+1 66748U 25276CL  26360.21237588  .00015625  00000+0  46662-3 0  9991
+2 66748  97.4016  74.5129 0001739  33.8632 326.2722 15.34694399 59868
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X58  (NORAD 66751, epoch 2026-12-26T20:23:01)
+platform SAT_66751_ICEYE_X58 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X58
+1 66751U 25276CP  26360.84932590  .00001154  00000+0  60022-4 0  9998
+2 66751  97.4015  70.2215 0004079  45.5243 314.6324 15.18005902 59630
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X59  (NORAD 66752, epoch 2026-12-26T11:12:49)
+platform SAT_66752_ICEYE_X59 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X59
+1 66752U 25276CQ  26360.46723884  .00000860  00000+0  71704-4 0  9993
+2 66752  97.4716  63.9512 0001181  72.2800 287.8554 15.01045444 59111
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X60  (NORAD 66753, epoch 2026-12-26T21:34:55)
+platform SAT_66753_ICEYE_X60 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X60
+1 66753U 25276CR  26360.89925444  .00000929  00000+0  60229-4 0  9993
+2 66753  97.4002  67.4152 0003755  88.0483 272.1177 15.10433712 59454
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X61  (NORAD 66754, epoch 2026-12-26T10:40:45)
+platform SAT_66754_ICEYE_X61 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X61
+1 66754U 25276CS  26360.44496592  .00001376  00000+0  67797-4 0  9996
+2 66754  97.3952  70.2712 0005206  70.1695 290.0101 15.19595785 59603
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X62  (NORAD 66755, epoch 2026-12-26T10:44:40)
+platform SAT_66755_ICEYE_X62 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X62
+1 66755U 25276CT  26360.44768571  .00000764  00000+0  49741-4 0  9995
+2 66755  97.4003  66.5041 0003838  74.3618 285.8036 15.10763022 59358
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QPS-SAR-15 (SUKUNAMI-I)  (NORAD 67228, epoch 2026-12-26T01:15:59)
+platform SAT_67228_QPS_SAR_15_SUKUNAMI_I TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QPS-SAR-15 (SUKUNAMI-I)
+1 67228U 25307A   26360.05277547  .00001371  00000+0  12204-3 0  9999
+2 67228  42.0067 253.1874 0011251 172.9941 187.1044 15.00288237 55493
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CSG-3  (NORAD 67304, epoch 2026-12-26T06:24:00)
+platform SAT_67304_CSG_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CSG-3
+1 67304U 26001A   26360.26666756  .00000079  00000+0  16427-4 0  9999
+2 67304  97.8885 181.1553 0001059  70.3878 289.7449 14.82150052 52917
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# UMBRA-12  (NORAD 67371, epoch 2026-12-26T10:33:29)
+platform SAT_67371_UMBRA_12 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 UMBRA-12
+1 67371U 26004J   26360.43992523  .00001620  00000+0  17096-3 0  9994
+2 67371  97.8015 356.7793 0004798 207.3218 152.7748 14.90661762 51931
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X63  (NORAD 67372, epoch 2026-12-26T18:00:32)
+platform SAT_67372_ICEYE_X63 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X63
+1 67372U 26004K   26360.75037934  .00000323  00000+0  40538-4 0  9993
+2 67372  97.8099 356.5254 0003530 197.2782 162.8316 14.88570963 51943
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X64  (NORAD 67373, epoch 2026-12-26T16:54:40)
+platform SAT_67373_ICEYE_X64 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X64
+1 67373U 26004L   26360.70464008  .00000289  00000+0  37197-4 0  9993
+2 67373  97.8113 356.3349 0005053 211.1252 148.9666 14.88211289 51928
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-19 (ACADIA-9)  (NORAD 67384, epoch 2026-12-26T10:15:46)
+platform SAT_67384_CAPELLA_19_ACADIA_9 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-19 (ACADIA-9)
+1 67384U 26004X   26360.42762053  .00001589  00000+0  18512-3 0  9998
+2 67384  97.8042 355.3196 0001470  96.3189 263.8195 14.86626716 51838
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-18 (ACADIA-8)  (NORAD 67385, epoch 2026-12-26T16:58:00)
+platform SAT_67385_CAPELLA_18_ACADIA_8 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-18 (ACADIA-8)
+1 67385U 26004Y   26360.70694587  .00001599  00000+0  18603-3 0  9998
+2 67385  97.8028 355.7592 0001465  84.6491 275.4892 14.86661746 51887
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CARBSAR  (NORAD 67397, epoch 2026-12-26T17:27:04)
+platform SAT_67397_CARBSAR TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CARBSAR
+1 67397U 26004AL  26360.72713171  .00002868  00000+0  13051-3 0  9996
+2 67397  97.4619 357.8898 0006533  37.0301 323.1385 15.21510539 53026
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-6  (NORAD 68291, epoch 2026-12-26T10:36:58)
+platform SAT_68291_STRIX_6 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-6
+1 68291U 26056A   26360.44234524  .00000579  00000+0  63360-4 0  9992
+2 68291  50.2827 159.5889 0015553 265.9582  93.9591 15.02487256 42151
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CAPELLA-20 (ACADIA-10)  (NORAD 68485, epoch 2026-12-26T15:10:42)
+platform SAT_68485_CAPELLA_20_ACADIA_10 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CAPELLA-20 (ACADIA-10)
+1 68485U 26067BX  26360.63243957  .00001870  00000+0  21671-3 0  9993
+2 68485  97.7831 315.4647 0015609  88.3286 271.9717 14.86565916 40373
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X71  (NORAD 68494, epoch 2026-12-26T07:57:20)
+platform SAT_68494_ICEYE_X71 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X71
+1 68494U 26067CG  26360.33148590  .00000460  00000+0  40878-4 0  9992
+2 68494  97.7591 317.3449 0002814 114.6607 245.4910 15.00876628 40486
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X73  (NORAD 68496, epoch 2026-12-26T16:53:02)
+platform SAT_68496_ICEYE_X73 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X73
+1 68496U 26067CJ  26360.70349676  .00001004  00000+0  10226-3 0  9991
+2 68496  97.7878 316.5595 0002898  52.9379 307.2105 14.92898884 40448
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X75  (NORAD 68497, epoch 2026-12-26T14:36:58)
+platform SAT_68497_ICEYE_X75 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X75
+1 68497U 26067CK  26360.60900752  .00000266  00000+0  31429-4 0  9997
+2 68497  97.7864 316.3214 0002644  56.8420 303.3052 14.92459145 40428
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X74  (NORAD 68500, epoch 2026-12-26T14:34:13)
+platform SAT_68500_ICEYE_X74 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X74
+1 68500U 26067CN  26360.60710293  .00000692  00000+0  65211-4 0  9990
+2 68500  97.7884 316.5677 0003551  92.8421 267.3207 14.97030984 40432
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X76  (NORAD 68502, epoch 2026-12-26T14:48:54)
+platform SAT_68502_ICEYE_X76 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X76
+1 68502U 26067CQ  26360.61729640  .00000417  00000+0  46517-4 0  9992
+2 68502  97.7898 316.2702 0003534  86.7278 273.4345 14.92098728 40412
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X72  (NORAD 68504, epoch 2026-12-26T14:46:14)
+platform SAT_68504_ICEYE_X72 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X72
+1 68504U 26067CS  26360.61544720  .00000991  00000+0  86421-4 0  9993
+2 68504  97.7870 318.1120 0002312  65.6015 294.5448 14.99129578 40533
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X78  (NORAD 68995, epoch 2026-12-26T10:21:10)
+platform SAT_68995_ICEYE_X78 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X78
+1 68995U 26100R   26360.43137438  .00000195  00000+0  24667-4 0  9999
+2 68995  97.7200 254.1087 0001987 168.6309 191.4955 14.92047283 35360
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X82  (NORAD 68996, epoch 2026-12-26T03:22:56)
+platform SAT_68996_ICEYE_X82 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X82
+1 68996U 26100S   26360.14092630  .00001037  00000+0  10770-3 0  9997
+2 68996  97.7193 253.7015 0002919 218.4955 141.6056 14.92026800 35311
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-7  (NORAD 69177, epoch 2026-12-26T20:20:54)
+platform SAT_69177_STRIX_7 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-7
+1 69177U 26112A   26360.84785163  .00001379  00000+0  11895-3 0  9997
+2 69177  44.9083 259.6564 0023931  45.6328 314.6499 15.02583888 32844
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# STRIX-8  (NORAD 69701, epoch 2026-12-26T20:56:54)
+platform SAT_69701_STRIX_8 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 STRIX-8
+1 69701U 26146A   26360.87285418  .00000807  00000+0  68399-4 0  9995
+2 69701  41.9883 180.0780 0005632  16.2599 343.8408 15.05495129 27594
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X79  (NORAD 69870, epoch 2026-12-26T10:30:27)
+platform SAT_69870_ICEYE_X79 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X79
+1 69870U 26156B   26360.43781681  .00000769  00000+0  80798-4 0  9992
+2 69870  97.7399 257.9292 0005663 308.0563  52.0145 14.92287194 25660
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X81  (NORAD 69889, epoch 2026-12-25T03:31:52)
+platform SAT_69889_ICEYE_X81 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X81
+1 69889U 26156W   26359.14714092  .00000859  00000+0  79970-4 0  9990
+2 69889  97.7506 256.9235 0004556 295.0046  65.0702 14.96883431 25480
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X77  (NORAD 69892, epoch 2026-12-26T11:16:19)
+platform SAT_69892_ICEYE_X77 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X77
+1 69892U 26156Z   26360.46966716  .00001006  00000+0  10074-3 0  9997
+2 69892  97.7429 258.2285 0006384 317.6622  42.4104 14.93584561 25686
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ICEYE-X80  (NORAD 69893, epoch 2026-12-26T04:55:18)
+platform SAT_69893_ICEYE_X80 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ICEYE-X80
+1 69893U 26156AA  26360.20507387  .00001351  00000+0  13907-3 0  9996
+2 69893  97.7429 257.6779 0004078 307.4554  52.6294 14.91912521 25623
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

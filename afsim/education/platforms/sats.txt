@@ -1,0 +1,88 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 6 颗卫星
+# TLE 历元范围: 2026-12-25T14:38:58 ~ 2026-12-26T23:14:40 (UTC)
+
+# SAUDISAT 1C (SO-50)  (NORAD 27607, epoch 2026-12-26T07:32:07)
+platform SAT_27607_SAUDISAT_1C_SO_50 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SAUDISAT 1C (SO-50)
+1 27607U 02058C   26360.31397326  .00000267  00000+0  49732-4 0  9991
+2 27607  64.5520 254.3899 0064284 226.6295 132.9446 14.83413155292953
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SAUDISAT 2  (NORAD 28371, epoch 2026-12-26T20:00:54)
+platform SAT_28371_SAUDISAT_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SAUDISAT 2
+1 28371U 04025F   26360.83396786  .00000074  00000+0  27436-4 0  9995
+2 28371  98.5555   5.8684 0025758  66.1973 294.1921 14.56770788193790
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SAUDISAT 3  (NORAD 31118, epoch 2026-12-25T14:38:58)
+platform SAT_31118_SAUDISAT_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SAUDISAT 3
+1 31118U 07012B   26359.61039828  .00000070  00000+0  19500-4 0  9991
+2 31118  98.1731 310.4029 0014236 344.1564  15.9195 14.71520286 55890
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# PISAT  (NORAD 41784, epoch 2026-12-26T19:45:19)
+platform SAT_41784_PISAT TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 PISAT
+1 41784U 16059B   26360.82314586  .00000376  00000+0  71396-4 0  9994
+2 41784  97.8288 353.1490 0027844 311.9762  47.9072 14.69269776548022
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# FLYING LAPTOP  (NORAD 42831, epoch 2026-12-26T23:14:40)
+platform SAT_42831_FLYING_LAPTOP TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 FLYING LAPTOP
+1 42831U 17042G   26360.96852352  .00002199  00000+0  17192-3 0  9992
+2 42831  97.5040 149.8598 0018058 175.4716 184.6676 15.01966507515382
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SALSAT  (NORAD 46495, epoch 2026-12-26T19:43:04)
+platform SAT_46495_SALSAT TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SALSAT
+1 46495U 20068K   26360.82158562  .00003744  00000+0  12331-3 0  9998
+2 46495  97.8826  15.9756 0009045 356.0081   4.1086 15.32155980344834
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

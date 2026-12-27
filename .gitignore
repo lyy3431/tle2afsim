@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# AFSIM 仿真事件文件（体积大，可随时重新生成）
+*.aer
+
+# 备份文件（celestrak_tle.py 覆盖前自动生成）
+*.bak
+*.tle.bak.*
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# WorkBuddy 工作区内部数据
+.workbuddy/

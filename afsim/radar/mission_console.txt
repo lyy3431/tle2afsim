@@ -1,0 +1,46 @@
+mission:
+    WSF Version: 2.9.0 02-25-2022
+    Built: Feb 25 2022 08:12:40
+Plugin API version info:
+    Version: 2.9
+    Compiler: win_1916_64bit_release-hwe
+Plugins Loaded:
+    wsf_alternate_locations.dll, wsf_coverage.dll, wsf_iads_c2.dll, wsf_prompt.dll, wsf_scenario_analyzer.dll, wsf_scenario_analyzer_iads_c2.dll, wsf_air_combat.dll, wsf_annotation.dll, wsf_argo8.dll, wsf_brawler.dll, wsf_fires.dll, wsf_multiresolution.dll, wsf_oms_uci.dll, wsf_p6dof.dll, wsf_six_dof.dll, wsf_sosm.dll
+Extensions Included: 
+    sensor_plot_lib, wsf_cyber, wsf_grammar_check, wsf_l16, wsf_mil, wsf_mil_parser, wsf_mtt, wsf_nx, wsf_parser, wsf_ripr, wsf_space, wsf_weapon_server, wsf_simdis
+
+Loading simulation input.
+Loading simulation input complete.
+    Elapsed Wall Clock Time: 0.0217311
+    Elapsed Processor Time : 0.015625
+Initializing simulation.
+Initializing simulation complete.
+    Elapsed Wall Clock Time: 0.0051576
+    Elapsed Processor Time : 0
+Starting simulation.
+T = 1000.000
+POSCHK|SAT_00900_CALSPHERE_1|1067.120|10.536226|-150.729618|979622.360
+POSCHK|SAT_00902_CALSPHERE_2|1067.120|4.813280|-146.664680|1075435.907
+POSCHK|SAT_01361_LCS_1|1067.120|31.497808|136.316436|2779742.849
+POSCHK|SAT_01512_TEMPSAT_1|1067.120|-39.297174|165.708825|1163698.749
+POSCHK|SAT_01520_CALSPHERE_4A|1067.120|-32.164516|73.338641|1101089.172
+POSCHK|SAT_02826_OPS_5712_P_L_160|1067.120|-37.058198|74.109328|641576.128
+POSCHK|SAT_02874_OPS_5712_P_L_153|1067.120|-36.621375|-149.096258|916250.529
+POSCHK|SAT_05398_RIGIDSPHERE_2_LCS_4|1067.120|-72.202682|-129.180105|754665.130
+POSCHK|SAT_39490_COSMOS_2493_SKRL_756_1|1067.120|-49.007330|16.773699|568758.072
+POSCHK|SAT_39491_COSMOS_2494_SKRL_756_2|1067.120|77.111728|49.488435|571908.707
+T = 2000.000
+POSCHK|SAT_00900_CALSPHERE_1|2867.120|-87.813957|27.549113|1023168.371
+POSCHK|SAT_00902_CALSPHERE_2|2867.120|-83.874211|27.989253|1096793.850
+POSCHK|SAT_01361_LCS_1|2867.120|2.047997|-158.324521|2786203.755
+POSCHK|SAT_01512_TEMPSAT_1|2867.120|61.697704|158.163024|1090497.750
+POSCHK|SAT_01520_CALSPHERE_4A|2867.120|68.148493|66.168311|1178521.197
+POSCHK|SAT_02826_OPS_5712_P_L_160|2867.120|-27.634171|-140.375944|638307.099
+POSCHK|SAT_02874_OPS_5712_P_L_153|2867.120|-33.712603|-6.294453|910356.909
+POSCHK|SAT_05398_RIGIDSPHERE_2_LCS_4|2867.120|36.573160|-127.548005|763573.115
+POSCHK|SAT_39490_COSMOS_2493_SKRL_756_1|2867.120|62.570954|32.791334|570871.520
+POSCHK|SAT_39491_COSMOS_2494_SKRL_756_2|2867.120|-12.240970|-171.792138|552332.833
+T = 3000.000
+Simulation complete
+    Elapsed Wall Clock Time: 0.0201797
+    Elapsed Processor Time : 0.015625

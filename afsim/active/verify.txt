@@ -1,0 +1,23 @@
+# 由 gen_tle_to_afsim.py 自动生成：把各平台经纬高打到日志，用于核对轨道
+# 每次采样最多打印 50 个平台
+
+execute at_interval_of 300 s
+   int n = WsfSimulation.PlatformCount();
+   int printed = 0;
+   for (int i = 1; i <= n; i = i + 1)
+   {
+      WsfPlatform p = WsfSimulation.FindPlatform(i);
+      if (p.IsValid())
+      {
+         if (printed < 50)
+         {
+            writeln("POSCHK|", p.Name(), "|",
+                    Format.Fixed(TIME_NOW, 3), "|",
+                    Format.Fixed(p.Latitude(), 6), "|",
+                    Format.Fixed(p.Longitude(), 6), "|",
+                    Format.Fixed(p.Altitude(), 3));
+            printed = printed + 1;
+         }
+      }
+   }
+end_execute

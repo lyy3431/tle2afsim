@@ -1,0 +1,298 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 21 颗卫星
+# TLE 历元范围: 2026-12-20T20:20:10 ~ 2026-12-26T23:53:39 (UTC)
+
+# INMARSAT 4-F2 (SOUTHPA*)  (NORAD 28899, epoch 2026-12-26T21:00:33)
+platform SAT_28899_INMARSAT_4_F2_SOUTHPA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 INMARSAT 4-F2 (SOUTHPA*)
+1 28899U 05044A   26360.87539244 -.00000261  00000+0  00000+0 0  9996
+2 28899   5.3459  43.7089 0002912 237.8191 272.4771  1.00270779 77456
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# GSAT-8 (GAGAN/PRN 127)  (NORAD 37605, epoch 2026-12-26T13:25:38)
+platform SAT_37605_GSAT_8_GAGAN_PRN_127 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 GSAT-8 (GAGAN/PRN 127)
+1 37605U 11022A   26360.55947056 -.00000014  00000+0  00000+0 0  9999
+2 37605   2.6982  79.3636 0000737 201.8730 287.7103  0.98520441 55148
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LUCH 5A (SDCM/PRN 140)  (NORAD 37951, epoch 2026-12-26T22:49:53)
+platform SAT_37951_LUCH_5A_SDCM_PRN_140 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LUCH 5A (SDCM/PRN 140)
+1 37951U 11074B   26360.95131295 -.00000053  00000+0  00000+0 0  9997
+2 37951   9.2372  70.9701 0005265 207.4094 326.4985  1.00268941 54982
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SES-5 (EGNOS/PRN 136)  (NORAD 38652, epoch 2026-12-26T16:55:52)
+platform SAT_38652_SES_5_EGNOS_PRN_136 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SES-5 (EGNOS/PRN 136)
+1 38652U 12036A   26360.70546961  .00000036  00000+0  00000+0 0  9998
+2 38652   0.0440  30.9901 0002187 246.4330  76.7223  1.00271900 46384
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# GSAT-10 (GAGAN/PRN 128)  (NORAD 38779, epoch 2026-12-26T18:01:41)
+platform SAT_38779_GSAT_10_GAGAN_PRN_128 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 GSAT-10 (GAGAN/PRN 128)
+1 38779U 12051B   26360.75117296 -.00000162  00000+0  00000+0 0  9996
+2 38779   0.0454 264.9718 0004560   4.1038 179.5942  1.00270445 52048
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LUCH 5B (SDCM/PRN 125)  (NORAD 38977, epoch 2026-12-26T21:21:38)
+platform SAT_38977_LUCH_5B_SDCM_PRN_125 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LUCH 5B (SDCM/PRN 125)
+1 38977U 12061A   26360.89003137 -.00000141  00000+0  00000+0 0  9997
+2 38977  10.8947  47.9418 0007029 210.3957 141.0930  1.00270556 51531
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# ASTRA 5B (EGNOS/PRN 123)  (NORAD 39617, epoch 2026-12-26T21:53:09)
+platform SAT_39617_ASTRA_5B_EGNOS_PRN_123 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 ASTRA 5B (EGNOS/PRN 123)
+1 39617U 14011B   26360.91191189  .00000140  00000+0  00000+0 0  9992
+2 39617   0.0479  19.2225 0003586 253.4899 174.5173  1.00273079 46604
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# LUCH 5V (SDCM/PRN 141)  (NORAD 39727, epoch 2026-12-26T21:12:09)
+platform SAT_39727_LUCH_5V_SDCM_PRN_141 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 LUCH 5V (SDCM/PRN 141)
+1 39727U 14023A   26360.88344010 -.00000268  00000+0  00000+0 0  9998
+2 39727   5.6126  67.7044 0003724 230.7473 209.6127  1.00269425 46297
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# GSAT-15 (GAGAN/PRN 139)  (NORAD 41028, epoch 2026-12-26T21:50:37)
+platform SAT_41028_GSAT_15_GAGAN_PRN_139 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 GSAT-15 (GAGAN/PRN 139)
+1 41028U 15065A   26360.91015921 -.00000255  00000+0  00000+0 0  9998
+2 41028   0.0482 245.3544 0002226   2.3137 268.8953  1.00269724 40732
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# EUTELSAT 117 WEST B (W*)  (NORAD 41589, epoch 2026-12-24T20:12:43)
+platform SAT_41589_EUTELSAT_117_WEST_B_W TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 EUTELSAT 117 WEST B (W*)
+1 41589U 16038B   26358.84216876 -.00000003  00000+0  00000+0 0  9993
+2 41589   0.0095 155.8930 0000346 296.0723 187.5904  1.00273265 38579
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SES-15 (WAAS/PRN 133)  (NORAD 42709, epoch 2026-12-25T22:25:42)
+platform SAT_42709_SES_15_WAAS_PRN_133 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SES-15 (WAAS/PRN 133)
+1 42709U 17026A   26359.93451925  .00000065  00000+0  00000+0 0  9990
+2 42709   0.0177 349.7685 0000789 295.5167  16.4398  1.00269150  9352
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QZS-2 (QZSS/PRN 194)  (NORAD 42738, epoch 2026-12-26T15:31:25)
+platform SAT_42738_QZS_2_QZSS_PRN_194 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QZS-2 (QZSS/PRN 194)
+1 42738U 17028A   26360.64682731 -.00000113  00000+0  00000+0 0  9990
+2 42738  39.1383 240.3115 0754740 269.6583 323.5252  1.00287214  9540
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QZS-3 (QZSS/PRN 199)  (NORAD 42917, epoch 2026-12-26T21:18:11)
+platform SAT_42917_QZS_3_QZSS_PRN_199 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QZS-3 (QZSS/PRN 199)
+1 42917U 17048A   26360.88762770 -.00000346  00000+0  00000+0 0  9997
+2 42917   0.0879 122.6986 0002195 154.9181 264.2660  1.00265854 34193
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QZS-4 (QZSS/PRN 195)  (NORAD 42965, epoch 2026-12-20T20:20:10)
+platform SAT_42965_QZS_4_QZSS_PRN_195 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QZS-4 (QZSS/PRN 195)
+1 42965U 17062A   26354.84734726 -.00000315  00000+0  00000+0 0  9991
+2 42965  39.9849 341.0885 0750220 271.9272 277.0057  1.00245704 33675
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 G1 (PRN 130)  (NORAD 43683, epoch 2026-12-26T22:47:53)
+platform SAT_43683_BEIDOU_3_G1_PRN_130 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 G1 (PRN 130)
+1 43683U 18085A   26360.94992627 -.00000108  00000+0  00000+0 0  9999
+2 43683   2.8805  92.1531 0002460  12.0174 133.3271  1.00270847 29995
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# EUTELSAT 5 WEST B (EGN*)  (NORAD 44624, epoch 2026-12-26T20:18:15)
+platform SAT_44624_EUTELSAT_5_WEST_B_EGN TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 EUTELSAT 5 WEST B (EGN*)
+1 44624U 19067A   26360.84601223 -.00000040  00000+0  00000+0 0  9999
+2 44624   0.0631 352.5236 0003373 282.5887 119.7837  1.00271109 26357
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 G2 (PRN 144)  (NORAD 45344, epoch 2026-12-26T23:53:39)
+platform SAT_45344_BEIDOU_3_G2_PRN_144 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 G2 (PRN 144)
+1 45344U 20017A   26360.99559606 -.00000139  00000+0  00000+0 0  9998
+2 45344   2.8052  49.9523 0002797 225.8037 258.1889  1.00271408 25194
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 G3 (PRN 143)  (NORAD 45807, epoch 2026-12-26T22:33:47)
+platform SAT_45807_BEIDOU_3_G3_PRN_143 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 G3 (PRN 143)
+1 45807U 20040A   26360.94013287 -.00000353  00000+0  00000+0 0  9991
+2 45807   2.9193  67.2374 0005238 280.4982 196.7081  1.00271617 24003
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# GALAXY 30 (WAAS/PRN 135)  (NORAD 46114, epoch 2026-12-26T21:39:11)
+platform SAT_46114_GALAXY_30_WAAS_PRN_135 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 GALAXY 30 (WAAS/PRN 135)
+1 46114U 20056C   26360.90221317  .00000039  00000+0  00000+0 0  9991
+2 46114   0.0175  13.1111 0002476 272.2862   9.7836  1.00271102 23223
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QZS-1R (QZSS/PRN 196)  (NORAD 49336, epoch 2026-12-26T16:35:56)
+platform SAT_49336_QZS_1R_QZSS_PRN_196 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QZS-1R (QZSS/PRN 196)
+1 49336U 21096A   26360.69162985 -.00000280  00000+0  00000+0 0  9995
+2 49336  37.8621  76.7477 0756503 271.7163 128.4596  1.00251859 18943
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# QZS-6 (QZSS/PRN 200)  (NORAD 62876, epoch 2026-12-26T21:50:37)
+platform SAT_62876_QZS_6_QZSS_PRN_200 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 QZS-6 (QZSS/PRN 200)
+1 62876U 25023A   26360.91015921 -.00000230  00000+0  00000+0 0  9990
+2 62876   0.0338 298.7276 0002505 336.9032 237.9462  1.00270318  6881
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

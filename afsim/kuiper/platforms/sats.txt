@@ -1,0 +1,5478 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 391 颗卫星
+# TLE 历元范围: 2026-12-26T00:17:20 ~ 2026-12-26T22:09:47 (UTC)
+
+# KUIPER-00008  (NORAD 63724, epoch 2026-12-26T16:01:14)
+platform SAT_63724_KUIPER_00008 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00008
+1 63724U 25088A   26360.66752315  .00000365  00000+0  76836-4 0  9994
+2 63724  51.8999 236.8810 0001018  95.8432 264.2646 14.79934788 91284
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00009  (NORAD 63725, epoch 2026-12-26T09:18:10)
+platform SAT_63725_KUIPER_00009 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00009
+1 63725U 25088B   26360.38762574 -.00000902  00000+0 -89354-4 0  9990
+2 63725  51.9054 239.4631 0000797  90.5644 269.5410 14.79928202 91223
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00010  (NORAD 63726, epoch 2026-12-26T21:49:22)
+platform SAT_63726_KUIPER_00010 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00010
+1 63726U 25088C   26360.90928930 -.00000939  00000+0 -94107-4 0  9991
+2 63726  51.9011 230.9373 0001144  97.0062 263.1031 14.79930355 91006
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00011  (NORAD 63727, epoch 2026-12-26T09:28:25)
+platform SAT_63727_KUIPER_00011 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00011
+1 63727U 25088D   26360.39473696  .00000492  00000+0  93513-4 0  9991
+2 63727  51.9000 240.7441 0001343  91.5576 268.5540 14.79929651 90954
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00012  (NORAD 63728, epoch 2026-12-26T22:01:01)
+platform SAT_63728_KUIPER_00012 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00012
+1 63728U 25088E   26360.91737696  .00000133  00000+0  46454-4 0  9997
+2 63728  51.8998 223.3806 0000972  96.7327 263.3746 14.79931760 91192
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00013  (NORAD 63729, epoch 2026-12-26T10:38:27)
+platform SAT_63729_KUIPER_00013 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00013
+1 63729U 25088F   26360.44337715  .00000585  00000+0  10576-3 0  9990
+2 63729  51.9015 257.9981 0000943  95.5028 264.6042 14.79935957 90772
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00014  (NORAD 63730, epoch 2026-12-26T09:49:50)
+platform SAT_63730_KUIPER_00014 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00014
+1 63730U 25088G   26360.40961175 -.00000529  00000+0 -40332-4 0  9995
+2 63730  51.9020 258.0931 0000798  89.5434 270.5620 14.79933186 90588
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00015  (NORAD 63731, epoch 2026-12-26T18:29:08)
+platform SAT_63731_KUIPER_00015 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00015
+1 63731U 25088H   26360.77023772  .00000387  00000+0  79791-4 0  9999
+2 63731  51.8999 266.5173 0000875  92.2650 267.8413 14.79938852 90957
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00016  (NORAD 63732, epoch 2026-12-26T03:16:55)
+platform SAT_63732_KUIPER_00016 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00016
+1 63732U 25088J   26360.13675770  .00003675  00000+0  51043-3 0  9993
+2 63732  51.9031 261.7892 0000763  87.4302 272.6748 14.79965369 90506
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00018  (NORAD 63733, epoch 2026-12-26T02:43:54)
+platform SAT_63733_KUIPER_00018 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00018
+1 63733U 25088K   26360.11382727  .00000418  00000+0  83856-4 0  9999
+2 63733  51.9016 251.9665 0001236  85.9956 274.1148 14.79935459 90646
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00019  (NORAD 63734, epoch 2026-12-26T09:51:16)
+platform SAT_63734_KUIPER_00019 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00019
+1 63734U 25088L   26360.41061035  .00000004  00000+0  29578-4 0  9991
+2 63734  51.8997 249.3721 0000758  87.1415 272.9634 14.79935627 90700
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00020  (NORAD 63735, epoch 2026-12-26T10:46:13)
+platform SAT_63735_KUIPER_00020 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00020
+1 63735U 25088M   26360.44877190 -.00000174  00000+0  61566-5 0  9995
+2 63735  51.9028 252.9635 0001197  89.5273 270.5826 14.79929325 90869
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00021  (NORAD 63736, epoch 2026-12-26T09:57:36)
+platform SAT_63736_KUIPER_00021 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00021
+1 63736U 25088N   26360.41500099 -.00000178  00000+0  56496-5 0  9994
+2 63736  51.9007 253.0536 0001290  87.9931 272.1179 14.79928386 90692
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00023  (NORAD 63737, epoch 2026-12-26T02:36:07)
+platform SAT_63737_KUIPER_00023 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00023
+1 63737U 25088P   26360.10842364 -.00000470  00000+0 -32682-4 0  9991
+2 63737  51.9037 256.9002 0000509  95.8519 264.2501 14.79931313 90918
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00024  (NORAD 63738, epoch 2026-12-26T09:24:31)
+platform SAT_63738_KUIPER_00024 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00024
+1 63738U 25088Q   26360.39203519 -.00001027  00000+0 -10575-3 0  9991
+2 63738  51.9014 243.2835 0001247  92.3316 267.7789 14.79930756 91258
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00025  (NORAD 63739, epoch 2026-12-26T10:01:30)
+platform SAT_63739_KUIPER_00025 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00025
+1 63739U 25088R   26360.41771012 -.00000020  00000+0  26436-4 0  9998
+2 63739  51.9033 250.6525 0001118  86.3724 273.7367 14.79933188 91016
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00027  (NORAD 63740, epoch 2026-12-26T09:20:38)
+platform SAT_63740_KUIPER_00027 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00027
+1 63740U 25088S   26360.38933310 -.00000253  00000+0 -41265-5 0  9994
+2 63740  51.9015 245.7182 0001273  88.0137 272.0972 14.79929611 90818
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00028  (NORAD 63741, epoch 2026-12-26T02:06:54)
+platform SAT_63741_KUIPER_00028 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00028
+1 63741U 25088T   26360.08813341 -.00001175  00000+0 -12515-3 0  9991
+2 63741  51.9023 244.4736 0001172  94.5761 265.5336 14.79929494 91217
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00029  (NORAD 63742, epoch 2026-12-26T09:38:35)
+platform SAT_63742_KUIPER_00029 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00029
+1 63742U 25088U   26360.40180190 -.00000300  00000+0 -10295-4 0  9990
+2 63742  51.9012 241.8044 0000939  96.3196 263.7873 14.79930084 90808
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00030  (NORAD 63743, epoch 2026-12-26T17:03:32)
+platform SAT_63743_KUIPER_00030 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00030
+1 63743U 25088V   26360.71079421  .00000314  00000+0  70249-4 0  9997
+2 63743  51.9021 259.2560 0001190  86.4838 273.6261 14.79935368 90876
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00031  (NORAD 63744, epoch 2026-12-26T02:03:03)
+platform SAT_63744_KUIPER_00031 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00031
+1 63744U 25088W   26360.08545377  .00002707  00000+0  38391-3 0  9995
+2 63744  51.9003 247.0410 0000982  93.3498 266.7576 14.79937632 90703
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00032  (NORAD 63745, epoch 2026-12-26T10:08:45)
+platform SAT_63745_KUIPER_00032 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00032
+1 63745U 25088X   26360.42274404  .00008227  00000+0  17792-3 0  9999
+2 63745  51.8653  44.7035 0003809  81.1640 278.9782 15.45393384 94548
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00033  (NORAD 63746, epoch 2026-12-26T19:06:06)
+platform SAT_63746_KUIPER_00033 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00033
+1 63746U 25088Y   26360.79591427  .00001238  00000+0  19140-3 0  9991
+2 63746  51.9010 273.8973 0001131  79.0109 281.0980 14.79933477 90871
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00034  (NORAD 63747, epoch 2026-12-26T08:43:40)
+platform SAT_63747_KUIPER_00034 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00034
+1 63747U 25088Z   26360.36366137  .00000346  00000+0  74337-4 0  9992
+2 63747  51.9014 238.3530 0001117  92.3344 267.7746 14.79935992 91016
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00035  (NORAD 63748, epoch 2026-12-26T11:19:18)
+platform SAT_63748_KUIPER_00035 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00035
+1 63748U 25088AA  26360.47174071 -.00000511  00000+0 -37993-4 0  9992
+2 63748  51.8991 262.8239 0000930  90.5200 269.5869 14.79920850 90732
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00037  (NORAD 63749, epoch 2026-12-26T11:09:07)
+platform SAT_63749_KUIPER_00037 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00037
+1 63749U 25088AB  26360.46467288  .00000405  00000+0  82203-4 0  9991
+2 63749  51.9000 261.7216 0001116  84.7690 275.3400 14.79927502 91539
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00038  (NORAD 63750, epoch 2026-12-26T09:16:45)
+platform SAT_63750_KUIPER_00038 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00038
+1 63750U 25088AC  26360.38663806 -.00000949  00000+0 -95503-4 0  9990
+2 63750  51.9009 248.2520 0000705  94.9743 265.1300 14.79932781 90713
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00039  (NORAD 64500, epoch 2026-12-26T18:20:42)
+platform SAT_64500_KUIPER_00039 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00039
+1 64500U 25134A   26360.76438398 -.00000360  00000+0 -18269-4 0  9995
+2 64500  51.9040  21.5782 0000553  47.5008 312.6002 14.79933527 83328
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00040  (NORAD 64501, epoch 2026-12-26T18:53:48)
+platform SAT_64501_KUIPER_00040 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00040
+1 64501U 25134B   26360.78736166  .00000740  00000+0  12607-3 0  9991
+2 64501  51.9002  31.5037 0000553  39.2634 320.8369 14.79929238 83189
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00041  (NORAD 64502, epoch 2026-12-26T19:38:31)
+platform SAT_64502_KUIPER_00041 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00041
+1 64502U 25134C   26360.81841930  .00000049  00000+0  35446-4 0  9991
+2 64502  51.9022  33.7679 0000563  55.0387 305.0628 14.79934205 83150
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00042  (NORAD 64503, epoch 2026-12-26T18:57:39)
+platform SAT_64503_KUIPER_00042 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00042
+1 64503U 25134D   26360.79004159  .00000650  00000+0  11425-3 0  9991
+2 64503  51.8997  28.8683 0000749  45.7172 314.3852 14.79937527 83225
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00043  (NORAD 64504, epoch 2026-12-26T19:09:18)
+platform SAT_64504_KUIPER_00043 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00043
+1 64504U 25134E   26360.79813573  .00001301  00000+0  19964-3 0  9990
+2 64504  51.9086  21.3759 0000830 330.8806  29.2110 14.79939805 83333
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00044  (NORAD 64505, epoch 2026-12-26T18:49:53)
+platform SAT_64505_KUIPER_00044 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00044
+1 64505U 25134F   26360.78464887  .00000944  00000+0  15288-3 0  9997
+2 64505  51.8994  33.8979 0000557  44.7688 315.3319 14.79931379 83156
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00046  (NORAD 64506, epoch 2026-12-26T19:42:24)
+platform SAT_64506_KUIPER_00046 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00046
+1 64506U 25134G   26360.82111771  .00001169  00000+0  18239-3 0  9993
+2 64506  51.9001  31.2014 0000453  51.8352 308.2651 14.79926416 83191
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00047  (NORAD 64507, epoch 2026-12-26T17:59:15)
+platform SAT_64507_KUIPER_00047 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00047
+1 64507U 25134H   26360.74948027  .00001183  00000+0  18414-3 0  9998
+2 64507  51.9013   4.0549 0000552  72.7668 287.3355 14.79933495 83562
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00048  (NORAD 64508, epoch 2026-12-26T07:27:10)
+platform SAT_64508_KUIPER_00048 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00048
+1 64508U 25134J   26360.31054383  .00001366  00000+0  20811-3 0  9992
+2 64508  51.9016   6.0057 0000584  61.2515 298.8506 14.79937401 83501
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00049  (NORAD 64509, epoch 2026-12-26T17:39:49)
+platform SAT_64509_KUIPER_00049 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00049
+1 64509U 25134K   26360.73599346 -.00000178  00000+0  57018-5 0  9994
+2 64509  51.9026  16.6078 0000664   5.0139 355.0830 14.79933398 83394
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00050  (NORAD 64510, epoch 2026-12-26T00:17:20)
+platform SAT_64510_KUIPER_00050 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00050
+1 64510U 25134L   26360.01204625  .00001294  00000+0  19875-3 0  9996
+2 64510  51.9009   2.3261 0000743  48.0558 312.0467 14.79939515 83535
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00051  (NORAD 64511, epoch 2026-12-26T18:42:32)
+platform SAT_64511_KUIPER_00051 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00051
+1 64511U 25134M   26360.77954577 -.00000123  00000+0  12896-4 0  9996
+2 64511  51.9020  15.1190 0000738  41.6228 318.4791 14.79931628 83413
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00053  (NORAD 64513, epoch 2026-12-26T17:40:16)
+platform SAT_64513_KUIPER_00053 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00053
+1 64513U 25134P   26360.73630303 -.00001455  00000+0 -15431-3 0  9999
+2 64513  51.9026   8.4995 0001454 121.6069 238.5037 14.81800896 83507
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00054  (NORAD 64514, epoch 2026-12-26T17:06:44)
+platform SAT_64514_KUIPER_00054 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00054
+1 64514U 25134Q   26360.71301699 -.00000382  00000+0 -21092-4 0  9990
+2 64514  51.8999   6.6951 0000781  47.7839 312.3189 14.79931236 83524
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00055  (NORAD 64515, epoch 2026-12-26T14:17:26)
+platform SAT_64515_KUIPER_00055 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00055
+1 64515U 25134R   26360.59545041  .00001321  00000+0  20219-3 0  9999
+2 64515  51.9027 319.8981 0000947  63.9622 296.1438 14.79939774 84177
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00056  (NORAD 64516, epoch 2026-12-26T17:47:37)
+platform SAT_64516_KUIPER_00056 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00056
+1 64516U 25134S   26360.74140721  .00000798  00000+0  13374-3 0  9994
+2 64516  51.9032  11.7216 0000653  35.9935 324.1071 14.79929436 83463
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00057  (NORAD 64517, epoch 2026-12-26T07:52:30)
+platform SAT_64517_KUIPER_00057 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00057
+1 64517U 25134T   26360.32812610  .00001152  00000+0  18007-3 0  9995
+2 64517  51.9008  20.9370 0000598  54.7167 305.3852 14.79928697 83291
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00058  (NORAD 64518, epoch 2026-12-26T18:32:20)
+platform SAT_64518_KUIPER_00058 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00058
+1 64518U 25134U   26360.77245844  .00000628  00000+0  11140-3 0  9992
+2 64518  51.9033  13.9636 0000698  34.4673 325.6335 14.79939121 83436
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00059  (NORAD 64519, epoch 2026-12-26T07:19:24)
+platform SAT_64519_KUIPER_00059 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00059
+1 64519U 25134V   26360.30514998 -.00000404  00000+0 -23952-4 0  9990
+2 64519  51.9034  11.0602 0000627  46.0711 314.0303 14.79930488 83438
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00060  (NORAD 64520, epoch 2026-12-26T17:51:30)
+platform SAT_64520_KUIPER_00060 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00060
+1 64520U 25134W   26360.74410482  .00001053  00000+0  16712-3 0  9997
+2 64520  51.9043   9.2193 0000564  60.5642 299.5377 14.79931198 83480
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00061  (NORAD 64521, epoch 2026-12-26T18:55:17)
+platform SAT_64521_KUIPER_00061 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00061
+1 64521U 25134X   26360.78839338  .00038958  00000+0  55132-2 0  9999
+2 64521  51.9055  17.3308 0001419 356.5078   3.5873 14.76709911 83378
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00062  (NORAD 64522, epoch 2026-12-26T18:24:33)
+platform SAT_64522_KUIPER_00062 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00062
+1 64522U 25134Y   26360.76705850  .00001242  00000+0  19196-3 0  9996
+2 64522  51.8969  18.9417 0000630  33.2836 326.8166 14.79931658 83368
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00063  (NORAD 64523, epoch 2026-12-26T08:29:29)
+platform SAT_64523_KUIPER_00063 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00063
+1 64523U 25134Z   26360.35381266  .00000352  00000+0  75212-4 0  9996
+2 64523  51.9051  28.4303 0000439  58.8450 301.2556 14.79933732 83190
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00064  (NORAD 64524, epoch 2026-12-26T18:16:49)
+platform SAT_64524_KUIPER_00064 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00064
+1 64524U 25134AA  26360.76167926  .00000801  00000+0  13407-3 0  9993
+2 64524  51.9051  24.0560 0000547  45.3122 314.7885 14.79934000 83299
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00065  (NORAD 64525, epoch 2026-12-26T19:46:19)
+platform SAT_64525_KUIPER_00065 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00065
+1 64525U 25134AB  26360.82383907  .00001046  00000+0  16617-3 0  9998
+2 64525  51.9031  28.9619 0000578  76.3233 283.7794 14.79931625 83213
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00066  (NORAD 64526, epoch 2026-12-26T15:43:00)
+platform SAT_64526_KUIPER_00066 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00066
+1 64526U 25134AC  26360.65486453 -.00000655  00000+0 -56909-4 0  9996
+2 64526  51.9033 326.9633 0001037  54.5222 305.5837 14.79930609 84088
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00069  (NORAD 64816, epoch 2026-12-26T12:15:12)
+platform SAT_64816_KUIPER_00069 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00069
+1 64816U 25151A   26360.51056570 -.00000011  00000+0  27568-4 0  9999
+2 64816  51.9035  70.2364 0000492  73.6243 286.4773 14.79931667 79974
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00070  (NORAD 64817, epoch 2026-12-26T15:39:25)
+platform SAT_64817_KUIPER_00070 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00070
+1 64817U 25151B   26360.65238393  .00003310  00000+0  46272-3 0  9996
+2 64817  51.9001  94.4871 0000715  95.4067 264.6977 14.79956766 79659
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00071  (NORAD 64818, epoch 2026-12-26T12:28:52)
+platform SAT_64818_KUIPER_00071 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00071
+1 64818U 25151C   26360.52005360  .00001384  00000+0  21049-3 0  9993
+2 64818  51.9018  92.6320 0000487 104.1150 255.9867 14.79933131 78486
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00072  (NORAD 64819, epoch 2026-12-26T12:11:17)
+platform SAT_64819_KUIPER_00072 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00072
+1 64819U 25151D   26360.50784599  .00001336  00000+0  20423-3 0  9992
+2 64819  51.8986  72.5759 0000285  62.5702 297.5289 14.79932853 78760
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00073  (NORAD 64820, epoch 2026-12-26T13:17:28)
+platform SAT_64820_KUIPER_00073 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00073
+1 64820U 25151E   26360.55380528  .00001450  00000+0  21910-3 0  9992
+2 64820  51.9007  92.4498 0000452  91.5190 268.5824 14.79942999 79673
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00075  (NORAD 64822, epoch 2026-12-26T09:53:08)
+platform SAT_64822_KUIPER_00075 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00075
+1 64822U 25151G   26360.41189835  .00013041  00000+0  32654-3 0  9993
+2 64822  51.8619 241.6835 0002539 195.3856 164.7055 15.40416404 81409
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00076  (NORAD 64823, epoch 2026-12-26T07:04:03)
+platform SAT_64823_KUIPER_00076 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00076
+1 64823U 25151H   26360.29448776  .00001508  00000+0  22672-3 0  9996
+2 64823  51.9025  83.6296 0000174  72.2344 287.8638 14.79935993 78595
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00077  (NORAD 64824, epoch 2026-12-26T15:02:30)
+platform SAT_64824_KUIPER_00077 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00077
+1 64824U 25151J   26360.62674259  .00000019  00000+0  31492-4 0  9998
+2 64824  51.9019  87.1879 0000191  73.3482 286.7501 14.79931384 78574
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00078  (NORAD 64825, epoch 2026-12-26T12:40:31)
+platform SAT_64825_KUIPER_00078 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00078
+1 64825U 25151K   26360.52814671  .00001353  00000+0  20651-3 0  9998
+2 64825  51.9016  85.0848 0000712  58.5480 301.5552 14.79909024 78597
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00079  (NORAD 64826, epoch 2026-12-26T13:21:21)
+platform SAT_64826_KUIPER_00079 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00079
+1 64826U 25151L   26360.55650070  .00001426  00000+0  21600-3 0  9999
+2 64826  51.8999  89.9042 0000360  99.4171 260.6832 14.79936260 79720
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00080  (NORAD 64827, epoch 2026-12-26T12:32:44)
+platform SAT_64827_KUIPER_00080 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00080
+1 64827U 25151M   26360.52274118 -.00000394  00000+0 -22672-4 0  9998
+2 64827  51.9011  90.0712 0000284  79.8273 280.2722 14.79937607 78523
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00082  (NORAD 64828, epoch 2026-12-26T12:03:32)
+platform SAT_64828_KUIPER_00082 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00082
+1 64828U 25151N   26360.50246294  .00001344  00000+0  20524-3 0  9998
+2 64828  51.9019  77.7371 0000262  56.5056 303.5932 14.79941688 78696
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00083  (NORAD 64829, epoch 2026-12-26T11:51:54)
+platform SAT_64829_KUIPER_00083 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00083
+1 64829U 25151P   26360.49438122  .00001433  00000+0  21686-3 0  9999
+2 64829  51.9023  85.2514 0000374  87.7803 272.3203 14.79933750 79770
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00084  (NORAD 64830, epoch 2026-12-26T13:13:36)
+platform SAT_64830_KUIPER_00084 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00084
+1 64830U 25151Q   26360.55111759  .00001365  00000+0  20803-3 0  9996
+2 64830  51.9019  94.9864 0000235 128.1789 231.9195 14.79940569 78452
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00085  (NORAD 64831, epoch 2026-12-26T06:23:13)
+platform SAT_64831_KUIPER_00085 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00085
+1 64831U 25151R   26360.26612289  .00001407  00000+0  21357-3 0  9991
+2 64831  51.9037  78.8558 0000258  83.2572 276.8420 14.79931075 78653
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00086  (NORAD 64832, epoch 2026-12-26T12:36:38)
+platform SAT_64832_KUIPER_00086 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00086
+1 64832U 25151S   26360.52544894  .00000037  00000+0  33877-4 0  9996
+2 64832  51.8990  87.6207 0000608 101.5850 258.5181 14.79934381 78555
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00087  (NORAD 64833, epoch 2026-12-26T21:10:01)
+platform SAT_64833_KUIPER_00087 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00087
+1 64833U 25151T   26360.88196037  .00000660  00000+0  11562-3 0  9996
+2 64833  51.9011  68.4892 0000338  54.0549 306.0445 14.79929846 78849
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00089  (NORAD 64834, epoch 2026-12-26T11:18:48)
+platform SAT_64834_KUIPER_00089 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00089
+1 64834U 25151U   26360.47139563  .00000121  00000+0  44800-4 0  9997
+2 64834  51.9024  75.3395 0000229  65.1412 294.9574 14.79934261 78722
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00090  (NORAD 64835, epoch 2026-12-26T21:13:54)
+platform SAT_64835_KUIPER_00090 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00090
+1 64835U 25151V   26360.88465841  .00000349  00000+0  74727-4 0  9997
+2 64835  51.8988  65.9844 0000441  66.1722 293.9286 14.79939179 78885
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00091  (NORAD 64836, epoch 2026-12-26T11:22:41)
+platform SAT_64836_KUIPER_00091 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00091
+1 64836U 25151W   26360.47409455 -.00000203  00000+0  23202-5 0  9995
+2 64836  51.8978  72.8527 0000542  86.8595 273.2429 14.79934515 78754
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00092  (NORAD 64837, epoch 2026-12-26T12:48:17)
+platform SAT_64837_KUIPER_00092 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00092
+1 64837U 25151X   26360.53353901  .00001344  00000+0  20525-3 0  9996
+2 64837  51.9024  80.0740 0000396  89.3244 270.7764 14.79933761 79872
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00093  (NORAD 64838, epoch 2026-12-26T12:44:23)
+platform SAT_64838_KUIPER_00093 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00093
+1 64838U 25151Y   26360.53083248 -.00000191  00000+0  39744-5 0  9996
+2 64838  51.8992  82.5488 0000199  82.6442 277.4543 14.79933917 78623
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00094  (NORAD 64839, epoch 2026-12-26T09:02:36)
+platform SAT_64839_KUIPER_00094 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00094
+1 64839U 25151Z   26360.37680686  .00001239  00000+0  19155-3 0  9993
+2 64839  51.9047  38.3849 0000576  74.4839 285.6187 14.79931064 79238
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00081  (NORAD 65132, epoch 2026-12-26T20:32:41)
+platform SAT_65132_KUIPER_00081 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00081
+1 65132U 25171A   26360.85604013  .00002722  00000+0  38580-3 0  9996
+2 65132  51.9008 296.1124 0000883  80.2902 279.8161 14.79953458 76302
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00088  (NORAD 65133, epoch 2026-12-26T21:42:47)
+platform SAT_65133_KUIPER_00088 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00088
+1 65133U 25171B   26360.90471188 -.00000305  00000+0 -11001-4 0  9995
+2 65133  51.9003 313.3934 0001167  54.9542 305.1530 14.79931257 76062
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00095  (NORAD 65134, epoch 2026-12-26T12:30:22)
+platform SAT_65134_KUIPER_00095 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00095
+1 65134U 25171C   26360.52109843  .00007232  00000+0  97699-3 0  9990
+2 65134  51.9054 295.1024 0001501  64.5821 295.5297 14.79916806 76284
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00096  (NORAD 65135, epoch 2026-12-26T06:30:37)
+platform SAT_65135_KUIPER_00096 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00096
+1 65135U 25171D   26360.27126779  .00001494  00000+0  22496-3 0  9997
+2 65135  51.9002 308.6834 0001066  62.7526 297.3545 14.79938302 76073
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00097  (NORAD 65136, epoch 2026-12-26T14:32:58)
+platform SAT_65136_KUIPER_00097 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00097
+1 65136U 25171E   26360.60623803  .00000528  00000+0  98304-4 0  9994
+2 65136  51.9021 309.8935 0001004  67.8378 292.2691 14.79938423 76073
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00098  (NORAD 65137, epoch 2026-12-26T14:29:04)
+platform SAT_65137_KUIPER_00098 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00098
+1 65137U 25171F   26360.60352590  .00000488  00000+0  93042-4 0  9996
+2 65137  51.9008 312.2543 0000951  67.7986 292.3077 14.79934211 75390
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00099  (NORAD 65138, epoch 2026-12-26T20:24:57)
+platform SAT_65138_KUIPER_00099 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00099
+1 65138U 25171G   26360.85066748  .00001278  00000+0  19665-3 0  9997
+2 65138  51.9039 301.1930 0000803  84.4412 275.6642 14.79937581 76226
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00100  (NORAD 65139, epoch 2026-12-26T13:11:15)
+platform SAT_65139_KUIPER_00100 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00100
+1 65139U 25171H   26360.54947931 -.00000302  00000+0 -10556-4 0  9996
+2 65139  51.9003 299.9817 0001183  72.1833 287.9259 14.79932423 76218
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00102  (NORAD 65140, epoch 2026-12-26T19:36:19)
+platform SAT_65140_KUIPER_00102 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00102
+1 65140U 25171J   26360.81689814  .00001333  00000+0  20379-3 0  9997
+2 65140  51.8994 301.2376 0001141  63.4137 296.6942 14.79933823 76210
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00103  (NORAD 65141, epoch 2026-12-26T15:06:02)
+platform SAT_65141_KUIPER_00103 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00103
+1 65141U 25171K   26360.62919661  .00001262  00000+0  19447-3 0  9998
+2 65141  51.9000 319.5787 0001033  55.9611 304.1449 14.79937922 75941
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00104  (NORAD 65142, epoch 2026-12-26T13:48:13)
+platform SAT_65142_KUIPER_00104 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00104
+1 65142U 25171L   26360.57515460  .00000079  00000+0  39401-4 0  9990
+2 65142  51.9021 307.3645 0001177  64.9140 295.1944 14.79932382 76113
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00105  (NORAD 65143, epoch 2026-12-26T14:25:12)
+platform SAT_65143_KUIPER_00105 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00105
+1 65143U 25171M   26360.60083820  .00001328  00000+0  20315-3 0  9996
+2 65143  51.9017 314.8299 0000939  64.6385 295.4675 14.79933812 76012
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00106  (NORAD 65144, epoch 2026-12-26T20:26:24)
+platform SAT_65144_KUIPER_00106 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00106
+1 65144U 25171N   26360.85167677  .00001322  00000+0  20239-3 0  9996
+2 65144  51.9018 292.4965 0001075  73.9882 286.1198 14.79936828 76356
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00107  (NORAD 65145, epoch 2026-12-26T13:15:08)
+platform SAT_65145_KUIPER_00107 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00107
+1 65145U 25171P   26360.55217603  .00000393  00000+0  80619-4 0  9995
+2 65145  51.9011 297.4875 0000982  76.0147 284.0925 14.79932814 76254
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00108  (NORAD 65146, epoch 2026-12-26T13:44:21)
+platform SAT_65146_KUIPER_00108 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00108
+1 65146U 25171Q   26360.57246858  .00000206  00000+0  56061-4 0  9999
+2 65146  51.9033 309.9607 0001025  65.3288 294.7782 14.79933814 76088
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00109  (NORAD 65147, epoch 2026-12-26T21:09:42)
+platform SAT_65147_KUIPER_00109 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00109
+1 65147U 25171R   26360.88174161 -.00000215  00000+0  83307-6 0  9997
+2 65147  51.9030 303.5347 0001226  61.7162 298.3924 14.79931500 76191
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00110  (NORAD 65148, epoch 2026-12-26T07:03:42)
+platform SAT_65148_KUIPER_00110 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00110
+1 65148U 25171S   26360.29424455  .00000726  00000+0  12426-3 0  9994
+2 65148  51.9003 318.6578 0000806  68.5598 291.5450 14.79931048 75922
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00111  (NORAD 65149, epoch 2026-12-26T14:13:32)
+platform SAT_65149_KUIPER_00111 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00111
+1 65149U 25171T   26360.59273362  .00001288  00000+0  19795-3 0  9997
+2 65149  51.8976 322.1713 0000984  71.2559 288.8510 14.79933771 75906
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00112  (NORAD 65150, epoch 2026-12-26T13:52:07)
+platform SAT_65150_KUIPER_00112 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00112
+1 65150U 25171U   26360.57785941  .00000289  00000+0  66971-4 0  9997
+2 65150  51.9026 304.9150 0000920  69.7337 290.3724 14.79933865 76140
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00114  (NORAD 65151, epoch 2026-12-26T07:40:41)
+platform SAT_65151_KUIPER_00114 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00114
+1 65151U 25171V   26360.31992366  .00000929  00000+0  15085-3 0  9991
+2 65151  51.8994 325.9958 0000936  61.2623 298.8434 14.79931841 75822
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00115  (NORAD 65152, epoch 2026-12-26T14:21:18)
+platform SAT_65152_KUIPER_00115 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00115
+1 65152U 25171W   26360.59813349  .00001252  00000+0  19317-3 0  9997
+2 65152  51.9021 317.2860 0000864  73.5748 286.5309 14.79937482 75973
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00116  (NORAD 65153, epoch 2026-12-26T15:02:10)
+platform SAT_65153_KUIPER_00116 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00116
+1 65153U 25171X   26360.62651083  .00001239  00000+0  19155-3 0  9992
+2 65153  51.9011 322.1868 0000759  83.6387 276.4662 14.79933964 75904
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00118  (NORAD 65154, epoch 2026-12-26T14:58:16)
+platform SAT_65154_KUIPER_00118 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00118
+1 65154U 25171Y   26360.62380681  .00000573  00000+0  10412-3 0  9993
+2 65154  51.9016 324.6421 0000809  75.4661 284.6391 14.79933299 75879
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00119  (NORAD 65155, epoch 2026-12-26T13:40:28)
+platform SAT_65155_KUIPER_00119 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00119
+1 65155U 25171Z   26360.56977320  .00000743  00000+0  12640-3 0  9993
+2 65155  51.9019 312.4957 0000951  76.6671 283.4397 14.79933367 76032
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00120  (NORAD 65762, epoch 2026-12-26T20:58:42)
+platform SAT_65762_KUIPER_00120 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00120
+1 65762U 25217A   26360.87410686  .00000375  00000+0  78192-4 0  9995
+2 65762  51.8956 200.9955 0000875 119.4835 240.6215 14.79931344 68002
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00132  (NORAD 65763, epoch 2026-12-26T18:26:34)
+platform SAT_65763_KUIPER_00132 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00132
+1 65763U 25217B   26360.76845942  .00015000  00000+0  36438-3 0  9998
+2 65763  51.8478  22.7141 0005739 297.3618  62.6786 15.41201759 70466
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00133  (NORAD 65764, epoch 2026-12-26T20:10:07)
+platform SAT_65764_KUIPER_00133 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00133
+1 65764U 25217C   26360.84036835  .00000728  00000+0  12452-3 0  9992
+2 65764  51.9034 201.3283 0000994 105.4704 254.6368 14.79930888 68009
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00139  (NORAD 65765, epoch 2026-12-26T17:46:05)
+platform SAT_65765_KUIPER_00139 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00139
+1 65765U 25217D   26360.74034414  .00000926  00000+0  15044-3 0  9993
+2 65765  51.8979 169.1435 0000604 110.5328 249.5699 14.79932261 68449
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00142  (NORAD 65766, epoch 2026-12-26T21:25:54)
+platform SAT_65766_KUIPER_00142 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00142
+1 65766U 25217E   26360.89298998 -.00000055  00000+0  21756-4 0  9991
+2 65766  51.8992 183.4461 0000648 105.3726 254.7308 14.79936944 68251
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00145  (NORAD 65767, epoch 2026-12-26T19:44:44)
+platform SAT_65767_KUIPER_00145 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00145
+1 65767U 25217F   26360.82273256 -.00000218  00000+0  34871-6 0  9990
+2 65767  51.9058 186.2892 0000416 138.4958 221.6036 14.79932109 68207
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00147  (NORAD 65768, epoch 2026-12-26T18:52:15)
+platform SAT_65768_KUIPER_00147 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00147
+1 65768U 25217G   26360.78629340 -.00002756  00000+0 -33282-3 0  9997
+2 65768  51.8986 188.9113 0000244  18.5678 341.5293 14.79915955 68160
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00148  (NORAD 65769, epoch 2026-12-26T17:42:14)
+platform SAT_65769_KUIPER_00148 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00148
+1 65769U 25217H   26360.73766522  .00001015  00000+0  16223-3 0  9998
+2 65769  51.9044 171.7349 0000702 109.7826 250.3212 14.79922264 68401
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00150  (NORAD 65770, epoch 2026-12-26T20:13:57)
+platform SAT_65770_KUIPER_00150 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00150
+1 65770U 25217J   26360.84302916  .00000797  00000+0  13349-3 0  9997
+2 65770  51.9005 198.7316 0000974 109.3099 250.7969 14.79939869 68033
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00151  (NORAD 65771, epoch 2026-12-26T05:50:27)
+platform SAT_65771_KUIPER_00151 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00151
+1 65771U 25217K   26360.24337524 -.00000493  00000+0 -35638-4 0  9996
+2 65771  51.9006 193.8820 0000912 108.2479 251.8583 14.79934862 68057
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00152  (NORAD 65772, epoch 2026-12-26T11:50:11)
+platform SAT_65772_KUIPER_00152 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00152
+1 65772U 25217L   26360.49318780  .00001918  00000+0  28052-3 0  9999
+2 65772  51.9046 180.2502 0000661 230.1858 129.9047 14.79939998 68264
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00153  (NORAD 65773, epoch 2026-12-26T18:26:58)
+platform SAT_65773_KUIPER_00153 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00153
+1 65773U 25217M   26360.76873775  .00000850  00000+0  14049-3 0  9995
+2 65773  51.9016 174.1377 0000731 111.7131 248.3909 14.79930892 68379
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00155  (NORAD 65774, epoch 2026-12-26T11:03:28)
+platform SAT_65774_KUIPER_00155 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00155
+1 65774U 25217N   26360.46074228  .00000906  00000+0  14784-3 0  9997
+2 65774  51.9020 147.9625 0000514 100.9687 259.1334 14.79932701 68715
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00156  (NORAD 65775, epoch 2026-12-26T11:09:22)
+platform SAT_65775_KUIPER_00156 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00156
+1 65775U 25217P   26360.46484816  .00000863  00000+0  14219-3 0  9991
+2 65775  51.9015 175.4682 0000704 107.9660 252.1379 14.79932958 68321
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00165  (NORAD 65778, epoch 2026-12-26T19:00:02)
+platform SAT_65778_KUIPER_00165 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00165
+1 65778U 25217S   26360.79169667  .00000763  00000+0  12908-3 0  9996
+2 65778  51.8997 183.9317 0001072 112.9557 247.1519 14.79934859 68233
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00166  (NORAD 65779, epoch 2026-12-26T18:30:51)
+platform SAT_65779_KUIPER_00166 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00166
+1 65779U 25217T   26360.77142632 -.00000407  00000+0 -24382-4 0  9995
+2 65779  51.9023 171.6042 0001033 103.1500 256.9577 14.79934904 68403
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00167  (NORAD 65780, epoch 2026-12-26T20:21:43)
+platform SAT_65780_KUIPER_00167 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00167
+1 65780U 25217U   26360.84842482  .00000854  00000+0  14101-3 0  9996
+2 65780  51.8960 193.5193 0000724 102.6680 257.4364 14.79927833 68103
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00168  (NORAD 65781, epoch 2026-12-26T19:11:40)
+platform SAT_65781_KUIPER_00168 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00168
+1 65781U 25217V   26360.79978004  .00000829  00000+0  13780-3 0  9995
+2 65781  51.9001 176.4034 0001165 118.1153 241.9927 14.79937286 68344
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00169  (NORAD 65782, epoch 2026-12-26T19:03:53)
+platform SAT_65782_KUIPER_00169 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00169
+1 65782U 25217W   26360.79437059 -.00000281  00000+0 -78727-5 0  9994
+2 65782  51.9014 181.4476 0000730 109.8493 250.2549 14.79932535 68273
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00170  (NORAD 65783, epoch 2026-12-26T18:56:09)
+platform SAT_65783_KUIPER_00170 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00170
+1 65783U 25217X   26360.78899453  .00000877  00000+0  14409-3 0  9998
+2 65783  51.8987 186.3898 0000973 111.5347 248.5719 14.79923666 68208
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00172  (NORAD 65785, epoch 2026-12-26T18:34:42)
+platform SAT_65785_KUIPER_00172 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00172
+1 65785U 25217Z   26360.77409879  .00000900  00000+0  14709-3 0  9998
+2 65785  51.8967 168.9900 0000858 115.3627 244.7425 14.79937880 68444
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00173  (NORAD 65786, epoch 2026-12-26T13:23:33)
+platform SAT_65786_KUIPER_00173 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00173
+1 65786U 25217AA  26360.55802340  .00000907  00000+0  14800-3 0  9994
+2 65786  51.8979 182.4736 0000852 104.4293 255.6764 14.79930250 68236
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00174  (NORAD 65787, epoch 2026-12-26T18:23:03)
+platform SAT_65787_KUIPER_00174 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00174
+1 65787U 25217AB  26360.76601428  .00000214  00000+0  57087-4 0  9998
+2 65787  51.9010 176.6443 0001006  95.6458 264.4619 14.79927831 68339
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00176  (NORAD 65788, epoch 2026-12-26T19:37:00)
+platform SAT_65788_KUIPER_00176 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00176
+1 65788U 25217AC  26360.81736829  .00000961  00000+0  15500-3 0  9991
+2 65788  51.8980 191.3022 0000867 107.7869 252.3189 14.79939762 68139
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00101  (NORAD 65947, epoch 2026-12-26T16:39:54)
+platform SAT_65947_KUIPER_00101 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00101
+1 65947U 25228A   26360.69437975  .00000955  00000+0  15435-3 0  9996
+2 65947  51.8986 149.2746 0000958 126.4587 233.6464 14.79928327 66471
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00113  (NORAD 65948, epoch 2026-12-26T15:59:02)
+platform SAT_65948_KUIPER_00113 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00113
+1 65948U 25228B   26360.66600558  .00000976  00000+0  15701-3 0  9992
+2 65948  51.8982 144.4238 0000448 110.6760 249.4251 14.79932899 66538
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00117  (NORAD 65949, epoch 2026-12-26T16:43:46)
+platform SAT_65949_KUIPER_00117 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00117
+1 65949U 25228C   26360.69706344  .00001044  00000+0  16596-3 0  9996
+2 65949  51.8981 146.7830 0000691 117.7128 242.3905 14.79935861 66504
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00121  (NORAD 65950, epoch 2026-12-26T16:02:56)
+platform SAT_65950_KUIPER_00121 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00121
+1 65950U 25228D   26360.66870377 -.00000334  00000+0 -14849-4 0  9996
+2 65950  51.8981 141.9447 0000640 115.6533 244.4496 14.79928313 66577
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00122  (NORAD 65951, epoch 2026-12-26T17:24:36)
+platform SAT_65951_KUIPER_00122 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00122
+1 65951U 25228E   26360.72542562  .00001082  00000+0  17084-3 0  9998
+2 65951  51.8982 151.6561 0000951 125.1476 234.9576 14.79940324 66446
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00123  (NORAD 65952, epoch 2026-12-26T16:36:00)
+platform SAT_65952_KUIPER_00123 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00123
+1 65952U 25228F   26360.69167304  .00000918  00000+0  14940-3 0  9997
+2 65952  51.8986 151.8083 0001097 126.5671 233.5393 14.79938940 66438
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00124  (NORAD 65953, epoch 2026-12-26T16:47:39)
+platform SAT_65953_KUIPER_00124 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00124
+1 65953U 25228G   26360.69976441  .00001137  00000+0  17819-3 0  9990
+2 65953  51.8980 144.2641 0001012 132.0812 228.0236 14.79933290 66545
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00125  (NORAD 65954, epoch 2026-12-26T15:33:43)
+platform SAT_65954_KUIPER_00125 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00125
+1 65954U 25228H   26360.64842337 -.00000216  00000+0  71408-6 0  9997
+2 65954  51.8996 129.5617 0000505 107.1952 252.9065 14.79927629 66743
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00126  (NORAD 65955, epoch 2026-12-26T17:28:31)
+platform SAT_65955_KUIPER_00126 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00126
+1 65955U 25228J   26360.72814192  .00001024  00000+0  16336-3 0  9998
+2 65955  51.8982 149.1775 0000807 123.9247 236.1792 14.79931964 66478
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00127  (NORAD 65956, epoch 2026-12-26T15:38:37)
+platform SAT_65956_KUIPER_00127 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00127
+1 65956U 25228K   26360.65182590  .00001072  00000+0  16967-3 0  9994
+2 65956  51.9003 142.0128 0000654 123.4426 236.6599 14.79928000 66570
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00128  (NORAD 65957, epoch 2026-12-26T18:28:47)
+platform SAT_65957_KUIPER_00128 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00128
+1 65957U 25228L   26360.76999330  .00000982  00000+0  15773-3 0  9998
+2 65957  51.9009 141.5572 0000701 127.9231 232.1795 14.79940284 66588
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00129  (NORAD 65958, epoch 2026-12-26T16:10:41)
+platform SAT_65958_KUIPER_00129 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00129
+1 65958U 25228M   26360.67408962  .00001154  00000+0  18029-3 0  9994
+2 65958  51.9011 136.9574 0000624 125.9114 234.1906 14.79939033 66647
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00130  (NORAD 65959, epoch 2026-12-26T08:49:13)
+platform SAT_65959_KUIPER_00130 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00130
+1 65959U 25228N   26360.36752084  .00001096  00000+0  17275-3 0  9995
+2 65959  51.9026 140.8800 0000471  96.3199 263.7817 14.79923892 56851
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00134  (NORAD 65960, epoch 2026-12-26T00:18:51)
+platform SAT_65960_KUIPER_00134 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00134
+1 65960U 25228P   26360.01309334  .00010629  00000+0  28741-3 0  9997
+2 65960  51.8697 347.3595 0003582 234.4899 125.5754 15.38265580 68665
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00135  (NORAD 65961, epoch 2026-12-26T16:06:50)
+platform SAT_65961_KUIPER_00135 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00135
+1 65961U 25228Q   26360.67141534  .00001138  00000+0  17824-3 0  9991
+2 65961  51.9019 139.5804 0000856 131.2676 228.8360 14.79937803 66607
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00136  (NORAD 65962, epoch 2026-12-26T15:22:06)
+platform SAT_65962_KUIPER_00136 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00136
+1 65962U 25228R   26360.64035120  .00001091  00000+0  17209-3 0  9997
+2 65962  51.9006 137.1515 0000665 128.3196 231.7827 14.79931504 66635
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00137  (NORAD 65963, epoch 2026-12-26T15:25:59)
+platform SAT_65963_KUIPER_00137 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00137
+1 65963U 25228S   26360.64304595  .00001072  00000+0  16965-3 0  9990
+2 65963  51.9029 134.6751 0000562 124.5773 235.5242 14.79936795 66674
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00138  (NORAD 65964, epoch 2026-12-26T17:55:42)
+platform SAT_65964_KUIPER_00138 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00138
+1 65964U 25228T   26360.74702061  .00001064  00000+0  16851-3 0  9997
+2 65964  51.8987 131.5665 0000945 136.3238 223.7800 14.79937272 66725
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00140  (NORAD 65965, epoch 2026-12-26T16:14:35)
+platform SAT_65965_KUIPER_00140 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00140
+1 65965U 25228U   26360.67679428  .00001119  00000+0  17571-3 0  9991
+2 65965  51.8999 134.4771 0000257 190.9892 169.1065 14.79935963 66672
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00141  (NORAD 65966, epoch 2026-12-26T09:53:23)
+platform SAT_65966_KUIPER_00141 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00141
+1 65966U 25228V   26360.41208278 -.00000371  00000+0 -19646-4 0  9992
+2 65966  51.9035 130.7582 0000488 127.0105 233.0902 14.79930561 66702
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00146  (NORAD 65967, epoch 2026-12-26T15:29:52)
+platform SAT_65967_KUIPER_00146 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00146
+1 65967U 25228W   26360.64574283  .00001098  00000+0  17302-3 0  9991
+2 65967  51.9029 132.2409 0000408 109.5772 250.5234 14.79924827 66708
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00149  (NORAD 65968, epoch 2026-12-26T14:48:59)
+platform SAT_65968_KUIPER_00149 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00149
+1 65968U 25228X   26360.61736094  .00001213  00000+0  18814-3 0  9997
+2 65968  51.9013 127.2201 0000435 107.1650 252.9360 14.79925586 66771
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00154  (NORAD 65969, epoch 2026-12-26T15:41:29)
+platform SAT_65969_KUIPER_00154 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00154
+1 65969U 25228Y   26360.65381044  .00001253  00000+0  19334-3 0  9995
+2 65969  51.9000 124.5331 0000620 136.5390 223.5621 14.79937236 66819
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00157  (NORAD 65970, epoch 2026-12-26T15:37:37)
+platform SAT_65970_KUIPER_00157 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00157
+1 65970U 25228Z   26360.65113023  .00001287  00000+0  19783-3 0  9992
+2 65970  51.9000 127.2106 0000343  98.0550 262.0451 14.79935025 66771
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00144  (NORAD 67133, epoch 2026-12-26T20:06:12)
+platform SAT_67133_KUIPER_00144 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00144
+1 67133U 25301A   26360.83764784  .00000783  00000+0  13168-3 0  9994
+2 67133  51.9002 203.7570 0000709 104.4936 255.6106 14.79942411 57139
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00164  (NORAD 67134, epoch 2026-12-26T21:24:01)
+platform SAT_67134_KUIPER_00164 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00164
+1 67134U 25301B   26360.89168931 -.00001489  00000+0 -16635-3 0  9991
+2 67134  51.9016 216.0591 0000874 104.6011 255.5048 14.79940379 57140
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00175  (NORAD 67135, epoch 2026-12-26T19:25:22)
+platform SAT_67135_KUIPER_00175 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00175
+1 67135U 25301C   26360.80928590  .00000136  00000+0  46853-4 0  9990
+2 67135  51.8995 198.8248 0000929 110.2089 249.8973 14.79928388 57274
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00179  (NORAD 67136, epoch 2026-12-26T21:27:56)
+platform SAT_67136_KUIPER_00179 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00179
+1 67136U 25301D   26360.89440254  .00000825  00000+0  13727-3 0  9994
+2 67136  51.8974 213.4281 0000929 103.6697 256.4369 14.79931464 57186
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00181  (NORAD 67137, epoch 2026-12-26T08:10:35)
+platform SAT_67137_KUIPER_00181 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00181
+1 67137U 25301E   26360.34068323  .00000953  00000+0  15404-3 0  9994
+2 67137  51.9015 228.4831 0000752 109.2047 250.8997 14.79925787 56901
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00183  (NORAD 67138, epoch 2026-12-26T19:29:15)
+platform SAT_67138_KUIPER_00183 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00183
+1 67138U 25301F   26360.81198178  .00001215  00000+0  18832-3 0  9999
+2 67138  51.9009 196.4003 0000978 103.7619 256.3452 14.79938738 57407
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00184  (NORAD 67139, epoch 2026-12-26T20:47:04)
+platform SAT_67139_KUIPER_00184 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00184
+1 67139U 25301G   26360.86602602  .00000849  00000+0  14033-3 0  9998
+2 67139  51.8974 208.5750 0001154 106.0458 254.0631 14.79935572 57346
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00186  (NORAD 67140, epoch 2026-12-26T21:57:08)
+platform SAT_67140_KUIPER_00186 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00186
+1 67140U 25301H   26360.91468669  .00000625  00000+0  11096-3 0  9997
+2 67140  51.9004 225.9505 0001005  96.8899 263.2178 14.79927553 56835
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00187  (NORAD 67141, epoch 2026-12-26T21:53:16)
+platform SAT_67141_KUIPER_00187 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00187
+1 67141U 25301J   26360.91199403 -.00000377  00000+0 -20463-4 0  9990
+2 67141  51.9031 228.4977 0001091  96.7353 263.3734 14.79931626 56796
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00188  (NORAD 67142, epoch 2026-12-26T20:17:55)
+platform SAT_67142_KUIPER_00188 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00188
+1 67142U 25301K   26360.84577557  .00000869  00000+0  14294-3 0  9991
+2 67142  51.9024 196.3730 0001059 106.8350 253.2729 14.79929556 57234
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00191  (NORAD 67143, epoch 2026-12-26T21:16:17)
+platform SAT_67143_KUIPER_00191 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00191
+1 67143U 25301L   26360.88631535  .00000800  00000+0  13397-3 0  9991
+2 67143  51.9000 221.0646 0001086 101.2396 258.8689 14.79933604 56920
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00196  (NORAD 67144, epoch 2026-12-26T19:07:48)
+platform SAT_67144_KUIPER_00196 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00196
+1 67144U 25301M   26360.79709125  .00000793  00000+0  13299-3 0  9995
+2 67144  51.8966 178.8811 0000611 106.7324 253.3705 14.79926893 57470
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00204  (NORAD 67145, epoch 2026-12-26T19:33:05)
+platform SAT_67145_KUIPER_00204 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00204
+1 67145U 25301N   26360.81465193 -.00008884  00000+0 -11369-2 0  9999
+2 67145  51.9043 193.8773 0000428 278.4322  81.6592 14.79966671 57387
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00210  (NORAD 67146, epoch 2026-12-26T22:04:53)
+platform SAT_67146_KUIPER_00210 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00210
+1 67146U 25301P   26360.92006578  .00000487  00000+0  92862-4 0  9998
+2 67146  51.8989 220.8501 0001047 105.7406 254.3672 14.79926338 57079
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00221  (NORAD 67147, epoch 2026-12-26T16:12:54)
+platform SAT_67147_KUIPER_00221 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00221
+1 67147U 25301Q   26360.67563562  .00000936  00000+0  15176-3 0  9993
+2 67147  51.9003 229.4857 0000873  98.6363 261.4699 14.79928054 56765
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00232  (NORAD 67148, epoch 2026-12-26T07:41:22)
+platform SAT_67148_KUIPER_00232 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00232
+1 67148U 25301R   26360.32039879  .00000599  00000+0  10753-3 0  9996
+2 67148  51.8988 216.0439 0000924 100.5962 259.5105 14.79932163 56913
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00241  (NORAD 67149, epoch 2026-12-26T21:12:24)
+platform SAT_67149_KUIPER_00241 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00241
+1 67149U 25301S   26360.88362104  .00000864  00000+0  14233-3 0  9990
+2 67149  51.9025 223.6146 0000993  99.9553 260.1521 14.79926958 57195
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00245  (NORAD 67150, epoch 2026-12-26T16:09:02)
+platform SAT_67150_KUIPER_00245 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00245
+1 67150U 25301T   26360.67294325  .00000934  00000+0  15148-3 0  9992
+2 67150  51.9028 232.0521 0000893 100.2717 259.8346 14.79929810 56726
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00246  (NORAD 67151, epoch 2026-12-26T20:35:25)
+platform SAT_67151_KUIPER_00246 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00246
+1 67151U 25301U   26360.85793781  .00001555  00000+0  23295-3 0  9995
+2 67151  51.8998 216.1466 0000767 100.5544 259.5505 14.79935713 56985
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00247  (NORAD 67152, epoch 2026-12-26T20:50:57)
+platform SAT_67152_KUIPER_00247 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00247
+1 67152U 25301V   26360.86872126  .00000807  00000+0  13485-3 0  9997
+2 67152  51.8949 206.0023 0000968 104.9137 255.1933 14.79930670 57107
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00248  (NORAD 67153, epoch 2026-12-26T19:40:55)
+platform SAT_67153_KUIPER_00248 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00248
+1 67153U 25301W   26360.82008936  .00000866  00000+0  14266-3 0  9997
+2 67153  51.8985 188.8863 0000912 105.8249 254.2814 14.79924630 57501
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00249  (NORAD 67154, epoch 2026-12-26T20:54:50)
+platform SAT_67154_KUIPER_00249 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00249
+1 67154U 25301X   26360.87142207  .00000371  00000+0  77651-4 0  9992
+2 67154  51.8972 203.6002 0001140 107.0725 253.0362 14.79932122 57135
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00250  (NORAD 67155, epoch 2026-12-26T21:20:08)
+platform SAT_67155_KUIPER_00250 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00250
+1 67155U 25301Y   26360.88899056  .00000849  00000+0  14040-3 0  9997
+2 67155  51.8982 218.4714 0001109  98.2927 261.8162 14.79939625 56961
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00251  (NORAD 67156, epoch 2026-12-26T20:02:21)
+platform SAT_67156_KUIPER_00251 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00251
+1 67156U 25301Z   26360.83496697  .00000742  00000+0  12633-3 0  9995
+2 67156  51.8996 206.3017 0000943 102.9253 257.1815 14.79931401 57282
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00252  (NORAD 67157, epoch 2026-12-26T07:00:30)
+platform SAT_67157_KUIPER_00252 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00252
+1 67157U 25301AA  26360.29201792  .00000868  00000+0  14285-3 0  9990
+2 67157  51.8992 211.1522 0000975 101.7799 258.3273 14.79939202 56985
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00261  (NORAD 67158, epoch 2026-12-26T07:33:37)
+platform SAT_67158_KUIPER_00261 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00261
+1 67158U 25301AB  26360.31501476  .00000915  00000+0  14906-3 0  9999
+2 67158  51.9012 221.1325 0000949  95.4977 264.6093 14.79936999 56845
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00265  (NORAD 67159, epoch 2026-12-26T09:36:10)
+platform SAT_67159_KUIPER_00265 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00265
+1 67159U 25301AC  26360.40012216  .00001053  00000+0  16708-3 0  9995
+2 67159  51.9018 235.7360 0000763  95.5836 264.5214 14.79938402 56688
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00159  (NORAD 67764, epoch 2026-12-26T14:39:16)
+platform SAT_67764_KUIPER_00159 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00159
+1 67764U 26030A   26360.61061064  .00001398  00000+0  21243-3 0  9997
+2 67764  51.9019 313.5284 0000846  46.4786 313.6247 14.79928215 49081
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00160  (NORAD 67765, epoch 2026-12-26T12:54:42)
+platform SAT_67765_KUIPER_00160 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00160
+1 67765U 26030B   26360.53799586  .00000536  00000+0  99293-4 0  9990
+2 67765  51.8998 295.0725 0000907  71.3919 288.7142 14.79935455 49332
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00177  (NORAD 67766, epoch 2026-12-26T18:03:09)
+platform SAT_67766_KUIPER_00177 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00177
+1 67766U 26030C   26360.75219012  .00001314  00000+0  20134-3 0  9998
+2 67766  51.9036   1.6332 0000674  50.8207 309.2815 14.79923795 48424
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00178  (NORAD 67767, epoch 2026-12-26T17:14:32)
+platform SAT_67767_KUIPER_00178 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00178
+1 67767U 26030D   26360.71842754  .00001208  00000+0  18751-3 0  9994
+2 67767  51.9031   1.7595 0000727  49.6664 310.4362 14.79930633 48424
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00180  (NORAD 67768, epoch 2026-12-26T17:22:17)
+platform SAT_67768_KUIPER_00180 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00180
+1 67768U 26030E   26360.72381011  .00001175  00000+0  18310-3 0  9994
+2 67768  51.9002 356.7091 0000713  49.2352 310.8672 14.79927108 48490
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00197  (NORAD 67769, epoch 2026-12-26T16:16:06)
+platform SAT_67769_KUIPER_00197 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00197
+1 67769U 26030F   26360.67785814  .00001057  00000+0  16770-3 0  9995
+2 67769  51.9001 336.9380 0000750  61.8832 298.2206 14.79931156 48765
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00198  (NORAD 67770, epoch 2026-12-26T00:32:52)
+platform SAT_67770_KUIPER_00198 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00198
+1 67770U 26030G   26360.02283539  .00001228  00000+0  19000-3 0  9992
+2 67770  51.8999 352.2933 0000822  36.2944 323.8074 14.79938492 48495
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00199  (NORAD 67771, epoch 2026-12-26T12:03:39)
+platform SAT_67771_KUIPER_00199 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00199
+1 67771U 26030H   26360.50254146  .00000433  00000+0  85782-4 0  9996
+2 67771  51.9014 289.0865 0001152  74.9996 285.1094 14.79927918 49415
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00200  (NORAD 67772, epoch 2026-12-26T15:31:22)
+platform SAT_67772_KUIPER_00200 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00200
+1 67772U 26030J   26360.64678984  .00001223  00000+0  18941-3 0  9992
+2 67772  51.8998 334.5818 0000817  69.4142 290.6908 14.79931820 48791
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00203  (NORAD 67773, epoch 2026-12-26T17:55:24)
+platform SAT_67773_KUIPER_00203 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00203
+1 67773U 26030K   26360.74681127  .00001143  00000+0  17890-3 0  9990
+2 67773  51.9084   6.7918 0000504  48.7984 311.3022 14.79926861 48354
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00205  (NORAD 67774, epoch 2026-12-26T15:35:15)
+platform SAT_67774_KUIPER_00205 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00205
+1 67774U 26030L   26360.64948447  .00001243  00000+0  19210-3 0  9990
+2 67774  51.9018 332.0572 0000895  54.4865 305.6181 14.79932420 48831
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00208  (NORAD 67775, epoch 2026-12-26T17:18:23)
+platform SAT_67775_KUIPER_00208 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00208
+1 67775U 26030M   26360.72110826  .00000597  00000+0  10726-3 0  9996
+2 67775  51.9045 359.2175 0000733  21.7007 338.3986 14.79939701 48451
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00209  (NORAD 67776, epoch 2026-12-26T16:33:41)
+platform SAT_67776_KUIPER_00209 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00209
+1 67776U 26030N   26360.69006375  .00000027  00000+0  32588-4 0  9995
+2 67776  51.9030 356.9701 0000818  62.3487 297.7558 14.79928645 48483
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00213  (NORAD 67777, epoch 2026-12-26T17:26:10)
+platform SAT_67777_KUIPER_00213 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00213
+1 67777U 26030P   26360.72651027  .00001242  00000+0  19195-3 0  9998
+2 67777  51.8976 354.2291 0000697  51.3576 308.7449 14.79927986 48523
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00214  (NORAD 67778, epoch 2026-12-26T16:41:26)
+platform SAT_67778_KUIPER_00214 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00214
+1 67778U 26030Q   26360.69545032  .00000473  00000+0  91025-4 0  9991
+2 67778  51.9011 351.9428 0000864  62.1475 297.9574 14.79934745 48557
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00215  (NORAD 67779, epoch 2026-12-26T16:12:12)
+platform SAT_67779_KUIPER_00215 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00215
+1 67779U 26030R   26360.67514689  .00000056  00000+0  36304-4 0  9990
+2 67779  51.9005 339.3696 0000575  70.7499 289.3526 14.79931053 48739
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00218  (NORAD 67780, epoch 2026-12-26T16:37:32)
+platform SAT_67780_KUIPER_00218 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00218
+1 67780U 26030S   26360.69274049  .00000630  00000+0  11168-3 0  9995
+2 67780  51.9001 354.3257 0000730  53.1642 306.9387 14.79934730 48528
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00220  (NORAD 67781, epoch 2026-12-26T15:39:08)
+platform SAT_67781_KUIPER_00220 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00220
+1 67781U 26030T   26360.65217672  .00001266  00000+0  19501-3 0  9996
+2 67781  51.8967 329.5047 0000822  76.3205 283.7849 14.79930305 48860
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00222  (NORAD 67782, epoch 2026-12-26T15:56:42)
+platform SAT_67782_KUIPER_00222 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00222
+1 67782U 26030U   26360.66438549  .00001212  00000+0  18792-3 0  9998
+2 67782  51.8995 349.6192 0000629  60.5517 299.5508 14.79934826 48580
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00223  (NORAD 67783, epoch 2026-12-26T08:50:44)
+platform SAT_67783_KUIPER_00223 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00223
+1 67783U 26030V   26360.36857282  .00000382  00000+0  79098-4 0  9999
+2 67783  51.9032 343.2646 0000877  49.1624 310.9414 14.79929288 48653
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00225  (NORAD 67784, epoch 2026-12-26T16:49:13)
+platform SAT_67784_KUIPER_00225 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00225
+1 67784U 26030W   26360.70084595  .00001224  00000+0  18950-3 0  9992
+2 67784  51.9001 346.9135 0000780  54.3994 305.7041 14.79928289 48629
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00226  (NORAD 67785, epoch 2026-12-26T08:13:46)
+platform SAT_67785_KUIPER_00226 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00226
+1 67785U 26030X   26360.34289533  .00001293  00000+0  19851-3 0  9999
+2 67785  51.9013 335.8936 0000830  61.1797 298.9249 14.79942079 48752
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00259  (NORAD 67786, epoch 2026-12-26T16:00:34)
+platform SAT_67786_KUIPER_00259 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00259
+1 67786U 26030Y   26360.66706757  .00001197  00000+0  18608-3 0  9999
+2 67786  51.9005 346.9635 0000845  53.1267 306.9773 14.79928132 48624
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00260  (NORAD 67787, epoch 2026-12-26T16:04:29)
+platform SAT_67787_KUIPER_00260 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00260
+1 67787U 26030Z   26360.66978159  .00001075  00000+0  16994-3 0  9998
+2 67787  51.9027 344.5846 0000685  51.8013 308.3011 14.79935405 48568
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00262  (NORAD 67788, epoch 2026-12-26T16:53:05)
+platform SAT_67788_KUIPER_00262 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00262
+1 67788U 26030AA  26360.70353334  .00001263  00000+0  19462-3 0  9998
+2 67788  51.9013 344.3509 0000829  49.0657 311.0377 14.79929050 48667
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00266  (NORAD 67789, epoch 2026-12-26T16:08:19)
+platform SAT_67789_KUIPER_00266 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00266
+1 67789U 26030AB  26360.67244709 -.00001272  00000+0 -13779-3 0  9997
+2 67789  51.8982 341.9709 0001135  55.9644 304.1426 14.79949889 48693
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00268  (NORAD 67790, epoch 2026-12-26T07:17:24)
+platform SAT_67790_KUIPER_00268 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00268
+1 67790U 26030AC  26360.30375531  .00001323  00000+0  20251-3 0  9995
+2 67790  51.9058 341.1882 0000954  45.4584 314.6457 14.79941072 48673
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00270  (NORAD 67791, epoch 2026-12-26T14:50:31)
+platform SAT_67791_KUIPER_00270 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00270
+1 67791U 26030AD  26360.61841693  .00000501  00000+0  94727-4 0  9994
+2 67791  51.9011 329.6915 0000920  63.9510 296.1547 14.79931006 48869
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00274  (NORAD 67792, epoch 2026-12-26T09:23:51)
+platform SAT_67792_KUIPER_00274 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00274
+1 67792U 26030AE  26360.39156746 -.00000289  00000+0 -89514-5 0  9992
+2 67792  51.9037 353.2409 0000798  69.5333 290.5715 14.79930172 48517
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00275  (NORAD 67793, epoch 2026-12-26T14:46:38)
+platform SAT_67793_KUIPER_00275 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00275
+1 67793U 26030AF  26360.61572255  .00001311  00000+0  20099-3 0  9991
+2 67793  51.9006 332.2258 0001000  47.5638 312.5409 14.79939307 48822
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00276  (NORAD 67794, epoch 2026-12-26T15:27:29)
+platform SAT_67794_KUIPER_00276 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00276
+1 67794U 26030AG  26360.64408673  .00001381  00000+0  21021-3 0  9990
+2 67794  51.8999 337.0658 0000891  46.4627 313.6409 14.79927939 48766
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00279  (NORAD 67795, epoch 2026-12-26T14:54:25)
+platform SAT_67795_KUIPER_00279 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00279
+1 67795U 26030AH  26360.62112437  .00000602  00000+0  10792-3 0  9997
+2 67795  51.9031 327.2540 0000794  66.1373 293.9672 14.79936212 48895
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00131  (NORAD 68573, epoch 2026-12-26T21:17:49)
+platform SAT_68573_KUIPER_00131 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00131
+1 68573U 26072A   26360.88737283  .00001305  00000+0  20015-3 0  9998
+2 68573  51.9007  63.5348 0000389  59.6463 300.4538 14.79932999 39653
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00189  (NORAD 68574, epoch 2026-12-26T05:50:06)
+platform SAT_68574_KUIPER_00189 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00189
+1 68574U 26072B   26360.24313159 -.00000230  00000+0 -11589-5 0  9997
+2 68574  51.9017  68.8474 0000379  67.7959 292.3043 14.79929097 39523
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00192  (NORAD 68575, epoch 2026-12-26T21:21:41)
+platform SAT_68575_KUIPER_00192 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00192
+1 68575U 26072C   26360.89006150 -.00000411  00000+0 -24954-4 0  9999
+2 68575  51.8996  61.0128 0000380  72.1880 287.9124 14.79930460 39699
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00193  (NORAD 68576, epoch 2026-12-26T10:16:31)
+platform SAT_68576_KUIPER_00193 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00193
+1 68576U 26072D   26360.42814760 -.00001209  00000+0 -12959-3 0  9990
+2 68576  51.9044  53.1501 0000663  87.6386 272.4652 14.79933969 39768
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00194  (NORAD 68577, epoch 2026-12-26T20:36:57)
+platform SAT_68577_KUIPER_00194 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00194
+1 68577U 26072E   26360.85900354 -.00000040  00000+0  23803-4 0  9995
+2 68577  51.9052  58.6983 0000467  41.9885 318.1113 14.79933759 39724
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00229  (NORAD 68578, epoch 2026-12-26T10:45:43)
+platform SAT_68578_KUIPER_00229 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00229
+1 68578U 26072F   26360.44841905  .00001405  00000+0  21321-3 0  9994
+2 68578  51.9029  65.4858 0000416  77.9582 282.1428 14.79936745 39595
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00230  (NORAD 68579, epoch 2026-12-26T18:36:14)
+platform SAT_68579_KUIPER_00230 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00230
+1 68579U 26072G   26360.77517079  .00001189  00000+0  18490-3 0  9995
+2 68579  51.9046  11.5498 0000557  59.9688 300.1330 14.79935094 40377
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00231  (NORAD 68580, epoch 2026-12-26T19:34:39)
+platform SAT_68580_KUIPER_00231 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00231
+1 68580U 26072H   26360.81573674  .00000571  00000+0  10391-3 0  9991
+2 68580  51.9018  36.4035 0000394  78.3864 281.7143 14.79925987 40029
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00234  (NORAD 68581, epoch 2026-12-26T21:25:34)
+platform SAT_68581_KUIPER_00234 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00234
+1 68581U 26072J   26360.89276019 -.00000408  00000+0 -24556-4 0  9993
+2 68581  51.9019  58.4914 0000410  47.7770 312.3227 14.79932219 39721
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00236  (NORAD 68582, epoch 2026-12-26T17:43:44)
+platform SAT_68582_KUIPER_00236 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00236
+1 68582U 26072K   26360.73870969  .00001286  00000+0  19766-3 0  9990
+2 68582  51.9044  14.2197 0000659  33.0809 327.0195 14.79927455 40331
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00244  (NORAD 68583, epoch 2026-12-26T20:52:28)
+platform SAT_68583_KUIPER_00244 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00244
+1 68583U 26072L   26360.86977402 -.00000309  00000+0 -11560-4 0  9997
+2 68583  51.9008  48.6159 0000565  87.5723 272.5304 14.79927464 39868
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00253  (NORAD 68584, epoch 2026-12-26T20:48:36)
+platform SAT_68584_KUIPER_00253 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00253
+1 68584U 26072M   26360.86708764 -.00000517  00000+0 -38869-4 0  9993
+2 68584  51.9045  51.1902 0000526  36.4509 323.6489 14.79933970 39824
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00254  (NORAD 68585, epoch 2026-12-26T10:12:38)
+platform SAT_68585_KUIPER_00254 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00254
+1 68585U 26072N   26360.42544984 -.00000012  00000+0  27381-4 0  9994
+2 68585  51.9037  55.6351 0000299  58.9946 301.1045 14.79936934 39725
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00263  (NORAD 68586, epoch 2026-12-26T20:19:24)
+platform SAT_68586_KUIPER_00263 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00263
+1 68586U 26072P   26360.84680785  .00000213  00000+0  56925-4 0  9999
+2 68586  51.9054  38.8280 0000796 352.5536   7.5414 14.79935766 39997
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00269  (NORAD 68587, epoch 2026-12-26T20:15:31)
+platform SAT_68587_KUIPER_00269 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00269
+1 68587U 26072Q   26360.84411105  .00001343  00000+0  20506-3 0  9998
+2 68587  51.9017  41.2281 0000433  42.5547 317.5449 14.79933535 39963
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00272  (NORAD 68588, epoch 2026-12-26T10:49:36)
+platform SAT_68588_KUIPER_00272 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00272
+1 68588U 26072R   26360.45111286 -.00000166  00000+0  72067-5 0  9997
+2 68588  51.8994  62.9152 0000391  75.4103 284.6902 14.79936896 39624
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00285  (NORAD 68589, epoch 2026-12-26T19:26:54)
+platform SAT_68589_KUIPER_00285 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00285
+1 68589U 26072S   26360.81035026  .00001222  00000+0  18928-3 0  9992
+2 68589  51.9064  41.5045 0000456  65.6582 294.4428 14.79937073 39958
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00286  (NORAD 68590, epoch 2026-12-26T19:30:46)
+platform SAT_68590_KUIPER_00286 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00286
+1 68590U 26072T   26360.81304019 -.00000240  00000+0 -24715-5 0  9999
+2 68590  51.9027  38.8895 0000389  32.6446 327.4540 14.79932929 39990
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00289  (NORAD 68591, epoch 2026-12-26T20:56:21)
+platform SAT_68591_KUIPER_00289 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00289
+1 68591U 26072U   26360.87247083  .00000704  00000+0  12130-3 0  9992
+2 68591  51.8994  46.0765 0000423  67.9457 292.1550 14.79938255 39898
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00290  (NORAD 68592, epoch 2026-12-26T20:07:45)
+platform SAT_68592_KUIPER_00290 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00290
+1 68592U 26072V   26360.83871679 -.00000256  00000+0 -45353-5 0  9992
+2 68592  51.9025  46.2707 0000385  71.6980 288.4024 14.79933517 39893
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00293  (NORAD 68593, epoch 2026-12-26T20:40:49)
+platform SAT_68593_KUIPER_00293 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00293
+1 68593U 26072W   26360.86168050 -.00000244  00000+0 -30219-5 0  9990
+2 68593  51.9021  56.0977 0000317 358.9349   1.1613 14.79933410 39754
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00294  (NORAD 68594, epoch 2026-12-26T09:39:32)
+platform SAT_68594_KUIPER_00294 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00294
+1 68594U 26072X   26360.40246046 -.00000015  00000+0  26964-4 0  9999
+2 68594  51.9014  45.6618 0000256  34.4747 325.6232 14.79931711 39868
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00296  (NORAD 68595, epoch 2026-12-26T19:01:34)
+platform SAT_68595_KUIPER_00296 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00296
+1 68595U 26072Y   26360.79275716  .00000019  00000+0  31551-4 0  9999
+2 68595  51.9017  26.4740 0000604  44.9216 315.1795 14.79932179 40161
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00297  (NORAD 68596, epoch 2026-12-26T10:08:45)
+platform SAT_68596_KUIPER_00297 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00297
+1 68596U 26072Z   26360.42274407  .00001313  00000+0  20126-3 0  9999
+2 68596  51.9014  58.0560 0000455  72.2869 287.8143 14.79930821 39692
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00300  (NORAD 68597, epoch 2026-12-26T20:44:43)
+platform SAT_68597_KUIPER_00300 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00300
+1 68597U 26072AA  26360.86439121  .00001189  00000+0  18497-3 0  9993
+2 68597  51.9048  53.6675 0000452  72.0526 288.0486 14.79930621 39795
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00301  (NORAD 68598, epoch 2026-12-26T19:05:27)
+platform SAT_68598_KUIPER_00301 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00301
+1 68598U 26072AB  26360.79545515  .00000228  00000+0  58875-4 0  9999
+2 68598  51.9016  23.9765 0000699  72.8902 287.2137 14.79935094 40199
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00304  (NORAD 68599, epoch 2026-12-26T19:25:52)
+platform SAT_68599_KUIPER_00304 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00304
+1 68599U 26072AC  26360.80963805  .00001151  00000+0  17993-3 0  9999
+2 68599  51.9029  26.3825 0000555  34.9724 325.1275 14.79929653 40166
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00317  (NORAD 68600, epoch 2026-12-26T20:11:37)
+platform SAT_68600_KUIPER_00317 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00317
+1 68600U 26072AD  26360.84140151  .00001217  00000+0  18855-3 0  9998
+2 68600  51.8999  43.7169 0000427  79.6315 280.4695 14.79937747 39922
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00320  (NORAD 68601, epoch 2026-12-26T20:03:51)
+platform SAT_68601_KUIPER_00320 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00320
+1 68601U 26072AE  26360.83601790  .00001229  00000+0  19014-3 0  9990
+2 68601  51.9049  48.8013 0000420  62.3093 297.7912 14.79936918 39853
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00299  (NORAD 68864, epoch 2026-12-26T14:12:01)
+platform SAT_68864_KUIPER_00299 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00299
+1 68864U 26095A   26360.59168415  .00000768  00000+0  12972-3 0  9994
+2 68864  51.8981 119.8105 0000571 100.9848 259.1179 14.79928635 36102
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00353  (NORAD 68865, epoch 2026-12-26T13:46:42)
+platform SAT_68865_KUIPER_00353 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00353
+1 68865U 26095B   26360.57410442 -.00000145  00000+0  99811-5 0  9992
+2 68865  51.8984 104.9215 0000632 116.5568 243.5460 14.79932958 36319
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00357  (NORAD 68866, epoch 2026-12-26T14:23:40)
+platform SAT_68866_KUIPER_00357 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00357
+1 68866U 26095C   26360.59977888  .00001271  00000+0  19565-3 0  9993
+2 68866  51.9019 112.3322 0000446 109.7868 250.3142 14.79935668 36215
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00364  (NORAD 68867, epoch 2026-12-26T16:45:40)
+platform SAT_68867_KUIPER_00364 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00364
+1 68867U 26095D   26360.69838877 -.00001658  00000+0 -18849-3 0  9994
+2 68867  51.9042 114.4437 0000486  90.5378 269.5640 14.79937691 36199
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00375  (NORAD 68868, epoch 2026-12-26T14:31:26)
+platform SAT_68868_KUIPER_00375 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00375
+1 68868U 26095E   26360.60516289 -.00004859  00000+0 -60859-3 0  9990
+2 68868  51.9032 107.3004 0000554  80.6704 279.4321 14.79945373 36281
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00433  (NORAD 68869, epoch 2026-12-26T07:39:11)
+platform SAT_68869_KUIPER_00433 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00433
+1 68869U 26095F   26360.31887953  .00001278  00000+0  19655-3 0  9996
+2 68869  51.9006 123.5553 0000424 122.4027 237.6976 14.79934416 36032
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00437  (NORAD 68870, epoch 2026-12-26T12:07:26)
+platform SAT_68870_KUIPER_00437 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00437
+1 68870U 26095G   26360.50516641 -.00000525  00000+0 -39913-4 0  9998
+2 68870  51.9013  75.2402 0000367  29.4772 330.6211 14.79936976 36722
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00448  (NORAD 68871, epoch 2026-12-26T07:06:05)
+platform SAT_68871_KUIPER_00448 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00448
+1 68871U 26095H   26360.29589892  .00001279  00000+0  19670-3 0  9995
+2 68871  51.9045 113.6962 0000472 131.8089 228.2914 14.79937281 36162
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00459  (NORAD 68872, epoch 2026-12-26T06:36:53)
+platform SAT_68872_KUIPER_00459 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00459
+1 68872U 26095J   26360.27562303 -.00000429  00000+0 -27244-4 0  9997
+2 68872  51.9016 101.3295 0000306 106.8118 253.2878 14.79937834 36335
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00468  (NORAD 68873, epoch 2026-12-26T15:45:48)
+platform SAT_68873_KUIPER_00468 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00468
+1 68873U 26095K   26360.65680873  .00000060  00000+0  36858-4 0  9993
+2 68873  51.8991  98.2670 0000355  98.6296 261.4707 14.79938754 36410
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00476  (NORAD 68874, epoch 2026-12-26T11:59:39)
+platform SAT_68874_KUIPER_00476 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00476
+1 68874U 26095L   26360.49976592  .00001497  00000+0  22530-3 0  9998
+2 68874  51.9019  80.1820 0000211 120.4028 239.6956 14.79937453 36652
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00478  (NORAD 68875, epoch 2026-12-26T13:01:58)
+platform SAT_68875_KUIPER_00478 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00478
+1 68875U 26095M   26360.54303953 -.00000403  00000+0 -23827-4 0  9999
+2 68875  51.8995 102.5564 0000731  95.9584 264.1462 14.79930418 36344
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00480  (NORAD 68876, epoch 2026-12-26T13:54:29)
+platform SAT_68876_KUIPER_00480 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00480
+1 68876U 26095N   26360.57950292 -.00000420  00000+0 -26102-4 0  9995
+2 68876  51.9043  99.9518 0000263 107.6725 252.4267 14.79933056 36384
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00482  (NORAD 68877, epoch 2026-12-26T13:38:56)
+platform SAT_68877_KUIPER_00482 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00482
+1 68877U 26095P   26360.56870960 -.00001284  00000+0 -13946-3 0  9998
+2 68877  51.9034 109.9624 0000527  92.9153 267.1870 14.79932035 36243
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00483  (NORAD 68878, epoch 2026-12-26T14:56:46)
+platform SAT_68878_KUIPER_00483 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00483
+1 68878U 26095Q   26360.62275724  .00001153  00000+0  18018-3 0  9991
+2 68878  51.8994 122.1670 0000490 115.2744 244.8269 14.79928148 36075
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00488  (NORAD 68879, epoch 2026-12-26T16:12:34)
+platform SAT_68879_KUIPER_00488 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00488
+1 68879U 26095R   26360.67540090 -.00000228  00000+0 -85239-6 0  9994
+2 68879  51.9004 104.4838 0000319  96.6448 263.4551 14.79931390 36323
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00489  (NORAD 68880, epoch 2026-12-26T13:09:43)
+platform SAT_68880_KUIPER_00489 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00489
+1 68880U 26095S   26360.54842573  .00001435  00000+0  21719-3 0  9992
+2 68880  51.8977  97.4957 0000298 110.6321 249.4674 14.79931585 36415
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00499  (NORAD 68881, epoch 2026-12-26T13:50:35)
+platform SAT_68881_KUIPER_00499 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00499
+1 68881U 26095T   26360.57680427  .00001381  00000+0  21011-3 0  9999
+2 68881  51.9003 102.4575 0000452  98.5726 261.5288 14.79936803 36341
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00500  (NORAD 68882, epoch 2026-12-26T15:00:38)
+platform SAT_68882_KUIPER_00500 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00500
+1 68882U 26095U   26360.62544240  .00001313  00000+0  20124-3 0  9997
+2 68882  51.9017 119.7095 0000606 137.4929 222.6081 14.79935920 36117
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00502  (NORAD 68883, epoch 2026-12-26T13:48:08)
+platform SAT_68883_KUIPER_00502 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00502
+1 68883U 26095V   26360.57509943 -.00000810  00000+0 -77253-4 0  9992
+2 68883  51.9019  96.1777 0000666 106.3463 253.7572 14.79940989 36435
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00503  (NORAD 68884, epoch 2026-12-26T14:15:53)
+platform SAT_68884_KUIPER_00503 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00503
+1 68884U 26095W   26360.59437412  .00001259  00000+0  19402-3 0  9993
+2 68884  51.8983 117.2888 0000302 126.2639 233.8351 14.79940685 36141
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00504  (NORAD 68885, epoch 2026-12-26T14:52:53)
+platform SAT_68885_KUIPER_00504 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00504
+1 68885U 26095X   26360.62006801  .00001309  00000+0  20066-3 0  9996
+2 68885  51.9024 124.7456 0000392 115.1189 244.9814 14.79929497 36043
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00505  (NORAD 68886, epoch 2026-12-26T14:19:47)
+platform SAT_68886_KUIPER_00505 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00505
+1 68886U 26095Y   26360.59708225  .00001380  00000+0  21004-3 0  9994
+2 68886  51.9023 114.8463 0000360 124.7081 235.3916 14.79930521 36174
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00507  (NORAD 68887, epoch 2026-12-26T14:11:00)
+platform SAT_68887_KUIPER_00507 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00507
+1 68887U 26095Z   26360.59098050  .00001308  00000+0  20055-3 0  9998
+2 68887  51.9014 104.8444 0000307 107.0101 253.0895 14.79939668 36311
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00511  (NORAD 68888, epoch 2026-12-26T13:58:22)
+platform SAT_68888_KUIPER_00511 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00511
+1 68888U 26095AA  26360.58220087  .00001345  00000+0  20544-3 0  9999
+2 68888  51.8999  97.4838 0000221  84.9070 275.1918 14.79931288 36412
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00512  (NORAD 68889, epoch 2026-12-26T08:35:33)
+platform SAT_68889_KUIPER_00512 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00512
+1 68889U 26095AB  26360.35803152 -.00000032  00000+0  24858-4 0  9991
+2 68889  51.9011 118.4045 0000687 123.6327 236.4701 14.79933201 36108
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00519  (NORAD 68890, epoch 2026-12-26T13:42:50)
+platform SAT_68890_KUIPER_00519 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00519
+1 68890U 26095AC  26360.57141969  .00000172  00000+0  51625-4 0  9994
+2 68890  51.9002 107.5325 0001024 101.7841 258.3237 14.79936277 36275
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00521  (NORAD 68891, epoch 2026-12-26T13:40:22)
+platform SAT_68891_KUIPER_00521 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00521
+1 68891U 26095AD  26360.56971006  .00001343  00000+0  20517-3 0  9993
+2 68891  51.9032 101.2379 0000452  98.6407 261.4606 14.79935772 36369
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00524  (NORAD 68892, epoch 2026-12-26T14:27:33)
+platform SAT_68892_KUIPER_00524 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00524
+1 68892U 26095AE  26360.60247136 -.00000325  00000+0 -13684-4 0  9998
+2 68892  51.8973 109.7615 0000187  40.3526 319.7450 14.79936384 36241
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00370  (NORAD 68919, epoch 2026-12-26T19:59:36)
+platform SAT_68919_KUIPER_00370 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00370
+1 68919U 26098A   26360.83306606 -.00000280  00000+0 -76874-5 0  9995
+2 68919  51.8999 286.1327 0001126  75.4457 284.6630 14.79933802 36012
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00380  (NORAD 68920, epoch 2026-12-26T12:05:04)
+platform SAT_68920_KUIPER_00380 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00380
+1 68920U 26098B   26360.50352594  .00000612  00000+0  10931-3 0  9995
+2 68920  51.8986 280.2149 0001107  78.0706 282.0380 14.79931607 36062
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00386  (NORAD 68921, epoch 2026-12-26T12:25:29)
+platform SAT_68921_KUIPER_00386 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00386
+1 68921U 26098C   26360.51769858  .00002423  00000+0  34659-3 0  9997
+2 68921  51.8970 282.6587 0001068  92.0276 268.0809 14.79945653 36035
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00388  (NORAD 68922, epoch 2026-12-26T13:22:55)
+platform SAT_68922_KUIPER_00388 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00388
+1 68922U 26098D   26360.55759071  .00000760  00000+0  12868-3 0  9998
+2 68922  51.9008 292.6622 0001056  68.5143 291.5932 14.79937748 35895
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00405  (NORAD 68923, epoch 2026-12-26T12:13:52)
+platform SAT_68923_KUIPER_00405 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00405
+1 68923U 26098E   26360.50963268  .00002711  00000+0  38441-3 0  9992
+2 68923  51.9024 290.2339 0000749  82.8489 277.2559 14.79936121 35927
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00408  (NORAD 68924, epoch 2026-12-26T12:01:10)
+platform SAT_68924_KUIPER_00408 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00408
+1 68924U 26098F   26360.50081644  .00000380  00000+0  78924-4 0  9993
+2 68924  51.8989 282.6620 0001200  74.8865 285.2230 14.79933840 36030
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00409  (NORAD 68925, epoch 2026-12-26T13:06:21)
+platform SAT_68925_KUIPER_00409 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00409
+1 68925U 26098G   26360.54608701  .00000609  00000+0  10890-3 0  9998
+2 68925  51.9009 287.5803 0001122  70.5803 289.5281 14.79937761 35960
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00410  (NORAD 68926, epoch 2026-12-26T19:39:12)
+platform SAT_68926_KUIPER_00410 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00410
+1 68926U 26098H   26360.81889692 -.00000118  00000+0  13498-4 0  9993
+2 68926  51.8951 283.8023 0001225  87.1926 272.9177 14.79933254 36046
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00412  (NORAD 68927, epoch 2026-12-26T11:20:20)
+platform SAT_68927_KUIPER_00412 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00412
+1 68927U 26098J   26360.47246512 -.00000257  00000+0 -47399-5 0  9997
+2 68927  51.9020 277.9220 0001056  87.8731 272.2352 14.79931646 36097
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00413  (NORAD 68928, epoch 2026-12-26T19:55:45)
+platform SAT_68928_KUIPER_00413 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00413
+1 68928U 26098K   26360.83038746 -.00000956  00000+0 -96439-4 0  9990
+2 68928  51.9009 288.7774 0000805  89.8842 270.2212 14.79934633 35973
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00414  (NORAD 68929, epoch 2026-12-26T05:53:40)
+platform SAT_68929_KUIPER_00414 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00414
+1 68929U 26098L   26360.24560771 -.00000134  00000+0  11463-4 0  9995
+2 68929  51.8984 301.4238 0001059  70.6090 289.4987 14.79930810 35747
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00415  (NORAD 68930, epoch 2026-12-26T04:43:36)
+platform SAT_68930_KUIPER_00415 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00415
+1 68930U 26098M   26360.19694903 -.00000438  00000+0 -28395-4 0  9996
+2 68930  51.9000 284.1124 0001219  75.4084 284.7014 14.79937891 35985
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00416  (NORAD 68931, epoch 2026-12-26T11:38:20)
+platform SAT_68931_KUIPER_00416 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00416
+1 68931U 26098N   26360.48495883  .00001279  00000+0  19671-3 0  9993
+2 68931  51.9025 274.1999 0000980  82.5092 277.5982 14.79934896 36149
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00420  (NORAD 68932, epoch 2026-12-26T11:24:12)
+platform SAT_68932_KUIPER_00420 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00420
+1 68932U 26098P   26360.47514997  .00000261  00000+0  63257-4 0  9991
+2 68932  51.9011 275.3352 0001292  72.7612 287.3492 14.79936234 36139
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00421  (NORAD 68933, epoch 2026-12-26T11:16:27)
+platform SAT_68933_KUIPER_00421 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00421
+1 68933U 26098Q   26360.46976507  .00001343  00000+0  20521-3 0  9998
+2 68933  51.9029 280.3571 0000922  85.3237 274.7831 14.79930074 36065
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00425  (NORAD 68934, epoch 2026-12-26T12:42:01)
+platform SAT_68934_KUIPER_00425 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00425
+1 68934U 26098R   26360.52918444  .00000009  00000+0  30126-4 0  9993
+2 68934  51.9029 287.6106 0000758  89.3280 270.7769 14.79939630 35960
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00430  (NORAD 68935, epoch 2026-12-26T12:38:08)
+platform SAT_68935_KUIPER_00430 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00430
+1 68935U 26098S   26360.52648973  .00001283  00000+0  19724-3 0  9996
+2 68935  51.9038 290.0659 0001045  78.0987 282.0092 14.79937654 35937
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00431  (NORAD 68936, epoch 2026-12-26T12:34:16)
+platform SAT_68936_KUIPER_00431 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00431
+1 68936U 26098T   26360.52380718  .00000327  00000+0  71880-4 0  9997
+2 68936  51.8998 292.6227 0001151  81.3255 278.7837 14.79930362 35897
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00432  (NORAD 68937, epoch 2026-12-26T12:45:54)
+platform SAT_68937_KUIPER_00432 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00432
+1 68937U 26098U   26360.53188517  .00001377  00000+0  20963-3 0  9993
+2 68937  51.8991 284.9932 0000868  82.6627 277.4434 14.79933184 36007
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00434  (NORAD 68938, epoch 2026-12-26T13:02:27)
+platform SAT_68938_KUIPER_00434 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00434
+1 68938U 26098V   26360.54337727  .00000343  00000+0  73965-4 0  9997
+2 68938  51.9027 290.0057 0001236  66.8665 293.2428 14.79940401 35931
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00436  (NORAD 68939, epoch 2026-12-26T12:17:43)
+platform SAT_68939_KUIPER_00436 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00436
+1 68939U 26098W   26360.51230768  .00000354  00000+0  75494-4 0  9993
+2 68939  51.8999 287.6895 0001154  68.7925 291.3160 14.79929782 35964
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00438  (NORAD 68940, epoch 2026-12-26T12:21:37)
+platform SAT_68940_KUIPER_00438 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00438
+1 68940U 26098X   26360.51502278  .00000625  00000+0  11095-3 0  9990
+2 68940  51.9016 285.2355 0000975  88.2884 271.8190 14.79931256 35991
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00439  (NORAD 68941, epoch 2026-12-26T11:57:19)
+platform SAT_68941_KUIPER_00439 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00439
+1 68941U 26098Y   26360.49813918  .00000431  00000+0  85569-4 0  9997
+2 68941  51.9047 285.2991 0001186  79.9670 280.1426 14.79931450 35998
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00440  (NORAD 68942, epoch 2026-12-26T04:27:04)
+platform SAT_68942_KUIPER_00440 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00440
+1 68942U 26098Z   26360.18546361  .00000394  00000+0  80696-4 0  9993
+2 68942  51.9009 279.1820 0001361  71.5041 288.6069 14.79933271 36052
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00442  (NORAD 68943, epoch 2026-12-26T12:29:23)
+platform SAT_68943_KUIPER_00442 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00442
+1 68943U 26098AA  26360.52041495  .00001328  00000+0  20319-3 0  9993
+2 68943  51.9013 280.2058 0001225  77.8503 282.2597 14.79927932 36069
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00446  (NORAD 68944, epoch 2026-12-26T11:36:53)
+platform SAT_68944_KUIPER_00446 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00446
+1 68944U 26098AB  26360.48394757  .00000217  00000+0  57451-4 0  9995
+2 68944  51.8998 282.8307 0000937  92.6005 267.5065 14.79938289 36026
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00451  (NORAD 68945, epoch 2026-12-26T12:58:36)
+platform SAT_68945_KUIPER_00451 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00451
+1 68945U 26098AC  26360.54069515  .00001392  00000+0  21156-3 0  9991
+2 68945  51.9001 292.5600 0000749  89.2848 270.8200 14.79931159 35896
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00452  (NORAD 68946, epoch 2026-12-26T19:46:59)
+platform SAT_68946_KUIPER_00452 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00452
+1 68946U 26098AD  26360.82430054  .00001448  00000+0  21888-3 0  9997
+2 68946  51.9025 278.8492 0000941  87.3113 272.7957 14.79932080 36117
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00453  (NORAD 68947, epoch 2026-12-26T04:02:43)
+platform SAT_68947_KUIPER_00453 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00453
+1 68947U 26098AE  26360.16856413 -.00000674  00000+0 -59400-4 0  9990
+2 68947  51.8983 279.1358 0001021  81.8347 278.2731 14.79932353 36050
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00454  (NORAD 68948, epoch 2026-12-26T13:19:01)
+platform SAT_68948_KUIPER_00454 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00454
+1 68948U 26098AF  26360.55488217  .00001310  00000+0  20083-3 0  9997
+2 68948  51.9003 294.9917 0000875  73.3553 286.7505 14.79932347 35866
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00455  (NORAD 68949, epoch 2026-12-26T18:38:56)
+platform SAT_68949_KUIPER_00455 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00455
+1 68949U 26098AG  26360.77704542  .00001322  00000+0  20234-3 0  9995
+2 68949  51.9018 291.5278 0000784  93.2912 266.8140 14.79931132 35938
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00458  (NORAD 68950, epoch 2026-12-26T11:44:39)
+platform SAT_68950_KUIPER_00458 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00458
+1 68950U 26098AH  26360.48934606  .00000740  00000+0  12604-3 0  9996
+2 68950  51.9030 277.8312 0000969  81.5267 278.5805 14.79930104 36092
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00282  (NORAD 69267, epoch 2026-12-26T11:56:17)
+platform SAT_69267_KUIPER_00282 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00282
+1 69267U 26118A   26360.49742328 -.00000099  00000+0  16054-4 0  9992
+2 69267  51.8980 270.2084 0001082  87.5966 272.5120 14.79932303 32632
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00383  (NORAD 69268, epoch 2026-12-26T04:18:16)
+platform SAT_69268_KUIPER_00383 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00383
+1 69268U 26118B   26360.17935851 -.00000826  00000+0 -79292-4 0  9995
+2 69268  51.8980 269.1492 0001113  84.5896 275.5193 14.79930925 32627
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00527  (NORAD 69269, epoch 2026-12-26T11:35:53)
+platform SAT_69269_KUIPER_00527 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00527
+1 69269U 26118C   26360.48325579 -.00000459  00000+0 -31191-4 0  9998
+2 69269  51.8979 267.9392 0001237  81.0937 279.0166 14.79932927 32663
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00562  (NORAD 69270, epoch 2026-12-26T10:58:53)
+platform SAT_69270_KUIPER_00562 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00562
+1 69270U 26118D   26360.45756724  .00001256  00000+0  19378-3 0  9993
+2 69270  51.9026 260.4106 0000822  90.3777 269.7279 14.79930513 32776
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00570  (NORAD 69271, epoch 2026-12-26T04:59:09)
+platform SAT_69271_KUIPER_00570 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00570
+1 69271U 26118E   26360.20774346  .00000728  00000+0  12452-3 0  9996
+2 69271  51.9011 274.1478 0000919  93.5031 266.6036 14.79930693 32541
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00572  (NORAD 69272, epoch 2026-12-26T11:11:33)
+platform SAT_69272_KUIPER_00572 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00572
+1 69272U 26118F   26360.46636186  .00000450  00000+0  88003-4 0  9992
+2 69272  51.9014 267.9005 0000974  89.7868 270.3206 14.79933038 32667
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00581  (NORAD 69273, epoch 2026-12-26T11:03:47)
+platform SAT_69273_KUIPER_00581 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00581
+1 69273U 26118G   26360.46097203  .00001298  00000+0  19931-3 0  9998
+2 69273  51.9018 272.9450 0000949  75.9692 284.1376 14.79930195 32680
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00584  (NORAD 69274, epoch 2026-12-26T12:12:50)
+platform SAT_69274_KUIPER_00584 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00584
+1 69274U 26118H   26360.50892266  .00001158  00000+0  18087-3 0  9992
+2 69274  51.9010 275.3292 0000879 108.8314 251.2744 14.79929758 32567
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00587  (NORAD 69275, epoch 2026-12-26T11:15:24)
+platform SAT_69275_KUIPER_00587 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00587
+1 69275U 26118J   26360.46903914  .00001175  00000+0  18309-3 0  9997
+2 69275  51.9029 265.3982 0000961  99.3293 260.7778 14.79944630 32709
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00590  (NORAD 69276, epoch 2026-12-26T11:07:41)
+platform SAT_69276_KUIPER_00590 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00590
+1 69276U 26118K   26360.46367092  .00000684  00000+0  11873-3 0  9992
+2 69276  51.9025 270.4481 0001214  80.1000 280.0100 14.79933913 32631
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00592  (NORAD 69277, epoch 2026-12-26T10:43:21)
+platform SAT_69277_KUIPER_00592 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00592
+1 69277U 26118L   26360.44677290 -.00000836  00000+0 -80623-4 0  9996
+2 69277  51.9004 270.4122 0000831  89.8173 270.2885 14.79932767 32639
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00593  (NORAD 69278, epoch 2026-12-26T09:33:19)
+platform SAT_69278_KUIPER_00593 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00593
+1 69278U 26118M   26360.39813806  .00001156  00000+0  18059-3 0  9993
+2 69278  51.8996 253.2066 0001069  89.4706 270.6378 14.79927121 32928
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00594  (NORAD 69279, epoch 2026-12-26T11:02:47)
+platform SAT_69279_KUIPER_00594 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00594
+1 69279U 26118N   26360.46027093  .00000636  00000+0  11238-3 0  9991
+2 69279  51.9023 257.9751 0001117  82.5146 277.5943 14.79936663 32801
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00595  (NORAD 69280, epoch 2026-12-26T10:21:55)
+platform SAT_69280_KUIPER_00595 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00595
+1 69280U 26118P   26360.43189512  .00001178  00000+0  18349-3 0  9997
+2 69280  51.8983 253.0044 0000989  91.6268 268.4808 14.79931014 32906
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00596  (NORAD 69281, epoch 2026-12-26T11:48:32)
+platform SAT_69281_KUIPER_00596 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00596
+1 69281U 26118Q   26360.49204358  .00001317  00000+0  20180-3 0  9991
+2 69281  51.9021 275.3102 0000840  90.9767 269.1291 14.79932842 32561
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00597  (NORAD 69282, epoch 2026-12-26T10:18:02)
+platform SAT_69282_KUIPER_00597 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00597
+1 69282U 26118R   26360.42919613  .00000630  00000+0  11164-3 0  9991
+2 69282  51.8984 255.5505 0001082  91.2162 268.8924 14.79929384 32834
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00599  (NORAD 69283, epoch 2026-12-26T14:05:35)
+platform SAT_69283_KUIPER_00599 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00599
+1 69283U 26118S   26360.58721254 -.00000004  00000+0  28510-4 0  9991
+2 69283  51.9006 264.7947 0001386  79.5070 280.6049 14.79934546 32721
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00600  (NORAD 69284, epoch 2026-12-26T17:35:37)
+platform SAT_69284_KUIPER_00600 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00600
+1 69284U 26118T   26360.73306884 -.00000148  00000+0  96308-5 0  9997
+2 69284  51.8971 254.1250 0001440  73.4459 286.6662 14.79931899 32889
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00601  (NORAD 69285, epoch 2026-12-26T11:31:59)
+platform SAT_69285_KUIPER_00601 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00601
+1 69285U 26118U   26360.48054958  .00001234  00000+0  19080-3 0  9998
+2 69285  51.9023 270.3594 0000956  83.2415 276.8656 14.79934760 32639
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00602  (NORAD 69286, epoch 2026-12-26T18:12:36)
+platform SAT_69286_KUIPER_00602 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00602
+1 69286U 26118V   26360.75875411  .00001165  00000+0  18187-3 0  9994
+2 69286  51.9013 261.5431 0000874  88.7986 271.3076 14.79932079 32786
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00603  (NORAD 69287, epoch 2026-12-26T10:26:49)
+platform SAT_69287_KUIPER_00603 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00603
+1 69287U 26118W   26360.43529830  .00000512  00000+0  96164-4 0  9998
+2 69287  51.9043 265.5843 0001074  88.4385 271.6700 14.79929749 32691
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00605  (NORAD 69288, epoch 2026-12-26T11:52:22)
+platform SAT_69288_KUIPER_00605 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00605
+1 69288U 26118X   26360.49470659 -.00005658  00000+0 -71373-3 0  9991
+2 69288  51.8982 272.7527 0000986  84.9136 275.1939 14.79937907 32607
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00606  (NORAD 69289, epoch 2026-12-26T11:39:45)
+platform SAT_69289_KUIPER_00606 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00606
+1 69289U 26118Y   26360.48594611  .00001317  00000+0  20175-3 0  9996
+2 69289  51.9015 265.3320 0001063  81.2402 278.8681 14.79928256 32700
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00607  (NORAD 69290, epoch 2026-12-26T01:47:31)
+platform SAT_69290_KUIPER_00607 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00607
+1 69290U 26118Z   26360.07466853  .00001241  00000+0  19175-3 0  9993
+2 69290  51.9003 257.1522 0001202  74.1499 285.9595 14.79933509 32782
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00608  (NORAD 69291, epoch 2026-12-26T10:14:08)
+platform SAT_69291_KUIPER_00608 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00608
+1 69291U 26118AA  26360.42648562  .00000425  00000+0  84721-4 0  9995
+2 69291  51.9006 257.9554 0001262  84.0528 276.0578 14.79933952 32805
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00610  (NORAD 69292, epoch 2026-12-26T10:55:01)
+platform SAT_69292_KUIPER_00610 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00610
+1 69292U 26118AB  26360.45487469  .00000539  00000+0  99759-4 0  9999
+2 69292  51.9010 262.9771 0001261  79.2889 280.8215 14.79937426 32736
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00613  (NORAD 69293, epoch 2026-12-26T04:10:31)
+platform SAT_69293_KUIPER_00613 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00613
+1 69293U 26118AC  26360.17397182  .00000192  00000+0  54209-4 0  9997
+2 69293  51.9010 274.2042 0000964  85.1453 274.9619 14.79931773 32557
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00618  (NORAD 69294, epoch 2026-12-26T02:04:04)
+platform SAT_69294_KUIPER_00618 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00618
+1 69294U 26118AD  26360.08615827  .00000406  00000+0  82288-4 0  9993
+2 69294  51.9033 262.1203 0001228  88.1982 271.9121 14.79930060 32713
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00620  (NORAD 69295, epoch 2026-12-26T04:01:45)
+platform SAT_69295_KUIPER_00620 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00620
+1 69295U 26118AE  26360.16788360  .00001262  00000+0  19459-3 0  9996
+2 69295  51.9034 264.2695 0001008  84.2494 275.8583 14.79927856 32695
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00423  (NORAD 69592, epoch 2026-12-26T22:09:47)
+platform SAT_69592_KUIPER_00423 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00423
+1 69592U 26140A   26360.92346207  .00000920  00000+0  14969-3 0  9996
+2 69592  51.9000 233.3912 0001154  96.0749 264.0345 14.79936603 30237
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00428  (NORAD 69593, epoch 2026-12-26T21:31:49)
+platform SAT_69593_KUIPER_00428 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00428
+1 69593U 26140B   26360.89710157  .00000794  00000+0  13313-3 0  9993
+2 69593  51.8995 211.0281 0001541 133.4201 226.6890 14.79932016 30548
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00481  (NORAD 69594, epoch 2026-12-26T16:46:00)
+platform SAT_69594_KUIPER_00481 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00481
+1 69594U 26140C   26360.69861316 -.00000796  00000+0 -75359-4 0  9999
+2 69594  51.9015 239.3914 0000928 100.2569 259.8498 14.79935278 30136
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00490  (NORAD 69595, epoch 2026-12-26T09:44:57)
+platform SAT_69595_KUIPER_00490 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00490
+1 69595U 26140D   26360.40621607  .00001139  00000+0  17842-3 0  9998
+2 69595  51.9028 245.6572 0001047  94.6424 265.4658 14.79930359 30024
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00493  (NORAD 69596, epoch 2026-12-26T10:25:48)
+platform SAT_69596_KUIPER_00493 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00493
+1 69596U 26140E   26360.43459452 -.00000842  00000+0 -81396-4 0  9997
+2 69596  51.9026 250.5850 0001014  97.9547 262.1531 14.79933985 29955
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00496  (NORAD 69597, epoch 2026-12-26T15:54:56)
+platform SAT_69597_KUIPER_00496 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00496
+1 69597U 26140F   26360.66315705  .00007658  00000+0  10320-2 0  9992
+2 69597  51.9019 233.3165 0001206  98.4816 261.6284 14.79949059 30213
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00513  (NORAD 69598, epoch 2026-12-26T02:27:21)
+platform SAT_69598_KUIPER_00513 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00513
+1 69598U 26140G   26360.10233560  .00001195  00000+0  18580-3 0  9997
+2 69598  51.8997 247.0169 0000996  94.2556 265.8520 14.79933591 29978
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00516  (NORAD 69599, epoch 2026-12-26T21:28:57)
+platform SAT_69599_KUIPER_00516 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00516
+1 69599U 26140H   26360.89510564  .00000852  00000+0  14079-3 0  9994
+2 69599  51.8965 228.4942 0001777  85.2457 274.8708 14.79931273 30306
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00517  (NORAD 69600, epoch 2026-12-26T21:36:43)
+platform SAT_69600_KUIPER_00517 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00517
+1 69600U 26140J   26360.90050110  .00000352  00000+0  75141-4 0  9998
+2 69600  51.8971 223.4831 0001129 101.4797 258.6293 14.79930947 30370
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00520  (NORAD 69601, epoch 2026-12-26T09:41:04)
+platform SAT_69601_KUIPER_00520 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00520
+1 69601U 26140K   26360.40352215 -.00000333  00000+0 -14718-4 0  9999
+2 69601  51.9000 248.1898 0000849  85.3887 274.7173 14.79933079 29980
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00522  (NORAD 69602, epoch 2026-12-26T21:45:30)
+platform SAT_69602_KUIPER_00522 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00522
+1 69602U 26140L   26360.90660159  .00000898  00000+0  14678-3 0  9992
+2 69602  51.9027 233.4926 0001092  95.3908 264.7180 14.79928522 30239
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00528  (NORAD 69603, epoch 2026-12-26T10:05:23)
+platform SAT_69603_KUIPER_00528 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00528
+1 69603U 26140M   26360.42041035  .00001084  00000+0  17118-3 0  9996
+2 69603  51.9018 248.1556 0000996  93.7546 266.3531 14.79934164 29981
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00532  (NORAD 69604, epoch 2026-12-26T09:15:45)
+platform SAT_69604_KUIPER_00532 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00532
+1 69604U 26140N   26360.38594587  .00001003  00000+0  16052-3 0  9994
+2 69604  51.9009 233.2950 0001040  92.5408 267.5674 14.79932797 30196
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00533  (NORAD 69605, epoch 2026-12-26T09:48:50)
+platform SAT_69605_KUIPER_00533 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00533
+1 69605U 26140P   26360.40891560  .00001085  00000+0  17129-3 0  9995
+2 69605  51.9012 243.1830 0000774  92.8639 267.2412 14.79927281 30054
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00534  (NORAD 69606, epoch 2026-12-26T20:59:45)
+platform SAT_69606_KUIPER_00534 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00534
+1 69606U 26140Q   26360.87483130  .00000129  00000+0  45873-4 0  9993
+2 69606  51.9000 216.1312 0000769 101.3078 258.7971 14.79930123 30474
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00537  (NORAD 69607, epoch 2026-12-26T09:37:11)
+platform SAT_69607_KUIPER_00537 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00537
+1 69607U 26140R   26360.40082259  .00001157  00000+0  18077-3 0  9997
+2 69607  51.9001 250.6237 0001014  90.1531 269.9548 14.79927487 29952
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00538  (NORAD 69608, epoch 2026-12-26T10:29:41)
+platform SAT_69608_KUIPER_00538 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00538
+1 69608U 26140S   26360.43728225 -.00000192  00000+0  38481-5 0  9993
+2 69608  51.9030 248.0014 0000905  93.9936 266.1130 14.79932251 29992
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00540  (NORAD 69609, epoch 2026-12-26T21:15:14)
+platform SAT_69609_KUIPER_00540 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00540
+1 69609U 26140T   26360.88558638 -.00003231  00000+0 -39497-3 0  9996
+2 69609  51.9001 206.0797 0000821 104.4462 255.6592 14.79942469 30610
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00541  (NORAD 69610, epoch 2026-12-26T21:32:50)
+platform SAT_69610_KUIPER_00541 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00541
+1 69610U 26140U   26360.89781162  .00000910  00000+0  14833-3 0  9995
+2 69610  51.8992 226.0095 0001060 100.3223 259.7858 14.79933019 30339
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00542  (NORAD 69611, epoch 2026-12-26T07:50:09)
+platform SAT_69611_KUIPER_00542 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00542
+1 69611U 26140V   26360.32649318  .00000194  00000+0  54540-4 0  9994
+2 69611  51.9014 226.0484 0001298  91.5692 268.5419 14.79935714 30281
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00543  (NORAD 69612, epoch 2026-12-26T19:47:50)
+platform SAT_69612_KUIPER_00543 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00543
+1 69612U 26140W   26360.82489257  .00000940  00000+0  15230-3 0  9995
+2 69612  51.9031 231.3664 0001058  97.0339 263.0743 14.79930522 30252
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00544  (NORAD 69613, epoch 2026-12-26T15:52:28)
+platform SAT_69613_KUIPER_00544 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00544
+1 69613U 26140X   26360.66144561 -.00000009  00000+0  27780-4 0  9995
+2 69613  51.9005 227.0678 0001139  97.7460 262.3632 14.79933881 30309
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00546  (NORAD 69614, epoch 2026-12-26T16:29:27)
+platform SAT_69614_KUIPER_00546 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00546
+1 69614U 26140Y   26360.68712735  .00000942  00000+0  15255-3 0  9990
+2 69614  51.9012 234.4472 0001055  96.4266 263.6817 14.79931774 30206
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00547  (NORAD 69615, epoch 2026-12-26T21:40:36)
+platform SAT_69615_KUIPER_00547 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00547
+1 69615U 26140Z   26360.90319824  .00000923  00000+0  15010-3 0  9996
+2 69615  51.9002 220.9984 0001194 100.1772 259.9325 14.79936764 30401
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00549  (NORAD 69616, epoch 2026-12-26T09:19:38)
+platform SAT_69616_KUIPER_00549 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00549
+1 69616U 26140AA  26360.38864025  .00000954  00000+0  15417-3 0  9992
+2 69616  51.9017 230.7809 0001075  96.4643 263.6442 14.79929065 30223
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00550  (NORAD 69617, epoch 2026-12-26T15:06:18)
+platform SAT_69617_KUIPER_00550 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00550
+1 69617U 26140AB  26360.62937969  .00001049  00000+0  16660-3 0  9995
+2 69617  51.9013 233.4110 0000968 100.2756 259.8316 14.79935193 30219
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00551  (NORAD 69618, epoch 2026-12-26T21:48:22)
+platform SAT_69618_KUIPER_00551 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00551
+1 69618U 26140AC  26360.90859144 -.00000061  00000+0  21041-4 0  9999
+2 69618  51.9014 215.9733 0000735 104.5446 255.5598 14.79936097 30479
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00554  (NORAD 69619, epoch 2026-12-26T20:55:51)
+platform SAT_69619_KUIPER_00554 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00554
+1 69619U 26140AD  26360.87212177 -.00000074  00000+0  19299-4 0  9991
+2 69619  51.8990 218.6433 0001567  92.3151 267.7991 14.79933954 30437
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00555  (NORAD 69620, epoch 2026-12-26T21:44:29)
+platform SAT_69620_KUIPER_00555 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00555
+1 69620U 26140AE  26360.90589449  .00000852  00000+0  14078-3 0  9998
+2 69620  51.9003 218.4886 0000980  98.5566 261.5508 14.79932315 30448
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00556  (NORAD 69621, epoch 2026-12-26T22:05:55)
+platform SAT_69621_KUIPER_00556 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00556
+1 69621U 26140AF  26360.92078110  .00000933  00000+0  15142-3 0  9992
+2 69621  51.8972 235.8781 0000991 101.6794 258.4280 14.79933805 30202
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00557  (NORAD 69622, epoch 2026-12-26T14:23:00)
+platform SAT_69622_KUIPER_00557 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00557
+1 69622U 26140AG  26360.59930754  .00000908  00000+0  14813-3 0  9993
+2 69622  51.9008 222.3405 0001287  92.7178 267.3932 14.79936409 30366
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00560  (NORAD 69623, epoch 2026-12-26T20:43:11)
+platform SAT_69623_KUIPER_00560 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00560
+1 69623U 26140AH  26360.86333301 -.00000680  00000+0 -60223-4 0  9995
+2 69623  51.8995 211.1496 0000892  97.3734 262.7330 14.79938067 30540
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00561  (NORAD 69624, epoch 2026-12-26T09:00:12)
+platform SAT_69624_KUIPER_00561 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00561
+1 69624U 26140AJ  26360.37514444  .00000471  00000+0  90845-4 0  9990
+2 69624  51.9017 243.2988 0000844  97.3422 262.7637 14.79937892 30051
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00564  (NORAD 69625, epoch 2026-12-26T16:21:41)
+platform SAT_69625_KUIPER_00564 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00564
+1 69625U 26140AK  26360.68173045  .00001011  00000+0  16156-3 0  9996
+2 69625  51.8972 239.4151 0001071  93.6727 266.4357 14.79933594 30134
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00567  (NORAD 69626, epoch 2026-12-26T16:25:34)
+platform SAT_69626_KUIPER_00567 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00567
+1 69626U 26140AL  26360.68443251  .00000950  00000+0  15370-3 0  9994
+2 69626  51.8987 236.9228 0000902  94.5935 265.5131 14.79921489 30164
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00573  (NORAD 69627, epoch 2026-12-26T09:04:04)
+platform SAT_69627_KUIPER_00573 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00573
+1 69627U 26140AM  26360.37782990 -.00003669  00000+0 -45235-3 0  9992
+2 69627  51.9002 240.8185 0000819  71.8407 288.2644 14.79946990 30085
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00258  (NORAD 69763, epoch 2026-12-26T16:15:36)
+platform SAT_69763_KUIPER_00258 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00258
+1 69763U 26151A   26360.67750555 -.00000095  00000+0  16486-4 0  9996
+2 69763  51.8961 149.4459 0000649 111.7121 248.3911 14.79935731 26704
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00526  (NORAD 69764, epoch 2026-12-26T10:36:17)
+platform SAT_69764_KUIPER_00526 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00526
+1 69764U 26151B   26360.44186518  .00000843  00000+0  13962-3 0  9999
+2 69764  51.8963 165.5750 0000900 112.3818 247.7240 14.79935175 26452
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00558  (NORAD 69765, epoch 2026-12-26T17:53:49)
+platform SAT_69765_KUIPER_00558 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00558
+1 69765U 26151C   26360.74571705 -.00000412  00000+0 -25044-4 0  9998
+2 69765  51.8929 164.1405 0001049 111.6967 248.4107 14.79928721 26504
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00569  (NORAD 69766, epoch 2026-12-26T19:59:17)
+platform SAT_69766_KUIPER_00569 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00569
+1 69766U 26151D   26360.83283756  .00000901  00000+0  14717-3 0  9990
+2 69766  51.9009 161.2898 0000815 110.5396 249.5653 14.79926835 26550
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00589  (NORAD 69767, epoch 2026-12-26T21:18:36)
+platform SAT_69767_KUIPER_00589 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00589
+1 69767U 26151E   26360.88792545  .00000934  00000+0  15144-3 0  9998
+2 69767  51.8984 164.9055 0000681  95.8781 264.2259 14.79939270 26509
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00598  (NORAD 69768, epoch 2026-12-26T17:16:54)
+platform SAT_69768_KUIPER_00598 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00598
+1 69768U 26151F   26360.72007597  .00000983  00000+0  15791-3 0  9990
+2 69768  51.8986 156.7846 0000724 118.1023 242.0013 14.79932924 26607
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00604  (NORAD 69769, epoch 2026-12-26T16:48:40)
+platform SAT_69769_KUIPER_00604 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00604
+1 69769U 26151G   26360.70047130  .00000983  00000+0  15790-3 0  9995
+2 69769  51.9001 159.3925 0000558 103.5625 256.5400 14.79928544 26563
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00609  (NORAD 69770, epoch 2026-12-26T17:41:13)
+platform SAT_69770_KUIPER_00609 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00609
+1 69770U 26151H   26360.73695769  .00000880  00000+0  14441-3 0  9995
+2 69770  51.9007 156.7181 0000773 118.5664 241.5376 14.79927664 26607
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00611  (NORAD 69771, epoch 2026-12-26T17:37:19)
+platform SAT_69771_KUIPER_00611 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00611
+1 69771U 26151J   26360.73425265  .00000927  00000+0  15055-3 0  9992
+2 69771  51.8982 159.1887 0000809 118.9109 241.1934 14.79933742 26573
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00612  (NORAD 69772, epoch 2026-12-26T17:09:07)
+platform SAT_69772_KUIPER_00612 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00612
+1 69772U 26151K   26360.71467143  .00000878  00000+0  14423-3 0  9995
+2 69772  51.9007 161.8225 0000643 116.1994 243.9035 14.79930551 26530
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00614  (NORAD 69773, epoch 2026-12-26T17:13:00)
+platform SAT_69773_KUIPER_00614 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00614
+1 69773U 26151L   26360.71736309 -.00000179  00000+0  55114-5 0  9998
+2 69773  51.8950 159.3289 0000974 115.4304 244.6759 14.79930109 26566
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00615  (NORAD 69774, epoch 2026-12-26T17:29:33)
+platform SAT_69774_KUIPER_00615 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00615
+1 69774U 26151M   26360.72886023  .00000796  00000+0  13347-3 0  9993
+2 69774  51.9017 164.1964 0001009 120.3895 239.7167 14.79932918 26508
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00616  (NORAD 69775, epoch 2026-12-26T10:35:14)
+platform SAT_69775_KUIPER_00616 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00616
+1 69775U 26151N   26360.44114047  .00000930  00000+0  15102-3 0  9994
+2 69775  51.8995 150.5266 0000858 122.1231 237.9815 14.79938577 26666
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00617  (NORAD 69776, epoch 2026-12-26T16:56:28)
+platform SAT_69776_KUIPER_00617 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00617
+1 69776U 26151P   26360.70588425  .00000937  00000+0  15197-3 0  9990
+2 69776  51.9001 154.3520 0000579 107.1419 252.9607 14.79928276 26630
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00619  (NORAD 69777, epoch 2026-12-26T11:36:34)
+platform SAT_69777_KUIPER_00619 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00619
+1 69777U 26151Q   26360.48372691  .00000879  00000+0  14428-3 0  9993
+2 69777  51.9012 157.9014 0000806 114.3014 245.8032 14.79933892 26569
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00621  (NORAD 69778, epoch 2026-12-26T18:01:37)
+platform SAT_69778_KUIPER_00621 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00621
+1 69778U 26151R   26360.75113191  .00000948  00000+0  15332-3 0  9994
+2 69778  51.8997 159.1494 0000719 113.4380 246.6658 14.79936081 26573
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00622  (NORAD 69779, epoch 2026-12-26T11:49:12)
+platform SAT_69779_KUIPER_00622 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00622
+1 69779U 26151S   26360.49250325  .00000928  00000+0  15073-3 0  9997
+2 69779  51.8983 165.2736 0001141 118.2774 241.8303 14.79934096 26462
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00623  (NORAD 69780, epoch 2026-12-26T17:57:45)
+platform SAT_69780_KUIPER_00623 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00623
+1 69780U 26151T   26360.74844084  .00000878  00000+0  14419-3 0  9995
+2 69780  51.8971 161.6490 0001032 115.3172 244.7897 14.79930105 26532
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00626  (NORAD 69781, epoch 2026-12-26T16:52:34)
+platform SAT_69781_KUIPER_00626 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00626
+1 69781U 26151U   26360.70317947  .00000872  00000+0  14337-3 0  9998
+2 69781  51.8977 156.8192 0000623 104.7040 255.3991 14.79931522 26600
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00627  (NORAD 69782, epoch 2026-12-26T19:26:12)
+platform SAT_69782_KUIPER_00627 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00627
+1 69782U 26151V   26360.80986957  .00000899  00000+0  14693-3 0  9997
+2 69782  51.9006 151.4031 0000834 108.4897 251.6156 14.79937635 26684
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00629  (NORAD 69783, epoch 2026-12-26T18:14:16)
+platform SAT_69783_KUIPER_00629 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00629
+1 69783U 26151W   26360.75991635  .00000920  00000+0  14966-3 0  9999
+2 69783  51.9004 166.5633 0000887 109.3865 250.7194 14.79932579 26472
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00631  (NORAD 69784, epoch 2026-12-26T20:15:48)
+platform SAT_69784_KUIPER_00631 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00631
+1 69784U 26151X   26360.84431476 -.00000733  00000+0 -67139-4 0  9997
+2 69784  51.8999 166.2436 0000948 119.2609 240.8448 14.79926332 26480
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00634  (NORAD 69785, epoch 2026-12-26T17:33:25)
+platform SAT_69785_KUIPER_00634 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00634
+1 69785U 26151Y   26360.73154382  .00000863  00000+0  14222-3 0  9990
+2 69785  51.8993 161.7368 0000694 106.2885 253.8153 14.79923709 26537
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00639  (NORAD 69786, epoch 2026-12-26T17:00:22)
+platform SAT_69786_KUIPER_00639 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00639
+1 69786U 26151Z   26360.70858926  .00000982  00000+0  15785-3 0  9990
+2 69786  51.9015 151.8392 0000980 125.4921 234.6133 14.79925315 26678
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00641  (NORAD 69787, epoch 2026-12-26T16:32:08)
+platform SAT_69787_KUIPER_00641 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00641
+1 69787U 26151AA  26360.68899285  .00001003  00000+0  16061-3 0  9994
+2 69787  51.8984 154.4330 0001692 108.8848 251.2298 14.79937051 26631
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00644  (NORAD 69788, epoch 2026-12-26T17:08:07)
+platform SAT_69788_KUIPER_00644 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00644
+1 69788U 26151AB  26360.71397020  .00001087  00000+0  17164-3 0  9996
+2 69788  51.8983 146.8107 0000743 122.4588 237.6446 14.79928472 26738
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00646  (NORAD 69789, epoch 2026-12-26T17:20:48)
+platform SAT_69789_KUIPER_00646 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00646
+1 69789U 26151AC  26360.72278142  .00001048  00000+0  16654-3 0  9991
+2 69789  51.8985 154.3566 0001098 121.9498 238.1571 14.79927960 26637
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00647  (NORAD 69790, epoch 2026-12-26T17:45:04)
+platform SAT_69790_KUIPER_00647 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00647
+1 69790U 26151AD  26360.73963893  .00000970  00000+0  15621-3 0  9994
+2 69790  51.9005 154.1492 0001120 125.2904 234.8163 14.79925168 26643
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# KUIPER-00662  (NORAD 69791, epoch 2026-12-26T17:49:59)
+platform SAT_69791_KUIPER_00662 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 KUIPER-00662
+1 69791U 26151AE  26360.74304541  .00000829  00000+0  13777-3 0  9998
+2 69791  51.9007 166.6938 0000790 111.1275 248.9772 14.79929769 26469
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

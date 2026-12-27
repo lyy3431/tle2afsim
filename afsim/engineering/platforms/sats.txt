@@ -1,0 +1,480 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 34 颗卫星
+# TLE 历元范围: 2026-12-25T10:57:00 ~ 2026-12-26T23:37:29 (UTC)
+
+# PROBA-1  (NORAD 26958, epoch 2026-12-26T23:37:29)
+platform SAT_26958_PROBA_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 PROBA-1
+1 26958U 01049B   26360.98436946  .00001520  00000+0  99846-4 0  9997
+2 26958  97.9555  16.3126 0053746 189.1098 170.9160 15.08128984372677
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CUTE-1 (CO-55)  (NORAD 27844, epoch 2026-12-25T10:57:00)
+platform SAT_27844_CUTE_1_CO_55 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CUTE-1 (CO-55)
+1 27844U 03031E   26359.45625805  .00000128  00000+0  74152-4 0  9995
+2 27844  98.6740   5.6281 0009413 356.6319   3.4795 14.24432824218905
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# CUBESAT XI-IV (CO-57)  (NORAD 27848, epoch 2026-12-26T10:55:33)
+platform SAT_27848_CUBESAT_XI_IV_CO_57 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 CUBESAT XI-IV (CO-57)
+1 27848U 03031J   26360.45525206  .00000091  00000+0  59105-4 0  9995
+2 27848  98.6774   6.1730 0009613  13.1164 347.0263 14.23703977218733
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 4  (NORAD 35684, epoch 2026-12-26T16:37:15)
+platform SAT_35684_APRIZESAT_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 4
+1 35684U 09041D   26360.69254411  .00000235  00000+0  34633-4 0  9991
+2 35684  98.1259  79.6925 0044175  57.9534 302.5959 14.84110575939914
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 3  (NORAD 35686, epoch 2026-12-26T17:41:24)
+platform SAT_35686_APRIZESAT_3 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 3
+1 35686U 09041F   26360.73708609  .00001130  00000+0  10105-3 0  9993
+2 35686  98.2249 163.5622 0061895 150.2379 210.2385 14.96690850945170
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# PROBA-2  (NORAD 36037, epoch 2026-12-26T17:43:50)
+platform SAT_36037_PROBA_2 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 PROBA-2
+1 36037U 09059B   26360.73877520  .00000061  00000+0  24731-4 0  9995
+2 36037  98.2450 181.5025 0014132  49.5205 310.7222 14.54932239909521
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 5  (NORAD 37792, epoch 2026-12-26T14:22:50)
+platform SAT_37792_APRIZESAT_5 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 5
+1 37792U 11044E   26360.59919267  .00000312  00000+0  46416-4 0  9993
+2 37792  98.2642 299.2782 0053154 102.6228 258.0935 14.81370911827272
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 6  (NORAD 37793, epoch 2026-12-26T14:50:37)
+platform SAT_37793_APRIZESAT_6 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 6
+1 37793U 11044F   26360.61848560  .00000240  00000+0  41378-4 0  9996
+2 37793  98.2344 274.9833 0042592 188.2901 291.0265 14.77149388825550
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# PROBA-V  (NORAD 39159, epoch 2026-12-26T15:02:22)
+platform SAT_39159_PROBA_V TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 PROBA-V
+1 39159U 13021A   26360.62664535  .00000012  00000+0  23227-4 0  9990
+2 39159  98.3861 329.9943 0003087 298.8208  61.2661 14.23630829708496
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 7  (NORAD 39416, epoch 2026-12-26T14:18:24)
+platform SAT_39416_APRIZESAT_7 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 7
+1 39416U 13066A   26360.59611833  .00000413  00000+0  46112-4 0  9997
+2 39416  97.7985 311.3747 0034180 294.7388  65.0275 14.91948640709910
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 8  (NORAD 39425, epoch 2026-12-26T06:54:01)
+platform SAT_39425_APRIZESAT_8 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 8
+1 39425U 13066K   26360.28751389  .00000417  00000+0  50805-4 0  9992
+2 39425  97.8476 305.3529 0046085  15.5965 344.6659 14.87952211708234
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BUGSAT-1 (TITA)  (NORAD 40014, epoch 2026-12-26T21:50:36)
+platform SAT_40014_BUGSAT_1_TITA TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BUGSAT-1 (TITA)
+1 40014U 14033E   26360.91014102  .00002816  00000+0  14422-3 0  9997
+2 40014  98.0440 104.9948 0025889 240.3649 119.5004 15.17259067685047
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SAUDISAT 4  (NORAD 40016, epoch 2026-12-26T17:09:22)
+platform SAT_40016_SAUDISAT_4 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SAUDISAT 4
+1 40016U 14033G   26360.71484952  .00000248  00000+0  39337-4 0  9991
+2 40016  97.7830 140.5682 0044986 165.2493 195.0044 14.79746760674544
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 9  (NORAD 40018, epoch 2026-12-26T14:47:48)
+platform SAT_40018_APRIZESAT_9 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 9
+1 40018U 14033J   26360.61652837  .00000178  00000+0  33912-4 0  9996
+2 40018  97.9301 129.4601 0064722 302.3955  57.1002 14.74405746671916
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# APRIZESAT 10  (NORAD 40019, epoch 2026-12-25T14:41:41)
+platform SAT_40019_APRIZESAT_10 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 APRIZESAT 10
+1 40019U 14033K   26359.61228591  .00000121  00000+0  27051-4 0  9996
+2 40019  97.9869 122.6067 0079037  23.5748 336.9049 14.71057362670398
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TECHDEMOSAT-1 (TDS-1)  (NORAD 40076, epoch 2026-12-26T06:54:32)
+platform SAT_40076_TECHDEMOSAT_1_TDS_1 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TECHDEMOSAT-1 (TDS-1)
+1 40076U 14037H   26360.28788158  .00003631  00000+0  19509-3 0  9995
+2 40076  98.3847  11.9967 0005732 352.3682   7.7459 15.15653454677301
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# TECHNOSAT  (NORAD 42829, epoch 2026-12-26T17:44:46)
+platform SAT_42829_TECHNOSAT TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 TECHNOSAT
+1 42829U 17042E   26360.73943052  .00000842  00000+0  61820-4 0  9993
+2 42829  97.4486 151.5174 0017945 151.9087 208.3112 15.05912034515677
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# FLYING LAPTOP  (NORAD 42831, epoch 2026-12-26T23:14:40)
+platform SAT_42831_FLYING_LAPTOP TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 FLYING LAPTOP
+1 42831U 17042G   26360.96852352  .00002199  00000+0  17192-3 0  9992
+2 42831  97.5040 149.8598 0018058 175.4716 184.6676 15.01966507515382
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-A  (NORAD 43765, epoch 2026-12-26T09:07:35)
+platform SAT_43765_HAWK_A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-A
+1 43765U 18099H   26360.38027460  .00003306  00000+0  12670-3 0  9999
+2 43765  97.3654  50.0923 0032183 329.6879  30.2497 15.26760216442406
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-B  (NORAD 43794, epoch 2026-12-26T13:53:01)
+platform SAT_43794_HAWK_B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-B
+1 43794U 18099AN  26360.57849371  .00002807  00000+0  11493-3 0  9992
+2 43794  97.3706  49.2759 0030217 349.6428  10.4183 15.24735499442338
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-C  (NORAD 43799, epoch 2026-12-26T20:55:52)
+platform SAT_43799_HAWK_C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-C
+1 43799U 18099AT  26360.87213119  .00003885  00000+0  13081-3 0  9997
+2 43799  97.3629  52.5105 0036922 323.5746  36.2983 15.30728848443367
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# SALSAT  (NORAD 46495, epoch 2026-12-26T19:43:04)
+platform SAT_46495_SALSAT TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 SALSAT
+1 46495U 20068K   26360.82158562  .00003744  00000+0  12331-3 0  9998
+2 46495  97.8826  15.9756 0009045 356.0081   4.1086 15.32155980344834
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-2C  (NORAD 47502, epoch 2026-12-26T13:36:48)
+platform SAT_47502_HAWK_2C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-2C
+1 47502U 21006CT  26360.56723321  .00003146  00000+0  89981-4 0  9995
+2 47502  97.2041  41.0341 0005298 217.4174 142.6702 15.36693763329023
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-2A  (NORAD 47505, epoch 2026-12-26T21:22:33)
+platform SAT_47505_HAWK_2A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-2A
+1 47505U 21006CW  26360.89067079  .00003090  00000+0  88313-4 0  9991
+2 47505  97.2079  42.1451 0004801 220.4949 139.5939 15.36728173329070
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-2B  (NORAD 47508, epoch 2026-12-26T20:43:41)
+platform SAT_47508_HAWK_2B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-2B
+1 47508U 21006CZ  26360.86367014  .00003194  00000+0  90418-4 0  9997
+2 47508  97.1952  40.1686 0005269 218.1859 141.9014 15.37000979329072
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-5C  (NORAD 52754, epoch 2026-12-26T18:08:18)
+platform SAT_52754_HAWK_5C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-5C
+1 52754U 22057Y   26360.75577326  .00012770  00000+0  17100-3 0  9996
+2 52754  97.6685 174.0432 0004348  86.6888 273.4864 15.58140924256264
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-5B  (NORAD 52756, epoch 2026-12-26T18:08:03)
+platform SAT_52756_HAWK_5B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-5B
+1 52756U 22057AA  26360.75559111  .00011711  00000+0  15702-3 0  9990
+2 52756  97.6703 172.4345 0004904  81.7441 278.4370 15.58128107256267
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-5A  (NORAD 52757, epoch 2026-12-26T18:07:46)
+platform SAT_52757_HAWK_5A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-5A
+1 52757U 22057AB  26360.75539536  .00011578  00000+0  15524-3 0  9993
+2 52757  97.6695 173.2515 0004856  84.6701 275.5108 15.58130839256265
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-6B  (NORAD 55324, epoch 2026-12-26T21:10:58)
+platform SAT_55324_HAWK_6B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-6B
+1 55324U 23011A   26360.88262520  .00002160  00000+0  94149-4 0  9995
+2 55324  40.5004 306.8521 0003822 311.1378  48.9102 15.24420603217245
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-6C  (NORAD 55326, epoch 2026-12-26T13:18:22)
+platform SAT_55326_HAWK_6C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-6C
+1 55326U 23011C   26360.55443068  .00002335  00000+0  10115-3 0  9993
+2 55326  40.4987 305.5886 0003929 311.6849  48.3624 15.24418147217201
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-6A  (NORAD 55327, epoch 2026-12-26T21:10:06)
+platform SAT_55327_HAWK_6A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-6A
+1 55327U 23011D   26360.88202445  .00002203  00000+0  95864-4 0  9991
+2 55327  40.5000 305.3154 0004019 306.6967  53.3473 15.24420107217253
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-7A  (NORAD 56191, epoch 2026-12-26T14:40:36)
+platform SAT_56191_HAWK_7A TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-7A
+1 56191U 23054P   26360.61153845  .00002949  00000+0  10683-3 0  9990
+2 56191  97.2455 242.9686 0004450  76.7217 283.4520 15.29146143206419
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-7B  (NORAD 56193, epoch 2026-12-26T14:40:29)
+platform SAT_56193_HAWK_7B TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-7B
+1 56193U 23054R   26360.61145454  .00002942  00000+0  10658-3 0  9994
+2 56193  97.2473 241.2926 0003689  85.1042 275.0620 15.29147893206414
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# HAWK-7C  (NORAD 56200, epoch 2026-12-26T14:40:19)
+platform SAT_56200_HAWK_7C TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 HAWK-7C
+1 56200U 23054Y   26360.61133258  .00002927  00000+0  10605-3 0  9997
+2 56200  97.2453 242.0047 0003895  74.1567 286.0103 15.29146811206410
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

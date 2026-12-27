@@ -1,0 +1,44 @@
+mission:
+    WSF Version: 2.9.0 02-25-2022
+    Built: Feb 25 2022 08:12:40
+Plugin API version info:
+    Version: 2.9
+    Compiler: win_1916_64bit_release-hwe
+Plugins Loaded:
+    wsf_alternate_locations.dll, wsf_coverage.dll, wsf_iads_c2.dll, wsf_prompt.dll, wsf_scenario_analyzer.dll, wsf_scenario_analyzer_iads_c2.dll, wsf_air_combat.dll, wsf_annotation.dll, wsf_argo8.dll, wsf_brawler.dll, wsf_fires.dll, wsf_multiresolution.dll, wsf_oms_uci.dll, wsf_p6dof.dll, wsf_six_dof.dll, wsf_sosm.dll
+Extensions Included: 
+    sensor_plot_lib, wsf_cyber, wsf_grammar_check, wsf_l16, wsf_mil, wsf_mil_parser, wsf_mtt, wsf_nx, wsf_parser, wsf_ripr, wsf_space, wsf_weapon_server, wsf_simdis
+
+Loading simulation input.
+Loading simulation input complete.
+    Elapsed Wall Clock Time: 0.0171366
+    Elapsed Processor Time : 0.03125
+Initializing simulation.
+Initializing simulation complete.
+    Elapsed Wall Clock Time: 0.0086624
+    Elapsed Processor Time : 0
+Starting simulation.
+T = 1000.000
+POSCHK|SAT_28890_BEIJING_1|1067.120|64.158127|38.649410|682439.100
+POSCHK|SAT_33320_HUANJING_1A_HJ_1A|1067.120|-23.264125|76.847477|612830.642
+POSCHK|SAT_33321_HUANJING_1B_HJ_1B|1067.120|-60.235887|69.169289|620220.899
+POSCHK|SAT_33446_YAOGAN_4|1067.120|-1.275727|-146.072917|630936.122
+POSCHK|SAT_35681_DEIMOS_1|1067.120|80.463977|16.902380|657069.844
+POSCHK|SAT_35683_UK_DMC_2|1067.120|80.737420|-69.998056|653691.973
+POSCHK|SAT_40715_DMC3_FM1|1067.120|59.276783|125.881303|619036.166
+POSCHK|SAT_40716_DMC3_FM2|1067.120|-52.495537|150.500065|635934.124
+POSCHK|SAT_40717_DMC3_FM3|1067.120|4.016256|-37.082186|610309.183
+T = 2000.000
+POSCHK|SAT_28890_BEIJING_1|2867.120|4.743044|-130.690995|691384.225
+POSCHK|SAT_33320_HUANJING_1A_HJ_1A|2867.120|-44.979448|-99.630162|633566.424
+POSCHK|SAT_33321_HUANJING_1B_HJ_1B|2867.120|-7.372725|-103.788606|618663.812
+POSCHK|SAT_33446_YAOGAN_4|2867.120|68.644599|47.050787|623248.392
+POSCHK|SAT_35681_DEIMOS_1|2867.120|-15.010744|-118.881572|650441.963
+POSCHK|SAT_35683_UK_DMC_2|2867.120|-25.570786|-139.185558|651459.478
+POSCHK|SAT_40715_DMC3_FM1|2867.120|8.320036|-47.572192|609867.553
+POSCHK|SAT_40716_DMC3_FM2|2867.120|57.665146|120.875018|619121.284
+POSCHK|SAT_40717_DMC3_FM3|2867.120|-71.367831|158.149215|641191.713
+T = 3000.000
+Simulation complete
+    Elapsed Wall Clock Time: 0.0202934
+    Elapsed Processor Time : 0.015625

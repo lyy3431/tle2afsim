@@ -1,0 +1,522 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 37 颗卫星
+# TLE 历元范围: 2026-12-15T22:36:22 ~ 2026-12-26T23:53:39 (UTC)
+
+# BEIDOU-2 IGSO-6 (C09)  (NORAD 41434, epoch 2026-12-26T16:38:06)
+platform SAT_41434_BEIDOU_2_IGSO_6_C09 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-2 IGSO-6 (C09)
+1 41434U 16021A   26360.69313079 -.00000143  00000+0  00000+0 0  9998
+2 41434  60.4912  36.1326 0065102 232.9860 170.4262  1.00262195 39410
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M1 (C19)  (NORAD 43001, epoch 2026-12-26T21:36:15)
+platform SAT_43001_BEIDOU_3_M1_C19 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M1 (C19)
+1 43001U 17069A   26360.90017457 -.00000048  00000+0  00000+0 0  9992
+2 43001  56.8634  56.7529 0010272 307.0757  52.8932  1.86230636 62199
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M2 (C20)  (NORAD 43002, epoch 2026-12-26T20:08:37)
+platform SAT_43002_BEIDOU_3_M2_C20 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M2 (C20)
+1 43002U 17069B   26360.83932230 -.00000048  00000+0  00000+0 0  9990
+2 43002  56.8623  56.7912 0007112 331.3281  28.6957  1.86230406 62187
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M7 (C27)  (NORAD 43107, epoch 2026-12-26T13:58:20)
+platform SAT_43107_BEIDOU_3_M7_C27 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M7 (C27)
+1 43107U 18003A   26360.58217882 -.00000061  00000+0  00000+0 0  9991
+2 43107  54.1517 295.5827 0003473  77.6448 282.4091  1.86227863 60938
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M8 (C28)  (NORAD 43108, epoch 2026-12-26T12:34:28)
+platform SAT_43108_BEIDOU_3_M8_C28 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M8 (C28)
+1 43108U 18003B   26360.52394323 -.00000060  00000+0  00000+0 0  9991
+2 43108  54.1447 295.5649 0004062 288.4421  71.5288  1.86230812 60945
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M4 (C22)  (NORAD 43207, epoch 2026-12-26T10:21:25)
+platform SAT_43207_BEIDOU_3_M4_C22 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M4 (C22)
+1 43207U 18018A   26360.43154912 -.00000045  00000+0  00000+0 0  9998
+2 43207  56.8220  56.8259 0004462   4.5664 355.5012  1.86230492 60324
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M3 (C21)  (NORAD 43208, epoch 2026-12-26T11:57:04)
+platform SAT_43208_BEIDOU_3_M3_C21 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M3 (C21)
+1 43208U 18018B   26360.49796678 -.00000045  00000+0  00000+0 0  9996
+2 43208  56.8218  56.8278 0007446 318.3442  41.6625  1.86230748 60325
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M9 (C29)  (NORAD 43245, epoch 2026-12-26T17:12:29)
+platform SAT_43245_BEIDOU_3_M9_C29 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M9 (C29)
+1 43245U 18029A   26360.71700799 -.00000059  00000+0  00000+0 0  9998
+2 43245  54.0157 293.1905 0001002 312.0005  48.0100  1.86227863 59487
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M10 (C30)  (NORAD 43246, epoch 2026-12-26T15:36:35)
+platform SAT_43246_BEIDOU_3_M10_C30 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M10 (C30)
+1 43246U 18029B   26360.65040943 -.00000059  00000+0  00000+0 0  9990
+2 43246  54.0137 293.2197 0004519  17.4038 342.6305  1.86228905 59464
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-2 IGSO-7 (C10)  (NORAD 43539, epoch 2026-12-15T22:36:22)
+platform SAT_43539_BEIDOU_2_IGSO_7_C10 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-2 IGSO-7 (C10)
+1 43539U 18057A   26349.94193024  .00000031  00000+0  00000+0 0  9993
+2 43539  55.2219 161.4834 0108751 235.4397 135.6410  1.00249097 30951
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M5 (C23)  (NORAD 43581, epoch 2026-12-26T20:58:57)
+platform SAT_43581_BEIDOU_3_M5_C23 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M5 (C23)
+1 43581U 18062A   26360.87428220  .00000072  00000+0  00000+0 0  9995
+2 43581  54.0830 175.7518 0002190   6.4345 353.5663  1.86228549 57223
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M6 (C24)  (NORAD 43582, epoch 2026-12-26T17:43:29)
+platform SAT_43582_BEIDOU_3_M6_C24 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M6 (C24)
+1 43582U 18062B   26360.73853198  .00000072  00000+0  00000+0 0  9997
+2 43582  54.0824 175.7457 0008216  52.9752 307.0985  1.86227730 57224
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M12 (C26)  (NORAD 43602, epoch 2026-12-26T16:15:17)
+platform SAT_43602_BEIDOU_3_M12_C26 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M12 (C26)
+1 43602U 18067A   26360.67728683  .00000072  00000+0  00000+0 0  9998
+2 43602  54.1788 174.5116 0009870  47.1198 312.9593  1.86227582 56700
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M11 (C25)  (NORAD 43603, epoch 2026-12-26T19:30:30)
+platform SAT_43603_BEIDOU_3_M11_C25 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M11 (C25)
+1 43603U 18067B   26360.81285634  .00000072  00000+0  00000+0 0  9999
+2 43603  54.1764 174.4702 0006098  43.1060 316.9375  1.86227075 56730
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M13 (C32)  (NORAD 43622, epoch 2026-12-26T18:23:07)
+platform SAT_43622_BEIDOU_3_M13_C32 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M13 (C32)
+1 43622U 18072A   26360.76605747 -.00000048  00000+0  00000+0 0  9995
+2 43622  56.7959  56.3215 0006828 302.7993  57.1981  1.86230606 56249
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M14 (C33)  (NORAD 43623, epoch 2026-12-26T15:09:18)
+platform SAT_43623_BEIDOU_3_M14_C33 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M14 (C33)
+1 43623U 18072B   26360.63146646 -.00000047  00000+0  00000+0 0  9999
+2 43623  56.7977  56.3204 0004030 329.7427  30.2974  1.86230630 56232
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M16 (C35)  (NORAD 43647, epoch 2026-12-26T18:48:34)
+platform SAT_43647_BEIDOU_3_M16_C35 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M16 (C35)
+1 43647U 18078A   26360.78373220 -.00000060  00000+0  00000+0 0  9992
+2 43647  53.9111 293.2089 0007908  30.7985 329.2669  1.86232189 55743
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M15 (C34)  (NORAD 43648, epoch 2026-12-24T05:34:31)
+platform SAT_43648_BEIDOU_3_M15_C34 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M15 (C34)
+1 43648U 18078B   26358.23230407 -.00000050  00000+0  00000+0 0  9998
+2 43648  53.9094 293.2987 0004548  31.2098 328.8284  1.86227100 55711
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 G1 (C04)  (NORAD 43683, epoch 2026-12-26T22:47:53)
+platform SAT_43683_BEIDOU_3_G1_C04 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 G1 (C04)
+1 43683U 18085A   26360.94992627 -.00000108  00000+0  00000+0 0  9999
+2 43683   2.8805  92.1531 0002460  12.0174 133.3271  1.00270847 29995
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M17 (C36)  (NORAD 43706, epoch 2026-12-26T15:20:19)
+platform SAT_43706_BEIDOU_3_M17_C36 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M17 (C36)
+1 43706U 18093A   26360.63910933  .00000072  00000+0  00000+0 0  9999
+2 43706  54.1668 175.7662 0005952 315.4008 110.3242  1.86228206 55129
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M18 (C37)  (NORAD 43707, epoch 2026-12-26T22:38:12)
+platform SAT_43707_BEIDOU_3_M18_C37 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M18 (C37)
+1 43707U 18093B   26360.94319730  .00000073  00000+0  00000+0 0  9993
+2 43707  54.1673 175.7484 0006448   3.3143 356.6878  1.86226506 55123
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 IGSO-1 (C06)  (NORAD 44204, epoch 2026-12-26T19:15:04)
+platform SAT_44204_BEIDOU_3_IGSO_1_C06 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 IGSO-1 (C06)
+1 44204U 19023A   26360.80213124 -.00000207  00000+0  00000+0 0  9995
+2 44204  58.9586  35.6738 0030446 237.4736 230.0915  1.00284824  9141
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 IGSO-2 (C07)  (NORAD 44337, epoch 2026-12-25T20:35:19)
+platform SAT_44337_BEIDOU_3_IGSO_2_C07 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 IGSO-2 (C07)
+1 44337U 19035A   26359.85786613 -.00000099  00000+0  00000+0 0  9995
+2 44337  55.2661 157.1718 0042067 211.0936 151.4868  1.00288069 27599
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M24 (C40)  (NORAD 44542, epoch 2026-12-26T11:20:04)
+platform SAT_44542_BEIDOU_3_M24_C40 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M24 (C40)
+1 44542U 19061A   26360.47227281  .00000073  00000+0  00000+0 0  9994
+2 44542  54.3936 176.2424 0010213  33.3997 326.6653  1.86229063 49379
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M23 (C39)  (NORAD 44543, epoch 2026-12-26T15:20:48)
+platform SAT_44543_BEIDOU_3_M23_C39 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M23 (C39)
+1 44543U 19061B   26360.63945102  .00000073  00000+0  00000+0 0  9992
+2 44543  54.3921 176.2047 0006483  31.8930 350.6248  1.86227394 49382
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 IGSO-3 (C08)  (NORAD 44709, epoch 2026-12-26T04:17:55)
+platform SAT_44709_BEIDOU_3_IGSO_3_C08 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 IGSO-3 (C08)
+1 44709U 19073A   26360.17911690 -.00000195  00000+0  00000+0 0  9999
+2 44709  54.4762 278.8046 0041639 200.2173 159.6673  1.00283945 26385
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M22 (C31)  (NORAD 44793, epoch 2026-12-26T07:32:57)
+platform SAT_44793_BEIDOU_3_M22_C31 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M22 (C31)
+1 44793U 19078A   26360.31455797 -.00000057  00000+0  00000+0 0  9991
+2 44793  53.7578 293.0443 0006589  36.6143 323.4491  1.86226948 48228
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M21 (C38)  (NORAD 44794, epoch 2026-12-26T10:53:40)
+platform SAT_44794_BEIDOU_3_M21_C38 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M21 (C38)
+1 44794U 19078B   26360.45393911 -.00000057  00000+0  00000+0 0  9996
+2 44794  53.7306 292.9962 0004542  27.2238 332.8189  1.86227449 48236
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M19 (C41)  (NORAD 44864, epoch 2026-12-26T20:18:25)
+platform SAT_44864_BEIDOU_3_M19_C41 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M19 (C41)
+1 44864U 19090A   26360.84612847 -.00000048  00000+0  00000+0 0  9993
+2 44864  56.7306  56.4390 0019092 290.2739 171.3419  1.86230967 47824
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M20 (C42)  (NORAD 44865, epoch 2026-12-26T16:10:27)
+platform SAT_44865_BEIDOU_3_M20_C42 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M20 (C42)
+1 44865U 19090B   26360.67392786 -.00000047  00000+0  00000+0 0  9991
+2 44865  56.7321  56.4796 0016031 302.0249 133.7090  1.86230866 47803
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 G2 (C02)  (NORAD 45344, epoch 2026-12-26T23:53:39)
+platform SAT_45344_BEIDOU_3_G2_C02 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 G2 (C02)
+1 45344U 20017A   26360.99559606 -.00000139  00000+0  00000+0 0  9998
+2 45344   2.8052  49.9523 0002797 225.8037 258.1889  1.00271408 25194
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 G3 (C03)  (NORAD 45807, epoch 2026-12-26T22:33:47)
+platform SAT_45807_BEIDOU_3_G3_C03 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 G3 (C03)
+1 45807U 20040A   26360.94013287 -.00000353  00000+0  00000+0 0  9991
+2 45807   2.9193  67.2374 0005238 280.4982 196.7081  1.00271617 24003
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 G4 (C01)  (NORAD 56564, epoch 2026-12-26T22:42:09)
+platform SAT_56564_BEIDOU_3_G4_C01 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 G4 (C01)
+1 56564U 23066A   26360.94593958 -.00000279  00000+0  00000+0 0  9999
+2 56564   0.5201  26.8852 0004392 215.7607 333.4055  1.00271378 13324
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M28 (C14)  (NORAD 58654, epoch 2026-12-26T12:43:37)
+platform SAT_58654_BEIDOU_3_M28_C14 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M28 (C14)
+1 58654U 23207A   26360.53028987 -.00000048  00000+0  00000+0 0  9992
+2 58654  55.9267  55.8302 0003431 283.6394  76.3851  1.86229401 20424
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M26 (C12)  (NORAD 58655, epoch 2026-12-26T20:45:23)
+platform SAT_58655_BEIDOU_3_M26_C12 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M26 (C12)
+1 58655U 23207B   26360.86485200 -.00000051  00000+0  00000+0 0  9998
+2 58655  55.9291  55.8057 0004762 271.0791  88.9285  1.86229215 20411
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M25 (C11)  (NORAD 61186, epoch 2026-12-26T22:31:55)
+platform SAT_61186_BEIDOU_3_M25_C11 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M25 (C11)
+1 61186U 24168B   26360.93883681 -.00000063  00000+0  00000+0 0  9994
+2 61186  54.2966 295.5192 0004911 313.6637 214.2551  1.86229749 15377
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# BEIDOU-3 M27 (C13)  (NORAD 61187, epoch 2026-12-25T17:03:58)
+platform SAT_61187_BEIDOU_3_M27_C13 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 BEIDOU-3 M27 (C13)
+1 61187U 24168C   26359.71109729 -.00000056  00000+0  00000+0 0  9995
+2 61187  54.2932 295.5445 0002524   2.2833 197.6159  1.86229895 12826
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

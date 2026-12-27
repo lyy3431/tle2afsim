@@ -1,0 +1,14 @@
+# 由 gen_tle_to_afsim.py 自动生成
+# 运行: mission.exe mission.txt
+
+file_path .
+log_file output/mission.log
+
+include_once platforms/sat_tle_base.txt
+include_once platforms/sats.txt
+include_once verify.txt
+
+# 仿真起始历元（TLE 历元附近，SGP4 外推才有意义）
+start_date dec 26 2026
+start_time 20:55:04.98
+end_time 1 hr

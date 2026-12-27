@@ -1,0 +1,8 @@
+2026-12-27 11:11:37 version wsf 2.9.0
+2026-12-27 11:11:37 file mission.txt
+2026-12-27 11:11:37 file platforms/sat_tle_base.txt
+2026-12-27 11:11:37 file platforms/sats.txt
+2026-12-27 11:11:37 file verify.txt
+2026-12-27 11:11:37 AER output file: output/mission.aer
+2026-12-27 11:11:37 start 1
+2026-12-27 11:11:46 complete 7200.001 8.738 7.953

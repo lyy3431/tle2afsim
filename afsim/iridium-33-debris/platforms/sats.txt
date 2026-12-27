@@ -1,0 +1,1530 @@
+# 由 gen_tle_to_afsim.py 自动生成，请勿手工修改
+# 共 109 颗卫星
+# TLE 历元范围: 2026-11-28T11:27:08 ~ 2026-12-26T22:13:07 (UTC)
+
+# IRIDIUM 33  (NORAD 24946, epoch 2026-12-26T17:23:03)
+platform SAT_24946_IRIDIUM_33 TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33
+1 24946U 97051C   26360.72434783  .00000134  00000+0  39776-4 0  9995
+2 24946  86.3868 269.1146 0009741  63.2295 296.9896 14.35209810532702
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33773, epoch 2026-12-26T10:44:48)
+platform SAT_33773_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33773U 97051L   26360.44778076  .00000381  00000+0  10573-3 0  9995
+2 33773  86.4002 260.0179 0010944 350.7477   9.3521 14.43886994938119
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33775, epoch 2026-12-26T11:16:48)
+platform SAT_33775_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33775U 97051N   26360.47000325  .00000423  00000+0  12195-3 0  9994
+2 33775  86.3622 247.7158 0012536   0.2138 121.0269 14.42334787935987
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33776, epoch 2026-12-26T05:30:17)
+platform SAT_33776_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33776U 97051P   26360.22936804  .00000292  00000+0  88448-4 0  9997
+2 33776  86.4037 281.7500 0015984  40.4278 114.0031 14.38723550935231
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33777, epoch 2026-12-26T21:53:27)
+platform SAT_33777_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33777U 97051Q   26360.91212801  .00001613  00000+0  34775-3 0  9999
+2 33777  86.3777 229.9323 0009212  58.4004 301.8102 14.57831759940549
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33850, epoch 2026-12-26T21:34:06)
+platform SAT_33850_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33850U 97051T   26360.89868200  .00000614  00000+0  17740-3 0  9991
+2 33850  86.3405 227.0026 0011933   4.4546   6.6208 14.43025088936191
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33853, epoch 2026-12-26T11:47:53)
+platform SAT_33853_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33853U 97051W   26360.49158674  .00000886  00000+0  48300-3 0  9994
+2 33853  85.9996 183.5720 0211752 153.9402 237.0646 14.00254336906447
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33860, epoch 2026-12-26T20:39:55)
+platform SAT_33860_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33860U 97051AD  26360.86105924  .00002096  00000+0  32996-3 0  9992
+2 33860  86.3813 218.6698 0010037 105.1788 265.5582 14.72004982942928
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33862, epoch 2026-12-26T21:59:44)
+platform SAT_33862_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33862U 97051AF  26360.91648192  .00002982  00000+0  43241-3 0  9998
+2 33862  86.4070 229.3850 0047443 189.9144 180.9587 14.74935610944056
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33866, epoch 2026-12-26T13:49:42)
+platform SAT_33866_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33866U 97051AK  26360.57619144  .00000674  00000+0  25110-3 0  9990
+2 33866  86.3023 292.5302 0114637  23.2079 151.3748 14.27006247922104
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33870, epoch 2026-12-26T16:57:48)
+platform SAT_33870_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33870U 97051AP  26360.70680839  .00000860  00000+0  22858-3 0  9992
+2 33870  86.3736 255.5836 0021136   7.6062  20.9781 14.47357436936160
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33881, epoch 2026-12-26T06:28:10)
+platform SAT_33881_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33881U 97051BA  26360.26956558  .00002053  00000+0  37714-3 0  9992
+2 33881  86.3844 300.9073 0056209 330.8276 191.0476 14.64193269930286
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33884, epoch 2026-12-26T07:10:37)
+platform SAT_33884_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33884U 97051BD  26360.29904255  .00003452  00000+0  39465-3 0  9994
+2 33884  86.3652 197.4988 0013270  63.6251 111.4592 14.85677045944557
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33886, epoch 2026-12-26T17:41:32)
+platform SAT_33886_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33886U 97051BF  26360.73718626  .00000250  00000+0  78584-4 0  9999
+2 33886  86.3826 267.6567 0016079  86.1728 302.4297 14.36385382934924
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33887, epoch 2026-12-26T20:58:24)
+platform SAT_33887_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33887U 97051BG  26360.87388983  .00000165  00000+0  48600-4 0  9995
+2 33887  86.3051 200.0027 0008259  81.9585 341.5770 14.37497419936111
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33953, epoch 2026-12-26T03:34:12)
+platform SAT_33953_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33953U 97051BN  26360.14875546  .00001543  00000+0  33032-3 0  9998
+2 33953  86.3837 249.1189 0014566 267.8113 244.9037 14.58085280938138
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33960, epoch 2026-12-26T13:53:23)
+platform SAT_33960_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33960U 97051BV  26360.57874971  .00011318  00000+0  92497-3 0  9995
+2 33960  86.2545 108.6986 0002692 195.4846 176.9410 14.99274108945211
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 33966, epoch 2026-12-26T15:58:12)
+platform SAT_33966_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 33966U 97051CB  26360.66542468  .00000657  00000+0  16152-3 0  9992
+2 33966  86.3912 243.2175 0008581  28.1045   0.1269 14.50827400939341
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34071, epoch 2026-12-26T20:35:15)
+platform SAT_34071_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34071U 97051CE  26360.85781462  .00000811  00000+0  20059-3 0  9993
+2 34071  86.3449 212.8147 0005654 287.5104  72.5483 14.50882140938296
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34077, epoch 2026-12-26T03:30:00)
+platform SAT_34077_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34077U 97051CL  26360.14583961  .00002452  00000+0  40469-3 0  9995
+2 34077  86.3832 243.9789 0009180 151.9500   7.1909 14.70028386938830
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34079, epoch 2026-12-26T20:15:32)
+platform SAT_34079_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34079U 97051CN  26360.84412102  .00006974  00000+0  65224-3 0  9991
+2 34079  86.3738 194.5691 0007723  72.0234 351.6518 14.93950311946208
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34088, epoch 2026-12-26T20:37:17)
+platform SAT_34088_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34088U 97051CX  26360.85923182  .00020740  00000+0  10295-2 0  9991
+2 34088  86.3634 212.5537 0001604 303.5317  68.5965 15.17585861944411
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34091, epoch 2026-12-26T16:55:01)
+platform SAT_34091_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34091U 97051DA  26360.70488014  .00031417  00000+0  19025-2 0  9992
+2 34091  86.3374 249.6508 0027906  18.5030 341.7215 15.10130417935301
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34097, epoch 2026-12-26T12:20:16)
+platform SAT_34097_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34097U 97051DG  26360.51407855  .00001278  00000+0  41081-3 0  9991
+2 34097  86.2000 193.8704 0078527 201.8899 157.8939 14.36902083925553
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34145, epoch 2026-12-26T10:14:41)
+platform SAT_34145_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34145U 97051DY  26360.42686347  .00001126  00000+0  31637-3 0  9998
+2 34145  86.2131 163.5725 0049479 283.7698  75.7999 14.44397219931019
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34146, epoch 2026-12-26T12:13:31)
+platform SAT_34146_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34146U 97051DZ  26360.50939384  .00001094  00000+0  27027-3 0  9992
+2 34146  86.2838 182.2087 0026941  44.2534 343.8822 14.50963320935962
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34159, epoch 2026-12-26T15:50:07)
+platform SAT_34159_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34159U 97051EN  26360.65981421  .00000429  00000+0  13139-3 0  9991
+2 34159  86.3501 246.5727 0029159 120.3321 240.0768 14.39230682934087
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34350, epoch 2026-12-26T07:49:27)
+platform SAT_34350_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34350U 97051ES  26360.32601490  .00000446  00000+0  11883-3 0  9996
+2 34350  86.3280 198.4296 0019864 326.8379 206.0455 14.46169440937638
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34366, epoch 2026-12-26T15:14:08)
+platform SAT_34366_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34366U 97051FJ  26360.63482170  .00001347  00000+0  29512-3 0  9998
+2 34366  86.3673 244.0357 0018155 306.9988  80.5016 14.56887920936946
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34375, epoch 2026-12-26T20:23:57)
+platform SAT_34375_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34375U 97051FT  26360.84997119  .00000415  00000+0  18232-3 0  9997
+2 34375  86.4283  29.7042 0101175   3.0570 172.5153 14.18568335920851
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34376, epoch 2026-12-26T19:36:16)
+platform SAT_34376_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34376U 97051FU  26360.81685473  .00002826  00000+0  48469-3 0  9995
+2 34376  86.2952 195.1289 0022628 318.5578  41.3919 14.68249253935603
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34486, epoch 2026-12-26T19:41:09)
+platform SAT_34486_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34486U 97051GB  26360.82025083  .00020749  00000+0  95828-3 0  9998
+2 34486  86.3757 193.2755 0003108 137.6621 234.8326 15.20088621946991
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34487, epoch 2026-12-26T19:49:03)
+platform SAT_34487_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34487U 97051GC  26360.82572994  .00000251  00000+0  67757-4 0  9994
+2 34487  86.3435 209.1164 0029437 319.4320  54.5350 14.43645965937173
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34492, epoch 2026-12-26T11:42:23)
+platform SAT_34492_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34492U 97051GH  26360.48776723  .00005164  00000+0  16370-2 0  9999
+2 34492  86.4740 180.7334 0169977  94.1473 297.1072 14.31910562904683
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34497, epoch 2026-12-26T11:19:35)
+platform SAT_34497_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34497U 97051GN  26360.47194059  .00000443  00000+0  16419-3 0  9999
+2 34497  86.2766 250.4555 0077490 196.0933 339.0398 14.28455083922882
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34508, epoch 2026-12-26T18:26:32)
+platform SAT_34508_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34508U 97051GZ  26360.76842739  .00001428  00000+0  43211-3 0  9993
+2 34508  86.3700 301.6134 0064537   8.5191 351.7087 14.40483912927626
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34521, epoch 2026-12-26T14:00:27)
+platform SAT_34521_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34521U 97051HN  26360.58365013  .00002275  00000+0  40109-3 0  9997
+2 34521  86.3774 223.1276 0004423  55.1714 304.9916 14.67106140940219
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34525, epoch 2026-12-26T10:48:41)
+platform SAT_34525_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34525U 97051HS  26360.45047477  .00000463  00000+0  13065-3 0  9996
+2 34525  86.3720 245.0836 0002715 294.3081 240.8714 14.43656807935509
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34529, epoch 2026-12-26T14:37:35)
+platform SAT_34529_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34529U 97051HW  26360.60943425  .00000186  00000+0  51555-4 0  9994
+2 34529  86.3632 233.8376 0006401  50.9454 309.2314 14.40991325935976
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34538, epoch 2026-12-26T13:05:33)
+platform SAT_34538_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34538U 97051JF  26360.54552956  .00000776  00000+0  21860-3 0  9992
+2 34538  86.2763 199.3884 0035929 147.7352 242.2531 14.44212354932212
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34540, epoch 2026-12-26T19:51:38)
+platform SAT_34540_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34540U 97051JH  26360.82752797  .00004173  00000+0  52511-3 0  9993
+2 34540  86.3095 133.3222 0012550 285.2649 230.9678 14.81774435946248
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34648, epoch 2026-12-26T14:55:09)
+platform SAT_34648_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34648U 97051JZ  26360.62164342  .00001211  00000+0  52816-3 0  9991
+2 34648  86.3960 128.5145 0169625 183.4529 176.5503 14.15783356903165
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34651, epoch 2026-12-26T21:52:49)
+platform SAT_34651_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34651U 97051KC  26360.91168058  .00001923  00000+0  67375-3 0  9991
+2 34651  86.2836 338.4958 0133414  61.1680 300.2830 14.29696938913086
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34652, epoch 2026-12-26T19:11:16)
+platform SAT_34652_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34652U 97051KD  26360.79949284  .00001471  00000+0  27100-3 0  9996
+2 34652  86.3325 170.8688 0029001  80.7306 343.4935 14.64610994940281
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34690, epoch 2026-12-26T09:54:41)
+platform SAT_34690_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34690U 97051KM  26360.41298453  .00001223  00000+0  26737-3 0  9992
+2 34690  86.3768 232.1495 0007558 158.5800  16.7266 14.56987550936040
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34696, epoch 2026-12-26T20:40:01)
+platform SAT_34696_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34696U 97051KT  26360.86112447  .00015380  00000+0  16572-2 0  9999
+2 34696  86.1779 207.5178 0045768 289.4931 129.4900 14.87569319922702
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34765, epoch 2026-12-26T22:13:07)
+platform SAT_34765_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34765U 97051LJ  26360.92578049  .00000511  00000+0  15183-3 0  9995
+2 34765  86.3385 229.9235 0017778  52.4152 319.0125 14.41260917930740
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34833, epoch 2026-12-26T16:01:05)
+platform SAT_34833_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34833U 97051MH  26360.66742524  .00001011  00000+0  23321-3 0  9992
+2 34833  86.3918 247.3914 0017084 264.2898 125.2316 14.54268019932191
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34870, epoch 2026-12-26T15:59:13)
+platform SAT_34870_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34870U 97051MQ  26360.66612764  .00003874  00000+0  47931-3 0  9997
+2 34870  86.3110 139.6426 0014325 308.5674  61.9999 14.82439664945156
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34896, epoch 2026-12-26T17:04:13)
+platform SAT_34896_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34896U 97051MY  26360.71127075  .00001655  00000+0  27618-3 0  9992
+2 34896  86.3307 156.3365 0024968 359.5457  12.6050 14.69142669931796
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34926, epoch 2026-12-26T20:10:33)
+platform SAT_34926_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34926U 97051NF  26360.84066181  .00008593  00000+0  14937-2 0  9997
+2 34926  86.1334 190.4756 0065497  89.2328 333.8868 14.66613172919944
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 34985, epoch 2026-12-26T04:10:39)
+platform SAT_34985_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 34985U 97051NR  26360.17407395  .00000740  00000+0  21333-3 0  9999
+2 34985  86.3686 255.2526 0023099  55.3363  97.8374 14.43250193926314
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35051, epoch 2026-12-26T21:18:49)
+platform SAT_35051_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35051U 97051NX  26360.88807459  .00000789  00000+0  20303-3 0  9996
+2 35051  86.3242 203.3898 0006225 264.4621  95.5873 14.48984866924846
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35052, epoch 2026-12-26T21:51:53)
+platform SAT_35052_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35052U 97051NY  26360.91103763  .00000225  00000+0  66594-4 0  9996
+2 35052  86.3306 217.8699 0009451 281.0295  78.9840 14.38864362927279
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35297, epoch 2026-12-26T00:14:03)
+platform SAT_35297_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35297U 97051PM  26360.00976719  .00000809  00000+0  21921-3 0  9998
+2 35297  86.3856 261.1247 0015266 334.8459  25.1998 14.46457555758924
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35299, epoch 2026-12-24T15:00:16)
+platform SAT_35299_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35299U 97051PP  26358.62518565  .00000881  00000+0  25234-3 0  9997
+2 35299  86.2869 228.7107 0052381 298.0881  90.7420 14.43175370917634
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35480, epoch 2026-12-25T21:14:49)
+platform SAT_35480_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35480U 97051QA  26359.88529255  .00000766  00000+0  18771-3 0  9996
+2 35480  86.3560 220.7372 0011626 284.2407  75.7506 14.51196716925137
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35484, epoch 2026-12-26T17:45:11)
+platform SAT_35484_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35484U 97051QE  26360.73972208  .00072867  00000+0  17060-2 0  9996
+2 35484  86.3366 169.6129 0002438 138.5415 221.6025 15.41838287677629
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35488, epoch 2026-12-26T15:07:12)
+platform SAT_35488_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35488U 97051QJ  26360.63001019  .00004987  00000+0  51454-3 0  9996
+2 35488  86.3247 125.2134 0024536 133.6115 226.7153 14.89770150938961
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35616, epoch 2026-12-25T18:07:45)
+platform SAT_35616_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35616U 97051QN  26359.75538380  .00006455  00000+0  65712-3 0  9990
+2 35616  86.3528 171.8303 0006548 291.8042  68.2488 14.90575726931912
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35618, epoch 2026-12-26T19:26:45)
+platform SAT_35618_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35618U 97051QQ  26360.81025013  .00000661  00000+0  15282-3 0  9995
+2 35618  86.3416 187.5750 0027750 180.2303 179.8895 14.53461870708982
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35620, epoch 2026-12-26T14:02:28)
+platform SAT_35620_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35620U 97051QS  26360.58504659  .00005522  00000+0  14209-2 0  9998
+2 35620  86.3813  56.6420 0126379  92.3116 269.2562 14.45254694654258
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35625, epoch 2026-12-26T08:45:49)
+platform SAT_35625_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35625U 97051QX  26360.36515167  .00001508  00000+0  51338-3 0  9990
+2 35625  86.1899 216.4451 0104107  54.2022  68.6639 14.32866021714581
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35628, epoch 2026-12-26T20:47:58)
+platform SAT_35628_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35628U 97051RA  26360.86664756  .00002609  00000+0  40952-3 0  9990
+2 35628  86.3558 199.2309 0012743  98.6145 261.6516 14.72214719920178
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35631, epoch 2026-12-26T13:30:45)
+platform SAT_35631_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35631U 97051RD  26360.56303149  .00000609  00000+0  15813-3 0  9993
+2 35631  86.3664 217.7385 0015084 301.2231  86.7392 14.48085452926784
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35680, epoch 2026-12-23T21:22:20)
+platform SAT_35680_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35680U 97051RJ  26357.89051365  .00002482  00000+0  95936-3 0  9994
+2 35680  86.1030 214.4651 0144180 160.9877 213.1131 14.24202904660508
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35744, epoch 2026-12-26T03:52:46)
+platform SAT_35744_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35744U 97051RX  26360.16164443  .00002572  00000+0  37760-3 0  9992
+2 35744  86.3299 153.8622 0019248 331.3984  28.6176 14.75028046929034
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35797, epoch 2026-12-26T16:26:33)
+platform SAT_35797_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35797U 97051SF  26360.68510493  .00005737  00000+0  56592-3 0  9997
+2 35797  86.3349 154.4637 0008817 260.1385  99.8847 14.91799968929755
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35806, epoch 2026-12-26T07:59:32)
+platform SAT_35806_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35806U 97051SQ  26360.33301104  .00001844  00000+0  37570-3 0  9997
+2 35806  86.3427 213.4084 0011690 220.8914 139.1420 14.60485717918459
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35809, epoch 2026-12-26T17:53:47)
+platform SAT_35809_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35809U 97051ST  26360.74569052  .00004122  00000+0  51229-3 0  9992
+2 35809  86.3275 161.7256 0011695   9.1152 351.0280 14.82300605924111
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35846, epoch 2026-12-25T16:29:02)
+platform SAT_35846_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35846U 97051SW  26359.68683809  .00000582  00000+0  16333-3 0  9994
+2 35846  86.3736 257.3800 0018615  10.2507 349.9070 14.44293496767820
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35848, epoch 2026-12-25T08:01:33)
+platform SAT_35848_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35848U 97051SY  26359.33441019  .00005129  00000+0  58079-3 0  9998
+2 35848  86.3873 205.0805 0006415 334.4969  25.5938 14.86221538722866
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35850, epoch 2026-12-26T17:33:54)
+platform SAT_35850_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35850U 97051TA  26360.73187882  .00004436  00000+0  50227-3 0  9999
+2 35850  86.3489 170.6642 0007699 320.1042  39.9616 14.86191643769740
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35915, epoch 2026-12-25T17:46:42)
+platform SAT_35915_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35915U 97051TY  26359.74077408  .00006259  00000+0  65580-3 0  9995
+2 35915  86.3421 168.8538 0008867 315.7025  44.3491 14.89400628136984
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35918, epoch 2026-12-26T12:54:08)
+platform SAT_35918_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35918U 97051UB  26360.53759439  .00001532  00000+0  35978-3 0  9995
+2 35918  86.4001 272.8623 0025930 344.3833 136.9883 14.53664427907066
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 35929, epoch 2026-12-25T15:28:32)
+platform SAT_35929_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 35929U 97051UN  26359.64481909  .00063898  00000+0  16510-2 0  9994
+2 35929  86.3336 129.2293 0005356  25.2665 334.8849 15.38860920935156
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36011, epoch 2026-12-24T23:21:40)
+platform SAT_36011_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36011U 97051US  26358.97338259  .00000631  00000+0  18480-3 0  9996
+2 36011  86.3401 233.2531 0020158  59.1047   4.5762 14.42268511699761
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36012, epoch 2026-12-26T09:36:27)
+platform SAT_36012_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36012U 97051UT  26360.40031795  .00005266  00000+0  17802-2 0  9998
+2 36012  86.4405 154.3152 0221988 131.0705 230.9901 14.23710713708636
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36028, epoch 2026-12-26T15:21:35)
+platform SAT_36028_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36028U 97051VK  26360.63998859  .00015287  00000+0  84491-3 0  9996
+2 36028  86.3034 125.5544 0012244 118.3147 241.9330 15.13727389928231
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36080, epoch 2026-12-25T07:08:56)
+platform SAT_36080_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36080U 97051VM  26359.29788159  .00000739  00000+0  19407-3 0  9995
+2 36080  86.3191 203.2985 0016668 354.8169   5.2859 14.47843481528759
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36083, epoch 2026-12-26T21:07:45)
+platform SAT_36083_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36083U 97051VQ  26360.88038665  .00000589  00000+0  16470-3 0  9995
+2 36083  86.3425 230.7544 0027796  53.4319 306.9434 14.44291806909209
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36390, epoch 2026-12-26T14:56:39)
+platform SAT_36390_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36390U 97051VU  26360.62268315  .00003475  00000+0  47965-3 0  9995
+2 36390  86.2878 125.1323 0028145 292.0218  67.8012 14.77613143718505
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36483, epoch 2026-12-25T23:06:08)
+platform SAT_36483_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36483U 97051VZ  26359.96259623  .00000639  00000+0  17058-3 0  9994
+2 36483  86.3784 250.4276 0008196 325.1360  34.9305 14.46913412706138
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36490, epoch 2026-12-26T12:44:02)
+platform SAT_36490_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36490U 97051WG  26360.53058503  .00004180  00000+0  50134-3 0  9998
+2 36490  86.3623 198.3532 0002633 129.3856 230.7601 14.83829978920897
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36493, epoch 2026-12-26T21:11:22)
+platform SAT_36493_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36493U 97051WK  26360.88289525  .00002307  00000+0  38661-3 0  9999
+2 36493  86.3560 202.5610 0011430 119.8667 240.3686 14.69324320800795
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 36497, epoch 2026-12-19T12:42:08)
+platform SAT_36497_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 36497U 97051WP  26353.52926381  .00002826  00000+0  47833-3 0  9991
+2 36497  86.1513  79.4656 0042371 288.0219  71.6380 14.68402986710998
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 37136, epoch 2026-12-18T06:14:10)
+platform SAT_37136_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 37136U 97051XG  26352.25984177  .00000772  00000+0  29086-3 0  9996
+2 37136  86.1729 174.5188 0074443 233.9138 125.5146 14.28686799697871
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 37548, epoch 2026-12-21T22:50:30)
+platform SAT_37548_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 37548U 97051XH  26355.95174602  .00001133  00000+0  26586-3 0  9991
+2 37548  86.3504 240.1714 0024990  20.2140 340.0050 14.53481207709640
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 37550, epoch 2026-12-25T07:39:43)
+platform SAT_37550_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 37550U 97051XK  26359.31925592  .00002673  00000+0  42516-3 0  9991
+2 37550  86.3758 215.7921 0000879 250.6084 109.5038 14.71716407918793
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 37562, epoch 2026-12-26T22:07:09)
+platform SAT_37562_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 37562U 97051XX  26360.92163661  .00001691  00000+0  35137-3 0  9994
+2 37562  86.3728 237.7886 0021697 263.5085 108.9451 14.59419191918543
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 37565, epoch 2026-12-26T20:12:15)
+platform SAT_37565_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 37565U 97051YA  26360.84185129  .00000739  00000+0  17470-3 0  9993
+2 37565  86.3491 204.2214 0010703 246.5863 113.4218 14.52850411713393
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 38017, epoch 2026-12-24T23:20:44)
+platform SAT_38017_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 38017U 97051YD  26358.97274161  .00013390  00000+0  27922-2 0  9991
+2 38017  86.3333   0.7276 0066679 280.9831  78.3882 14.58456474668828
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 38022, epoch 2026-12-26T20:32:20)
+platform SAT_38022_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 38022U 97051YJ  26360.85579067  .00001232  00000+0  35493-3 0  9995
+2 38022  86.2680 210.0444 0041677 235.2043 124.5233 14.43475801746594
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 38028, epoch 2026-12-24T07:07:51)
+platform SAT_38028_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 38028U 97051YQ  26358.29712479  .00000473  00000+0  12402-3 0  9993
+2 38028  86.3266 196.4608 0026413 314.0340  45.8686 14.47050176709399
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 38228, epoch 2026-12-26T10:32:31)
+platform SAT_38228_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 38228U 97051ZC  26360.43925304  .00000463  00000+0  17530-3 0  9993
+2 38228  86.2928 247.3793 0065436  51.3458 123.4806 14.27791819901840
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 38241, epoch 2026-12-26T19:22:18)
+platform SAT_38241_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 38241U 97051ZR  26360.80715310  .00001071  00000+0  23508-3 0  9991
+2 38241  86.3232 183.0975 0002657 175.0903 185.0332 14.56723499657169
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 38474, epoch 2026-12-26T20:16:43)
+platform SAT_38474_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 38474U 97051AAB 26360.84494472  .00000859  00000+0  20657-3 0  9991
+2 38474  86.3431 204.6424 0023300 255.6700 104.1919 14.52076391708174
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 38477, epoch 2026-12-19T04:54:42)
+platform SAT_38477_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 38477U 97051AAE 26353.20465880  .00001799  00000+0  13522-2 0  9993
+2 38477  86.4082 327.9072 0392162 238.9627 117.2477 13.63220202597347
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 39777, epoch 2026-12-25T10:10:16)
+platform SAT_39777_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 39777U 97051AAJ 26359.42379778  .00006718  00000+0  12683-2 0  9990
+2 39777  85.9559 350.3306 0056452 347.1021  12.8742 14.63299014656983
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 39778, epoch 2026-12-26T09:45:38)
+platform SAT_39778_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 39778U 97051AAK 26360.40670131  .00001400  00000+0  30916-3 0  9991
+2 39778  86.3764 238.4621 0006118 173.6446 186.4841 14.56635796662012
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 39781, epoch 2026-12-25T13:58:49)
+platform SAT_39781_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 39781U 97051AAN 26359.58251667  .00002363  00000+0  82232-3 0  9998
+2 39781  86.3715 101.5598 0176932 144.7509 229.9799 14.26596933134864
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 40996, epoch 2026-12-16T06:26:30)
+platform SAT_40996_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 40996U 97051ABJ 26350.26840679  .00068131  00000+0  20672-2 0  9995
+2 40996  86.3422 184.5406 0005161  52.7986 307.3735 15.33825343680608
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 40998, epoch 2026-12-25T00:03:02)
+platform SAT_40998_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 40998U 97051ABL 26359.00210826  .00000677  00000+0  18399-3 0  9998
+2 40998  86.3818 252.3411 0005459 269.2586 147.7434 14.46140801121323
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 46435, epoch 2026-12-22T20:46:27)
+platform SAT_46435_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 46435U 97051ABN 26356.86559872  .00005988  00000+0  13857-2 0  9991
+2 46435  86.2638  30.5422 0201871 120.8118  52.1672 14.43168014133106
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 46734, epoch 2026-12-22T20:13:54)
+platform SAT_46734_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 46734U 97051ABR 26356.84298666  .00001088  00000+0  31098-3 0  9997
+2 46734  86.2640 197.8907 0038090 171.1769 202.4330 14.43826965684207
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 46965, epoch 2026-12-26T05:54:14)
+platform SAT_46965_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 46965U 97051ABX 26360.24599552  .00001194  00000+0  23109-3 0  9992
+2 46965  86.3363 172.5430 0020414 114.1705  60.4878 14.62374352677968
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 46972, epoch 2026-12-13T00:36:52)
+platform SAT_46972_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 46972U 97051ACE 26347.02560568  .00001187  00000+0  28906-3 0  9998
+2 46972  86.3868 241.9540 0008408 335.7793  87.9926 14.51954036668718
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 46974, epoch 2026-12-25T13:31:06)
+platform SAT_46974_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 46974U 97051ACG 26359.56327407  .00005242  00000+0  12632-2 0  9999
+2 46974  86.2970 299.3229 0087638   8.8081 351.4636 14.50743419629763
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+
+# IRIDIUM 33 DEB  (NORAD 46979, epoch 2026-11-28T11:27:08)
+platform SAT_46979_IRIDIUM_33_DEB TLE_SAT
+   add mover WSF_NORAD_SPACE_MOVER
+      update_interval 10 sec
+      orbital_state
+         orbit
+0 IRIDIUM 33 DEB
+1 46979U 97051ACM 26332.47718744  .00979750  00000+0  85666-2 0  9994
+2 46979  86.2980 238.9916 0017875  91.4003 268.9313 15.66287608407319
+         end_orbit
+      end_orbital_state
+   end_mover
+end_platform
+

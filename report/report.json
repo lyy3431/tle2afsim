@@ -1,0 +1,904 @@
+{
+  "generated_at": "2026-12-27T13:36:59",
+  "groups": 47,
+  "verified": 47,
+  "failed": 0,
+  "skipped": 0,
+  "total_sats": 33811,
+  "elapsed_sec": 682.5,
+  "results": [
+    {
+      "group": "last-30-days",
+      "source": "CSV(OMM) 合成",
+      "sats": 171,
+      "tle": "tle\\last-30-days.tle",
+      "scenario": "afsim\\last-30-days",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.2,
+        "completed": true,
+        "poschk": 342,
+        "note": ""
+      }
+    },
+    {
+      "group": "stations",
+      "source": "Celestrak 最新",
+      "sats": 11,
+      "tle": "tle\\stations.tle",
+      "scenario": "afsim\\stations",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 22,
+        "note": ""
+      }
+    },
+    {
+      "group": "visual",
+      "source": "Celestrak 最新",
+      "sats": 154,
+      "tle": "tle\\visual.tle",
+      "scenario": "afsim\\visual",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.2,
+        "completed": true,
+        "poschk": 308,
+        "note": ""
+      }
+    },
+    {
+      "group": "active",
+      "source": "本地（Celestrak 无更新）",
+      "sats": 15732,
+      "tle": "tle\\active.tle",
+      "scenario": "afsim\\active",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 232.0,
+        "completed": true,
+        "poschk": 100,
+        "note": ""
+      }
+    },
+    {
+      "group": "analyst",
+      "source": "Celestrak 最新",
+      "sats": 223,
+      "tle": "tle\\analyst.tle",
+      "scenario": "afsim\\analyst",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.1,
+        "completed": true,
+        "poschk": 446,
+        "note": ""
+      }
+    },
+    {
+      "group": "fengyun-1c-debris",
+      "source": "Celestrak 最新",
+      "sats": 1993,
+      "tle": "tle\\fengyun-1c-debris.tle",
+      "scenario": "afsim\\fengyun-1c-debris",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 7.8,
+        "completed": true,
+        "poschk": 3986,
+        "note": ""
+      }
+    },
+    {
+      "group": "iridium-33-debris",
+      "source": "Celestrak 最新",
+      "sats": 109,
+      "tle": "tle\\iridium-33-debris.tle",
+      "scenario": "afsim\\iridium-33-debris",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 218,
+        "note": ""
+      }
+    },
+    {
+      "group": "cosmos-2251-debris",
+      "source": "Celestrak 最新",
+      "sats": 581,
+      "tle": "tle\\cosmos-2251-debris.tle",
+      "scenario": "afsim\\cosmos-2251-debris",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 2.3,
+        "completed": true,
+        "poschk": 1162,
+        "note": ""
+      }
+    },
+    {
+      "group": "weather",
+      "source": "Celestrak 最新",
+      "sats": 73,
+      "tle": "tle\\weather.tle",
+      "scenario": "afsim\\weather",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.7,
+        "completed": true,
+        "poschk": 146,
+        "note": ""
+      }
+    },
+    {
+      "group": "resource",
+      "source": "Celestrak 最新",
+      "sats": 166,
+      "tle": "tle\\resource.tle",
+      "scenario": "afsim\\resource",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.0,
+        "completed": true,
+        "poschk": 332,
+        "note": ""
+      }
+    },
+    {
+      "group": "sar",
+      "source": "Celestrak 最新",
+      "sats": 120,
+      "tle": "tle\\sar.tle",
+      "scenario": "afsim\\sar",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.9,
+        "completed": true,
+        "poschk": 240,
+        "note": ""
+      }
+    },
+    {
+      "group": "sarsat",
+      "source": "Celestrak 最新",
+      "sats": 87,
+      "tle": "tle\\sarsat.tle",
+      "scenario": "afsim\\sarsat",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 174,
+        "note": ""
+      }
+    },
+    {
+      "group": "dmc",
+      "source": "Celestrak 最新",
+      "sats": 9,
+      "tle": "tle\\dmc.tle",
+      "scenario": "afsim\\dmc",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.6,
+        "completed": true,
+        "poschk": 18,
+        "note": ""
+      }
+    },
+    {
+      "group": "tdrss",
+      "source": "Celestrak 最新",
+      "sats": 24,
+      "tle": "tle\\tdrss.tle",
+      "scenario": "afsim\\tdrss",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.7,
+        "completed": true,
+        "poschk": 48,
+        "note": ""
+      }
+    },
+    {
+      "group": "argos",
+      "source": "Celestrak 最新",
+      "sats": 30,
+      "tle": "tle\\argos.tle",
+      "scenario": "afsim\\argos",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.6,
+        "completed": true,
+        "poschk": 60,
+        "note": ""
+      }
+    },
+    {
+      "group": "planet",
+      "source": "Celestrak 最新",
+      "sats": 110,
+      "tle": "tle\\planet.tle",
+      "scenario": "afsim\\planet",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.0,
+        "completed": true,
+        "poschk": 220,
+        "note": ""
+      }
+    },
+    {
+      "group": "spire",
+      "source": "Celestrak 最新",
+      "sats": 72,
+      "tle": "tle\\spire.tle",
+      "scenario": "afsim\\spire",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.1,
+        "completed": true,
+        "poschk": 144,
+        "note": ""
+      }
+    },
+    {
+      "group": "geo",
+      "source": "Celestrak 最新",
+      "sats": 551,
+      "tle": "tle\\geo.tle",
+      "scenario": "afsim\\geo",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 2.2,
+        "completed": true,
+        "poschk": 1102,
+        "note": ""
+      }
+    },
+    {
+      "group": "intelsat",
+      "source": "Celestrak 最新",
+      "sats": 54,
+      "tle": "tle\\intelsat.tle",
+      "scenario": "afsim\\intelsat",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.7,
+        "completed": true,
+        "poschk": 108,
+        "note": ""
+      }
+    },
+    {
+      "group": "ses",
+      "source": "Celestrak 最新",
+      "sats": 68,
+      "tle": "tle\\ses.tle",
+      "scenario": "afsim\\ses",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 136,
+        "note": ""
+      }
+    },
+    {
+      "group": "eutelsat",
+      "source": "Celestrak 最新",
+      "sats": 29,
+      "tle": "tle\\eutelsat.tle",
+      "scenario": "afsim\\eutelsat",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.6,
+        "completed": true,
+        "poschk": 58,
+        "note": ""
+      }
+    },
+    {
+      "group": "telesat",
+      "source": "Celestrak 最新",
+      "sats": 17,
+      "tle": "tle\\telesat.tle",
+      "scenario": "afsim\\telesat",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.6,
+        "completed": true,
+        "poschk": 34,
+        "note": ""
+      }
+    },
+    {
+      "group": "starlink",
+      "source": "本地（Celestrak 无更新）",
+      "sats": 10526,
+      "tle": "tle\\starlink.tle",
+      "scenario": "afsim\\starlink",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 133.7,
+        "completed": true,
+        "poschk": 100,
+        "note": ""
+      }
+    },
+    {
+      "group": "oneweb",
+      "source": "Celestrak 最新",
+      "sats": 651,
+      "tle": "tle\\oneweb.tle",
+      "scenario": "afsim\\oneweb",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 3.6,
+        "completed": true,
+        "poschk": 1302,
+        "note": ""
+      }
+    },
+    {
+      "group": "qianfan",
+      "source": "Celestrak 最新",
+      "sats": 238,
+      "tle": "tle\\qianfan.tle",
+      "scenario": "afsim\\qianfan",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.6,
+        "completed": true,
+        "poschk": 476,
+        "note": ""
+      }
+    },
+    {
+      "group": "hulianwang",
+      "source": "Celestrak 最新",
+      "sats": 177,
+      "tle": "tle\\hulianwang.tle",
+      "scenario": "afsim\\hulianwang",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.2,
+        "completed": true,
+        "poschk": 354,
+        "note": ""
+      }
+    },
+    {
+      "group": "kuiper",
+      "source": "Celestrak 最新",
+      "sats": 391,
+      "tle": "tle\\kuiper.tle",
+      "scenario": "afsim\\kuiper",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.9,
+        "completed": true,
+        "poschk": 782,
+        "note": ""
+      }
+    },
+    {
+      "group": "iridium-NEXT",
+      "source": "Celestrak 最新",
+      "sats": 80,
+      "tle": "tle\\iridium-NEXT.tle",
+      "scenario": "afsim\\iridium-NEXT",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.5,
+        "completed": true,
+        "poschk": 160,
+        "note": ""
+      }
+    },
+    {
+      "group": "orbcomm",
+      "source": "Celestrak 最新",
+      "sats": 14,
+      "tle": "tle\\orbcomm.tle",
+      "scenario": "afsim\\orbcomm",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.1,
+        "completed": true,
+        "poschk": 28,
+        "note": ""
+      }
+    },
+    {
+      "group": "globalstar",
+      "source": "Celestrak 最新",
+      "sats": 28,
+      "tle": "tle\\globalstar.tle",
+      "scenario": "afsim\\globalstar",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 56,
+        "note": ""
+      }
+    },
+    {
+      "group": "amateur",
+      "source": "Celestrak 最新",
+      "sats": 94,
+      "tle": "tle\\amateur.tle",
+      "scenario": "afsim\\amateur",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.9,
+        "completed": true,
+        "poschk": 188,
+        "note": ""
+      }
+    },
+    {
+      "group": "satnogs",
+      "source": "Celestrak 最新",
+      "sats": 619,
+      "tle": "tle\\satnogs.tle",
+      "scenario": "afsim\\satnogs",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 3.3,
+        "completed": true,
+        "poschk": 1238,
+        "note": ""
+      }
+    },
+    {
+      "group": "x-comm",
+      "source": "Celestrak 最新",
+      "sats": 20,
+      "tle": "tle\\x-comm.tle",
+      "scenario": "afsim\\x-comm",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.9,
+        "completed": true,
+        "poschk": 40,
+        "note": ""
+      }
+    },
+    {
+      "group": "other-comm",
+      "source": "Celestrak 最新",
+      "sats": 28,
+      "tle": "tle\\other-comm.tle",
+      "scenario": "afsim\\other-comm",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 56,
+        "note": ""
+      }
+    },
+    {
+      "group": "gnss",
+      "source": "Celestrak 最新",
+      "sats": 151,
+      "tle": "tle\\gnss.tle",
+      "scenario": "afsim\\gnss",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 3.0,
+        "completed": true,
+        "poschk": 302,
+        "note": ""
+      }
+    },
+    {
+      "group": "gps-ops",
+      "source": "Celestrak 最新",
+      "sats": 32,
+      "tle": "tle\\gps-ops.tle",
+      "scenario": "afsim\\gps-ops",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 64,
+        "note": ""
+      }
+    },
+    {
+      "group": "glo-ops",
+      "source": "Celestrak 最新",
+      "sats": 25,
+      "tle": "tle\\glo-ops.tle",
+      "scenario": "afsim\\glo-ops",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.0,
+        "completed": true,
+        "poschk": 50,
+        "note": ""
+      }
+    },
+    {
+      "group": "galileo",
+      "source": "Celestrak 最新",
+      "sats": 32,
+      "tle": "tle\\galileo.tle",
+      "scenario": "afsim\\galileo",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.9,
+        "completed": true,
+        "poschk": 64,
+        "note": ""
+      }
+    },
+    {
+      "group": "beidou",
+      "source": "Celestrak 最新",
+      "sats": 37,
+      "tle": "tle\\beidou.tle",
+      "scenario": "afsim\\beidou",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 4.3,
+        "completed": true,
+        "poschk": 74,
+        "note": ""
+      }
+    },
+    {
+      "group": "sbas",
+      "source": "Celestrak 最新",
+      "sats": 21,
+      "tle": "tle\\sbas.tle",
+      "scenario": "afsim\\sbas",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.4,
+        "completed": true,
+        "poschk": 42,
+        "note": ""
+      }
+    },
+    {
+      "group": "science",
+      "source": "Celestrak 最新",
+      "sats": 44,
+      "tle": "tle\\science.tle",
+      "scenario": "afsim\\science",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.9,
+        "completed": true,
+        "poschk": 88,
+        "note": ""
+      }
+    },
+    {
+      "group": "geodetic",
+      "source": "Celestrak 最新",
+      "sats": 10,
+      "tle": "tle\\geodetic.tle",
+      "scenario": "afsim\\geodetic",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.8,
+        "completed": true,
+        "poschk": 20,
+        "note": ""
+      }
+    },
+    {
+      "group": "engineering",
+      "source": "Celestrak 最新",
+      "sats": 34,
+      "tle": "tle\\engineering.tle",
+      "scenario": "afsim\\engineering",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.1,
+        "completed": true,
+        "poschk": 68,
+        "note": ""
+      }
+    },
+    {
+      "group": "education",
+      "source": "Celestrak 最新",
+      "sats": 6,
+      "tle": "tle\\education.tle",
+      "scenario": "afsim\\education",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.1,
+        "completed": true,
+        "poschk": 12,
+        "note": ""
+      }
+    },
+    {
+      "group": "military",
+      "source": "Celestrak 最新",
+      "sats": 75,
+      "tle": "tle\\military.tle",
+      "scenario": "afsim\\military",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.0,
+        "completed": true,
+        "poschk": 150,
+        "note": ""
+      }
+    },
+    {
+      "group": "radar",
+      "source": "Celestrak 最新",
+      "sats": 10,
+      "tle": "tle\\radar.tle",
+      "scenario": "afsim\\radar",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 0.7,
+        "completed": true,
+        "poschk": 20,
+        "note": ""
+      }
+    },
+    {
+      "group": "cubesat",
+      "source": "Celestrak 最新",
+      "sats": 84,
+      "tle": "tle\\cubesat.tle",
+      "scenario": "afsim\\cubesat",
+      "gen_ok": true,
+      "mission_ok": true,
+      "note": "",
+      "mission": {
+        "ok": true,
+        "rc": 0,
+        "errors": 0,
+        "elapsed": 1.6,
+        "completed": true,
+        "poschk": 168,
+        "note": ""
+      }
+    }
+  ]
+}
